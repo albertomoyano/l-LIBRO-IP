@@ -1,0 +1,202 @@
+<section xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink">
+<para>
+  Este anexo traduce las ideas del libro a decisiones y controles concretos del trabajo editorial. Está pensado para consultarse durante la producción de un libro o de un número de revista. No reemplaza las instrucciones de cada agencia de registro, que cambian con el tiempo y deben consultarse en sus fuentes oficiales.
+</para>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="antes-de-publicar-elegir">
+  <title>Antes de publicar: elegir</title>
+  <para>
+    Elegir un identificador es elegir de quién depender. Conviene responder estas preguntas antes de asignar ninguno:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">¿Qué se va a identificar?</emphasis> El libro completo, cada capítulo, cada artículo, los datos asociados.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">¿Quién va a mantener los registros?</emphasis> Todo identificador exige actualizar su destino cuando el contenido cambia de lugar. Hay que saber quién lo hará, y durante cuánto tiempo.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">¿Cuánto cuesta, y durante cuánto tiempo?</emphasis> Las cuotas de membresía y las tarifas por registro son recurrentes.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">¿Bajo qué jurisdicción opera el servicio?</emphasis> Las sanciones y las políticas del país donde está radicado el servicio pueden afectar el acceso.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">¿Hay una alternativa pública disponible?</emphasis> Un servicio nacional, como ARK-CAICYT en la Argentina, o un repositorio institucional con sus propios identificadores.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="libros">
+  <title>Libros</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">ISBN por formato.</emphasis> Cada formato de una edición lleva su propio ISBN: el impreso, el PDF y el EPUB. Una nueva edición lleva números nuevos.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">DOI por libro y por capítulo.</emphasis> Si se usa DOI, puede asignarse al libro completo y también a cada capítulo, lo que permite citar y medir los capítulos por separado.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Coherencia de metadatos.</emphasis> Título, autores, fecha y editorial deben coincidir en todos los registros: el de la agencia del ISBN, el depósito del DOI, el catálogo y el propio libro.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="autoría-y-afiliación">
+  <title>Autoría y afiliación</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">ORCID verificado.</emphasis> Pedir a cada autor su ORCID y comprobar en <literal>orcid.org</literal> que el registro corresponde a esa persona. Un dígito equivocado lleva a otro investigador.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">ROR de las instituciones.</emphasis> Registrar la afiliación con su identificador ROR, además del nombre, para que no dependa de cómo se escribió.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Una sola forma por persona.</emphasis> El nombre del autor debe escribirse igual en toda la obra y en todos los metadatos.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="referencias-bibliográficas">
+  <title>Referencias bibliográficas</title>
+  <para>
+    El aparato de referencias es el lugar donde los identificadores se ponen a prueba. Para el corrector, cada identificador de una referencia es un dato que se verifica, no un adorno:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Forma de enlace.</emphasis> El DOI se escribe como enlace completo: <literal>https://doi.org/10.xxxx/xxxxx</literal>.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Que resuelva.</emphasis> Cada DOI, ARK o handle de la lista de referencias debe llevar a algún lugar.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Que lleve a la obra citada.</emphasis> No basta con que resuelva: tiene que llevar al trabajo que la referencia describe. Un error en un dígito puede llevar a otro artículo.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Que exista.</emphasis> Las referencias generadas o completadas con herramientas automáticas, incluida la inteligencia artificial, pueden contener identificadores inventados con forma correcta. Toda referencia se coteja con su fuente.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Coherencia con el texto.</emphasis> Cada cita del texto debe tener su referencia, y cada referencia, al menos una cita.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="en-el-marcado">
+  <title>En el marcado</title>
+  <para>
+    Si la producción pasa por XML, los identificadores tienen elementos propios. En JATS, por ejemplo:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        El DOI de una publicación o de una referencia va en <literal>&lt;pub-id pub-id-type=&quot;doi&quot;&gt;</literal>.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        El ORCID de un autor va en <literal>&lt;contrib-id contrib-id-type=&quot;orcid&quot;&gt;</literal>.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        El ROR de una institución va en <literal>&lt;institution-id institution-id-type=&quot;ror&quot;&gt;</literal>.
+      </para>
+    </listitem>
+  </itemizedlist>
+  <para>
+    Marcar los identificadores en sus elementos, y no solo como texto, permite que los sistemas de indexación los lean y que el PID Graph conecte la publicación con sus autores, sus instituciones y sus referencias.
+  </para>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="después-de-publicar-mantener">
+  <title>Después de publicar: mantener</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Cada mudanza obliga a actualizar.</emphasis> Un cambio de plataforma, de dominio o de sistema de gestión de la revista exige actualizar el destino de todos los identificadores asignados. Conviene planificarlo como parte de la migración.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Controles periódicos.</emphasis> Revisar cada tanto que los identificadores propios sigan resolviendo y lleven al contenido correcto.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Preservar el objeto.</emphasis> Un identificador no preserva nada: si el contenido desaparece, el identificador lleva a un error. La identificación tiene que ir acompañada de una política de preservación.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="lista-de-control">
+  <title>Lista de control</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        Se decidió qué identificar, con qué esquema y quién mantiene los registros.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Cada formato del libro tiene su ISBN.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Los ORCID de los autores están verificados.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Las afiliaciones llevan su ROR.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Todos los identificadores de las referencias resuelven y llevan a la obra citada.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Los identificadores están marcados en sus elementos en el XML.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Los metadatos coinciden en todos los registros.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Hay un plan para actualizar los registros si cambia la plataforma.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+</section>

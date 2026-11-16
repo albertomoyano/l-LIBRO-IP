@@ -1,5 +1,3 @@
-# El DOI y la industria editorial
-
 A fines de los años noventa, la industria editorial encontró en el Handle System la base para un identificador propio. El resultado fue el DOI (Digital Object Identifier), que en dos décadas se convirtió en el identificador más visible de la comunicación científica. Este capítulo cuenta su origen, explica cómo funciona y reúne las críticas que lo acompañaron desde el comienzo.
 
 ## Un identificador nacido de la industria
@@ -16,17 +14,17 @@ Para una editorial, tener DOI significa hacerse miembro de Crossref (directament
 
 ## El desplazamiento del SICI
 
-El DOI no llegó a un terreno vacío. En la década de 1980, el Serials Industry Systems Advisory Committee (SISAC) había diseñado el SICI (Serial Item and Contribution Identifier), un código para identificar artículos dentro de publicaciones seriadas [@sisac1988]. Un SICI tiene la forma `0363-0277(1995)120:3<15:AAOOTW>2.0.TX;2` y, a diferencia del DOI, se construye a partir de datos del propio artículo: el ISSN de la revista, el año, el volumen, el número, la página y las iniciales del título.
+El DOI no llegó a un terreno vacío. El Serials Industry Systems Advisory Committee (SISAC) había impulsado el SICI (Serial Item and Contribution Identifier), un código para identificar números y artículos dentro de publicaciones seriadas, normalizado en Estados Unidos como ANSI/NISO Z39.56 en 1991 y revisado en 1996 [@niso1996]. Un SICI tiene la forma `0363-0277(1995)120:3<15:AAOOTW>2.0.TX;2` y, a diferencia del DOI, se construye a partir de datos del propio artículo: el ISSN de la revista, el año, el volumen, el número, la página y las iniciales del título.
 
-El SICI era técnicamente funcional y no dependía de un registro central: cualquiera podía calcularlo a partir de la cita. Aun así, el DOI lo desplazó como forma de identificar artículos [@coyle2006]. No lo desplazó una falla técnica, sino la integración con los sistemas de las grandes editoriales y el respaldo de los principales actores del mercado.
+El SICI era técnicamente funcional y no dependía de un registro central: cualquiera podía calcularlo a partir de la cita. Aun así, el DOI lo desplazó como forma de identificar artículos [@5225-KAREN2006]. No lo desplazó una falla técnica, sino la integración con los sistemas de las grandes editoriales y el respaldo de los principales actores del mercado.
 
 El caso deja una advertencia que vale para todo el libro: un identificador puede ser sólido y estar bien adoptado y, aun así, quedar fuera de uso si otro sistema reúne más poder institucional. La persistencia de un esquema, como la de cada identificador, no está garantizada por su calidad técnica.
 
-## Las críticas desde el comienzo
+## Las críticas
 
-Las críticas al DOI son tan antiguas como el DOI. En los debates del IETF (Internet Engineering Task Force), el ingeniero Joe Touch señaló en 2000 que un DOI solo es útil si la entidad que lo registró actualiza el registro cuando el documento cambia de lugar, y que dura lo mismo que la organización con la que se registra, y no más [@touch2000]. Contó, además, que al revisar su propia lista de publicaciones terminó quitando los DOI, porque le resultaban menos confiables que las propias URL.
+Las críticas más citadas vienen de la comunidad técnica de Internet. En 2011, en una discusión de la lista rfc-interest del IETF (Internet Engineering Task Force) sobre cómo citar documentos de forma estable, el ingeniero Joe Touch señaló que los DOI solo son útiles cuando la entidad dueña del documento actualiza el registro al cambiar su ubicación. Agregó que, en muchos casos, son más frágiles que una URL, porque exigen que funcionen a la vez el sistema DOI y la dirección final. Contó, además, que al actualizar su propia lista de publicaciones terminó quitando los DOI siempre que pudo, por su inestabilidad [@touch2011].
 
-En 2005, John R. Levine, también participante del IETF, fue más lejos: sostuvo que el ISBN y el DOI no son simples códigos, sino claves de una base de datos [@levine2005]. La distinción importa. Un identificador en sentido estricto nombra un objeto; una clave de base de datos solo tiene sentido dentro del sistema que la administra, y vale mientras ese sistema exista y quiera mantenerla.
+En 2012, en la misma lista, John R. Levine fue más lejos: sostuvo que el ISBN y el DOI no son simples códigos, sino claves de una base de datos [@levine2012]. La distinción importa. Un identificador en sentido estricto nombra un objeto; una clave de base de datos solo tiene sentido dentro del sistema que la administra, y vale mientras ese sistema exista y quiera mantenerla.
 
 Estudios posteriores sobre la persistencia de los identificadores de la web académica confirmaron que el comportamiento de los DOI al resolverse no es tan uniforme como su promesa sugiere [@klein2020; @klein2022].
 

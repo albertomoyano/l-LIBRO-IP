@@ -1,4 +1,3 @@
-# El caso argentino: la Biblioteca Nacional y un identificador propio
 
 Este capítulo aplica las preguntas del libro a un caso concreto. La Argentina no tiene un mecanismo claro para identificar y registrar su producción editorial digital. La Biblioteca Nacional Mariano Moreno (BNMM) tiene el mandato de compilar la bibliografía nacional, pero las herramientas legales y técnicas con las que cuenta fueron pensadas para el papel. El capítulo describe esa situación y presenta una propuesta: un sistema de identificación persistente basado en URN:NBN, administrado por la propia biblioteca.
 
@@ -20,7 +19,7 @@ En la Argentina, el depósito legal está regulado por los artículos 57 a 64 de
 
 ## El ISBN en manos privadas
 
-El ISBN, el identificador normalizado del libro, lo administra en la Argentina la Cámara Argentina del Libro (CAL), una asociación gremial empresaria sin fines de lucro, que tiene a su cargo la agencia nacional desde 1982 [@cal2025]. Su base de datos se arma con los formularios que completan editores y autores. Según la propia institución, no está obligada a producir registros oficiales ni a cumplir el nivel más alto de descripción, y su fuerte son los libros impresos.
+El ISBN, el identificador normalizado del libro, lo administra en la Argentina la Cámara Argentina del Libro (CAL), una asociación gremial empresaria sin fines de lucro, que tiene a su cargo la agencia nacional desde 1982 [@5221-CAL2025]. Su base de datos se arma con los formularios que completan editores y autores. Según la propia institución, no está obligada a producir registros oficiales ni a cumplir el nivel más alto de descripción, y su fuerte son los libros impresos.
 
 El diagnóstico de la BNMM resume la situación con una imagen: si la red del depósito legal deja pasar muchas obras sin registrar, a la del ISBN le ocurre otro tanto [@bnmm2020]. Tres actores deberían coordinarse, la Biblioteca Nacional, la Dirección Nacional del Derecho de Autor y la CAL, y esa coordinación no ha funcionado. Para las publicaciones periódicas, la biblioteca recurre a la Bibliografía Nacional de Publicaciones Periódicas Argentinas Registradas con ISSN (BINPAR).
 
@@ -56,7 +55,7 @@ Para implementarlo hace falta un software de asignación y resolución. Existe u
 - **Tecnología:** Java, Spring y GWT, con PostgreSQL como base de datos y Elasticsearch para búsquedas y estadísticas.
 - **Funciones:** asignación de URN:NBN por API o de forma manual, gestión de metadatos y de direcciones, resolución del identificador a la dirección vigente, cuentas de usuario con permisos y recolección masiva de registros por OAI-PMH.
 
-CZIDLO funciona en la República Checa desde hace más de una década. Según datos de 2020, tenía 64 registradores y más de 325 000 registros activos, y desde entonces se actualizó hasta la versión 4.6. Para la Biblioteca Nacional argentina, su adopción ofrecería un costo bajo, por ser software libre; madurez probada; posibilidad de adaptación; control completo de la infraestructura; y una comunidad de práctica con otras bibliotecas que usan URN:NBN.
+CZIDLO funciona en la República Checa desde hace más de una década. Según datos de 2020, tenía 64 registradores y más de \num{325000} registros activos, y desde entonces se actualizó hasta la versión 4.6. Para la Biblioteca Nacional argentina, su adopción ofrecería un costo bajo, por ser software libre; madurez probada; posibilidad de adaptación; control completo de la infraestructura; y una comunidad de práctica con otras bibliotecas que usan URN:NBN.
 
 ## Los desafíos
 

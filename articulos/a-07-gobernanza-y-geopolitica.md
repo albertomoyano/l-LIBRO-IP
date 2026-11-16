@@ -1,5 +1,3 @@
-# Gobernanza y geopolítica
-
 Los capítulos anteriores mostraron que la persistencia de un identificador depende de instituciones. Este capítulo pregunta por esas instituciones: quién las gobierna, bajo qué leyes operan y a qué riesgos están expuestas. La respuesta muestra que la infraestructura de identificadores no es un conjunto de sistemas técnicos independientes, sino una red de organizaciones y personas concentrada en el Norte Global.
 
 ## El contrato social del identificador
@@ -20,7 +18,7 @@ Crossref, el principal registrador de DOI de la comunicación científica, es un
 
 En la práctica, una institución de un país sancionado no puede obtener DOI a través de Crossref. Sus trabajos quedan fuera del principal circuito de identificación y citación por razones geopolíticas, ajenas a su calidad científica. Angela Okune y Leslie Chan describen el gobierno del DOI como centralizado, comercial y geopolíticamente sesgado [@okune2023]: una infraestructura diseñada en el Norte y para el Norte, donde las necesidades del Sur son, en el mejor de los casos, secundarias.
 
-La exposición es también política en un sentido más inmediato. Una infraestructura radicada en un país depende de las decisiones de su gobierno. En Estados Unidos, la orden ejecutiva *Restoring Gold Standard Science*, de mayo de 2025, revocó las políticas de integridad científica de la administración anterior [@whitehouse2025]. Peter Suber documentó las acciones de la administración Trump en materia de ciencia abierta durante su primer mandato y continúa haciéndolo durante el segundo [@suber2025]. Un cambio de administración, una orden ejecutiva o una sanción pueden alterar las condiciones de acceso a una infraestructura que el resto del mundo usa como si fuera neutral.
+La exposición es también política en un sentido más inmediato. Una infraestructura radicada en un país depende de las decisiones de su gobierno. En Estados Unidos, la orden ejecutiva 14303, *Restoring Gold Standard Science*, del 23 de mayo de 2025, ordenó a las agencias federales revisar y, cuando fuera necesario, modificar o dejar sin efecto las políticas de integridad científica adoptadas entre 2021 y 2025 [@whitehouse2025]. Peter Suber documentó las acciones de la administración Trump en materia de ciencia abierta durante su primer mandato y continúa haciéndolo durante el segundo [@suber2025]. Un cambio de administración, una orden ejecutiva o una sanción pueden alterar las condiciones de acceso a una infraestructura que el resto del mundo usa como si fuera neutral.
 
 ## Quién decide: los consejos de gobierno
 

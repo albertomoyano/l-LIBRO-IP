@@ -1,4 +1,3 @@
-# Epílogo. Horizontes
 
 El recorrido de este libro termina en un ecosistema diverso, desigual y concentrado. Este epílogo no intenta predecir su futuro, porque la historia de la tecnología está llena de pronósticos fallidos. Se limita a señalar tres direcciones en las que el ecosistema ya se está moviendo y las preguntas que cada una deja abiertas: los intentos de unificar la resolución, la agenda del acceso abierto diamante y el lugar de la inteligencia artificial.
 
@@ -10,7 +9,7 @@ Un metaresolvedor es un servicio web que reconoce en un identificador la informa
 
 La idea no es nueva. En el dominio biomédico, Identifiers.org y N2T.net redirigen identificadores de cientos de bases de datos a sus fuentes [@juty2020]. Entre 2009 y 2011, el proyecto PersID, financiado por Knowledge Exchange, buscó una infraestructura con un servidor central que conectara los resolutores de los países participantes; no se consolidó como servicio permanente, pero sentó bases para la cooperación posterior [@knowledgeexchange2015].
 
-El intento más ambicioso es el PID Meta Resolver (PIDMR) de la European Open Science Cloud (EOSC), desarrollado en el proyecto FAIRCORE4EOSC [@bingert2024]. Recibe un identificador, reconoce a qué sistema corresponde, lo resuelve, valida el proveedor e integra información adicional. Es extensible, para que nuevos proveedores registren sus servicios, y ofrece una interfaz para personas y una API para procesos automatizados.
+El intento más ambicioso es el PID Meta Resolver (PIDMR) de la European Open Science Cloud (EOSC), desarrollado en el proyecto FAIRCORE4EOSC [@5223-SVEN2024]. Recibe un identificador, reconoce a qué sistema corresponde, lo resuelve, valida el proveedor e integra información adicional. Es extensible, para que nuevos proveedores registren sus servicios, y ofrece una interfaz para personas y una API para procesos automatizados.
 
 Los metaresolvedores tienen límites claros:
 

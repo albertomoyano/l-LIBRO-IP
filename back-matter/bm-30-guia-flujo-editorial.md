@@ -1,4 +1,3 @@
-# Anexo 2. Guía práctica para el flujo editorial
 
 Este anexo traduce las ideas del libro a decisiones y controles concretos del trabajo editorial. Está pensado para consultarse durante la producción de un libro o de un número de revista. No reemplaza las instrucciones de cada agencia de registro, que cambian con el tiempo y deben consultarse en sus fuentes oficiales.
 

@@ -1,10 +1,8 @@
-# Las alternativas públicas: ARK, URN:NBN y las bibliotecas nacionales
-
 Mientras el DOI se consolidaba como identificador de la industria editorial, bibliotecas y archivos desarrollaban otra respuesta. Su punto de partida era distinto: la identificación persistente como parte de la misión pública de preservar y dar acceso, no como un servicio que se compra. Este capítulo presenta los dos esquemas que encarnan esa idea, el ARK y el URN:NBN, y las decisiones de algunas bibliotecas nacionales que los adoptaron.
 
 ## ARK: identificar sin pagar a un tercero
 
-El ARK (Archival Resource Key) fue desarrollado en 2001 por John Kunze y R. P. Channing Rodgers [@kunze2003]; su especificación se mantiene como borrador en el IETF [@kunze2022]. Desde temprano quedó asociado a la California Digital Library, que lo impulsó durante dos décadas.
+El ARK (Archival Resource Key) fue desarrollado en 2001 por John Kunze y R. P. Channing Rodgers [@kunze2003]; su especificación se mantiene como borrador en el IETF, en revisión continua [@kunze2026]. Desde temprano quedó asociado a la California Digital Library, que lo impulsó durante dos décadas.
 
 Un ARK tiene esta forma:
 
@@ -30,7 +28,7 @@ Su forma es `urn:nbn:<código de país>-<número asignado>`. El código de país
 
 Su ventaja principal para una bibliografía nacional es que cubre lo que otros identificadores normalizados dejan afuera: el URN:NBN puede asignarse a recursos para los que el ISBN o el ISSN no se aplican.
 
-Hoy el URN:NBN está en uso en bibliotecas nacionales de trece países europeos: Austria, Croacia, Chequia, Eslovenia, Finlandia, Alemania, Hungría, Italia, Letonia, Noruega, Países Bajos, Suecia y Suiza [@issn2024]. Algunos casos muestran cómo funciona en la práctica:
+Hoy el URN:NBN está en uso en bibliotecas nacionales de trece países europeos: Austria, Croacia, Chequia, Eslovenia, Finlandia, Alemania, Hungría, Italia, Letonia, Noruega, Países Bajos, Suecia y Suiza [@vihervalli2024]. Algunos casos muestran cómo funciona en la práctica:
 
 - **Finlandia.** La Biblioteca Nacional ofrece URN gratuitos a instituciones de educación superior y de patrimonio cultural, y mantiene desde 2007 el resolutor nacional `urn.fi`. En el ámbito académico finlandés es el identificador más usado en los repositorios institucionales.
 - **Suecia.** La Kungliga biblioteket administra el espacio `urn:nbn:se`, integrado con DiVA, el repositorio académico que asigna un URN:NBN a cada publicación depositada.

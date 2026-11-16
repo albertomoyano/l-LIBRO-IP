@@ -1,4 +1,3 @@
-# Anexo 1. Catálogo de tipos de PID
 
 Este anexo reúne en fichas breves los identificadores que aparecen en el libro, para consultarlos después de la lectura. Están agrupados por lo que identifican. Cada ficha indica qué identifica, qué forma tiene, quién lo administra, si tiene costo y en qué capítulo se trata. Los datos corresponden a la fecha de corte del libro, el 16 de noviembre de 2026.
 

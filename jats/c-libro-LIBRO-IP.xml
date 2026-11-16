@@ -1,0 +1,2125 @@
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="front-matter/fm-10-introduccion.md" sha256="61790dedb96742ffba0ee5f37823b80a0af6fa8f259057b8ed3cab10cde239d1"?><?gb-fuente archivo="articulos/a-01-antes-de-lo-digital.md" sha256="073fc4d984ec80d036f2c4aa7c68ce36c5fd20790507669270153f1539780538"?><?gb-fuente archivo="articulos/a-02-la-web-de-los-noventa.md" sha256="c812fca573808c6e5f5378c5fb604db395ddc59fe9e6fb864de0fa8d8407d655"?><?gb-fuente archivo="articulos/a-03-el-doi-y-la-industria-editorial.md" sha256="869b2fc740dccf8b0a2c0535bb6779a56f96060d8fe8d8365da73ebbb623f1c7"?><?gb-fuente archivo="articulos/a-04-alternativas-publicas.md" sha256="6ee54b64fe66af7c5b3636e8f461eb9593b72768b1128d023f3955540f362a9e"?><?gb-fuente archivo="articulos/a-05-ampliacion-del-ecosistema.md" sha256="0a3c8ed9482d44881f08abee7a45293fea9858b130c63b3430d4d3288dee7136"?><?gb-fuente archivo="articulos/a-06-sur-global-y-descentralizacion.md" sha256="a77ce9af9f419d50ef1d306b630debe0736dc8d7a755064dbaee18dbe4bfb52b"?><?gb-fuente archivo="articulos/a-07-gobernanza-y-geopolitica.md" sha256="aa6d7aabc1c5c6c9b6ead7ef65da02c084a0e6a0ba63532bd095ecc585663aa6"?><?gb-fuente archivo="articulos/a-08-el-caso-argentino.md" sha256="66ef2d0fdbf51649147a68606e240e72723f3f89c689006690c73cd556ffe04a"?><?gb-fuente archivo="back-matter/bm-10-epilogo.md" sha256="717cc3ce5138c3d5a20464026ddde668f7e6ebe8f5b6bd31774d47735996a59b"?><?gb-fuente archivo="back-matter/bm-20-catalogo-de-pid.md" sha256="8fe9c84600317c0a78be7cd8782c6a29f4600d5ce9a203f6b647f33a8c383726"?><?gb-fuente archivo="back-matter/bm-30-guia-flujo-editorial.md" sha256="44cd2f9334ce99c1a1090f4f2a9a6bf807db81c0a1f1f1b7bb553ae69f105e6e"?><?gb-fuente archivo="back-matter/bm-40-glosario.md" sha256="1ace18671ddae532755bc4c7320e6cf55fb000cdd823cc992343602cca2f3227"?><book xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es"><info>
+  <title>El libro blanco de los identificadores persistentes</title>
+  <author>
+    <personname>
+      <firstname>Alberto Alejandro</firstname>
+      <surname>Moyano</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0002-6047-3868</uri>
+  </author>
+  <author>
+    <personname>
+      <firstname>Carlos Norberto</firstname>
+      <surname>Authier</surname>
+    </personname>
+  </author>
+  <author>
+    <personname>
+      <firstname>Sergio</firstname>
+      <surname>Santamarina</surname>
+    </personname>
+  </author>
+  <author>
+    <personname>
+      <firstname>Andrey</firstname>
+      <surname>Vukolov</surname>
+    </personname>
+  </author>
+  <publisher>
+    <address>
+      <city>Buenos Aires</city>
+      <country>Argentina</country>
+    </address>
+  </publisher>
+  <bibliomisc role="tipo-libro">obra_colectiva</bibliomisc>
+  <bibliomisc role="estado-publicacion">en_preparacion</bibliomisc>
+  <bibliomisc role="tipo-acceso">abierto</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+<bibliomisc role="lugar-bibliografia">consolidada</bibliomisc></info><chapter xml:lang="es" xml:id="cap-73" role="introduccion"><info>
+  <title>Introducción</title>
+  
+  
+  
+  
+<bibliomisc role="seccion-libro">fm</bibliomisc><bibliomisc role="orden-seccion">10</bibliomisc><bibliomisc role="tipo-capitulo">introduccion</bibliomisc></info>
+<para>
+  Los identificadores persistentes son cadenas de caracteres que nombran de manera única y duradera un objeto, una persona o una organización, y que permiten encontrarlos a lo largo del tiempo. Un DOI, un ORCID, un ARK o un handle comparten la misma promesa: que un artículo, un conjunto de datos o una investigadora puedan encontrarse, citarse y verificarse décadas después, aunque cambien su ubicación, su formato o la plataforma que los aloja.
+</para>
+<para>
+  La promesa tiene consecuencias concretas. En la web, las direcciones cambian y los enlaces se rompen a un ritmo que la mayoría de los lectores subestima. Para la comunicación científica, eso significa citas que llevan a ninguna parte y resultados que ya no pueden verificarse. La identificación persistente es la condición para que el conocimiento publicado en formato digital sea duradero.
+</para>
+<section xml:id="cap-73.una-infraestructura-no-solo-un-codigo">
+  <title>Una infraestructura, no solo un código</title>
+  <para>
+    Este libro parte de una convicción: el debate sobre los identificadores persistentes no se reduce a estándares, protocolos y formatos. Es, sobre todo, un debate sobre gobierno, soberanía y equidad. Un identificador no es neutral: lleva las marcas de quien lo asigna, de la infraestructura que lo sostiene y de las reglas que regulan su uso.
+  </para>
+  <para>
+    La observación de partida es incómoda. El ecosistema actual está dominado por un grupo reducido de organizaciones radicadas en el Norte Global. El DOI, el identificador más extendido en el mundo académico, depende de la voluntad de los editores que lo mantienen y de organizaciones sujetas a las leyes y sanciones de un solo país. Para buena parte de América Latina y de África, participar de esa infraestructura significa pagar por un servicio ajeno o quedar fuera de él.
+  </para>
+  <para>
+    La tesis que recorre el libro es que <emphasis role="strong">la persistencia es un atributo social.</emphasis> Un identificador persiste en la medida en que la comunidad que lo usa lo reconoce, la institución que lo administra lo mantiene y el marco político que lo regula lo protege. Ninguna tecnología, por sofisticada que sea, reemplaza esas condiciones.
+  </para>
+</section>
+<section xml:id="cap-73.a-quien-esta-dirigido">
+  <title>A quién está dirigido</title>
+  <para>
+    El libro está pensado para quienes trabajan en la edición científica: editores, correctores y coordinadores de producción de libros y revistas. Son quienes deciden qué identificadores usar, quienes los asignan y quienes los verifican en cada referencia. Para ellos, entender de dónde vienen los identificadores, quién los gobierna y qué riesgos tienen no es una cuestión teórica: es parte del oficio.
+  </para>
+</section>
+<section xml:id="cap-73.como-esta-organizado">
+  <title>Cómo está organizado</title>
+  <para>
+    El libro sigue un orden cronológico y está dividido en tres partes.
+  </para>
+  <para>
+    La <emphasis role="strong">primera parte, <quote>Orígenes</quote></emphasis>, va desde la nomenclatura botánica y el proyecto documental de Paul Otlet hasta los números normalizados del libro y de la revista (capítulo 1); sigue con la fragilidad de los enlaces en la web de los años noventa y las primeras respuestas, el Handle System y los PURL (capítulo 2); y termina con el nacimiento del DOI en la industria editorial (capítulo 3).
+  </para>
+  <para>
+    La <emphasis role="strong">segunda parte, <quote>Expansión y alternativas</quote></emphasis>, presenta las respuestas públicas de bibliotecas y archivos, el ARK y el URN:NBN (capítulo 4), y la expansión del ecosistema hacia personas, instituciones, datos, muestras, proyectos y software (capítulo 5).
+  </para>
+  <para>
+    La <emphasis role="strong">tercera parte, <quote>Disputas del presente</quote></emphasis>, examina las iniciativas del Sur Global y las tecnologías descentralizadas (capítulo 6), la concentración del gobierno de la infraestructura y su exposición geopolítica (capítulo 7), y el caso argentino, con una propuesta para la Biblioteca Nacional (capítulo 8).
+  </para>
+  <para>
+    Un <emphasis role="strong">epílogo</emphasis> se ocupa de los horizontes: los intentos de unificar la resolución, la agenda del acceso abierto diamante y el lugar de la inteligencia artificial.
+  </para>
+</section>
+<section xml:id="cap-73.como-leerlo">
+  <title>Cómo leerlo</title>
+  <para>
+    El libro está escrito para leerse de corrido, de principio a fin: cada capítulo se apoya en los anteriores. Una vez leído, puede usarse como obra de consulta. Para eso cuenta con dos anexos: un catálogo con la ficha de cada tipo de identificador y una guía práctica para el flujo editorial. Al final, un glosario reúne los términos y las siglas.
+  </para>
+  <para>
+    Las citas de textos en otros idiomas se reproducen en su lengua original, con la traducción de los autores en nota al pie.
+  </para>
+  <para>
+    El campo cambia rápido. Muchas de las iniciativas que se describen siguen en desarrollo, y la composición de los organismos que gobiernan la infraestructura se renueva cada año. La información de este libro está actualizada al 16 de noviembre de 2026.
+  </para>
+</section>
+</chapter><chapter xml:lang="es" xml:id="cap-74"><info>
+  <title>Antes de lo digital: nombrar para encontrar</title>
+  
+  
+  
+  
+<bibliomisc role="seccion-libro">a</bibliomisc><bibliomisc role="orden-seccion">01</bibliomisc><bibliomisc role="tipo-capitulo">capitulo</bibliomisc></info>
+<para>
+  La pregunta que responden los identificadores persistentes es anterior a la computación. ¿Cómo se nombra una cosa para que otra persona, en otro lugar y en otro tiempo, pueda encontrarla y saber que es la misma? Mucho antes de que existieran la URL, el DOI o el Handle, distintas comunidades ya habían dado respuestas a esa pregunta.
+</para>
+<para>
+  Este capítulo recorre tres de ellas: la nomenclatura botánica, el proyecto documental de Paul Otlet y los números normalizados del libro y de las publicaciones seriadas, el ISBN y el ISSN. Las tres dejan la misma lección, que el resto del libro retoma una y otra vez: un nombre no persiste por la forma de su código, sino por las reglas, las instituciones y la comunidad que lo sostienen.
+</para>
+<section xml:id="cap-74.la-nomenclatura-botanica-reglas-para-un-nombre-estable">
+  <title>La nomenclatura botánica: reglas para un nombre estable</title>
+  <para>
+    La botánica enfrentó muy temprano el problema de nombrar sin ambigüedad. Una misma planta podía recibir nombres distintos según la región, la lengua o el autor que la describiera, y dos plantas distintas podían compartir un nombre. Sin un acuerdo, ningún botánico podía estar seguro de que hablaba de lo mismo que otro.
+  </para>
+  <para>
+    El punto de partida de la nomenclatura moderna es el <emphasis>Species Plantarum</emphasis> de Carl Linneo, publicado en 1753 <biblioref linkend="bib-linneo1753"/>. Más de un siglo después, en 1867, Alphonse de Candolle codificó las reglas que debían gobernar esos nombres <biblioref linkend="bib-candolle1867"/>. De esa codificación provienen tres principios:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Prioridad.</emphasis> Cuando una planta tiene más de un nombre, vale el primero que se publicó correctamente.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Estabilidad.</emphasis> Los nombres no se cambian sin necesidad, porque cada cambio rompe el vínculo con todo lo que se escribió antes.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Tipificación.</emphasis> Cada nombre queda anclado a un ejemplar de referencia, el tipo, que permite decidir en caso de duda a qué se refiere.
+      </para>
+    </listitem>
+  </itemizedlist>
+  <para>
+    Los tres principios reaparecen, con otras palabras, en el diseño de los identificadores persistentes. Un identificador asignado no se reasigna a otro objeto; un identificador no cambia aunque cambie el lugar donde está el objeto; y el identificador vale porque está atado a un objeto concreto, descrito en un registro.
+  </para>
+  <para>
+    La lección de fondo es otra. Un código de nomenclatura no es una tecnología: es un conjunto de reglas que una comunidad acepta y aplica. El nombre de una planta persiste porque los botánicos acuerdan respetarlo. <emphasis role="strong">La persistencia es, desde el comienzo, un atributo social.</emphasis>
+  </para>
+</section>
+<section xml:id="cap-74.paul-otlet-una-infraestructura-de-papel">
+  <title>Paul Otlet: una infraestructura de papel</title>
+  <para>
+    En la transición del siglo XIX al XX, el belga Paul Otlet llevó esa intuición del mundo natural al mundo de los documentos. Junto con Henri La Fontaine impulsó el Repertorio Bibliográfico Universal (RBU), un registro en fichas que aspiraba a reunir todo lo publicado, y la Clasificación Decimal Universal (CDU), un sistema para ordenar esos registros por materia.
+  </para>
+  <para>
+    El conjunto culminó en el Mundaneum, una institución pensada para reunir, describir y poner a disposición el conocimiento del mundo. Era una infraestructura de conocimiento construida antes de que existiera la web, y con medios exclusivamente materiales. En su <emphasis>Traité de documentation</emphasis>, de 1934, Otlet ya imaginaba el uso de la tecnología para difundir la información a distancia <biblioref linkend="bib-otlet1934"/>.
+  </para>
+  <para>
+    Conviene detenerse en una distinción que el proyecto de Otlet permite ver con claridad: <emphasis role="strong">clasificar no es identificar.</emphasis> Una notación de la CDU dice de qué trata un documento y dónde ubicarlo en un orden temático; muchos documentos comparten la misma notación. Un identificador, en cambio, distingue un objeto de todos los demás. El RBU necesitaba las dos cosas: un lugar en el orden y una ficha propia para cada documento.
+  </para>
+  <para>
+    Otlet comprendió algo que la era digital tardaría décadas en reaprender. Un sistema de identificación necesita una institución que lo mantenga, una comunidad que lo reconozca y un procedimiento que lo actualice. Cuando faltan esas condiciones, el sistema se detiene, por más bien diseñado que esté.
+  </para>
+</section>
+<section xml:id="cap-74.los-numeros-del-libro-y-de-la-revista-isbn-e-issn">
+  <title>Los números del libro y de la revista: ISBN e ISSN</title>
+  <para>
+    En la segunda mitad del siglo XX, la lógica de la identificación llegó al mundo editorial por una vía práctica: el comercio y la catalogación. Las librerías, los distribuidores y las bibliotecas necesitaban distinguir sin error un libro de otro y una revista de otra.
+  </para>
+  <section xml:id="cap-74.el-isbn">
+    <title>El ISBN</title>
+    <para>
+      El ISBN (International Standard Book Number) identifica una edición determinada de un libro. Su origen es el SBN, un número creado en el Reino Unido en 1966; la norma internacional ISO 2108 lo convirtió en ISBN en 1970 <biblioref linkend="bib-iso2108"/>. En su forma actual tiene 13 dígitos, y lo administran agencias nacionales.
+    </para>
+    <para>
+      Para el trabajo editorial importa una consecuencia directa: el ISBN no identifica la obra, sino la edición. Una nueva edición lleva un ISBN nuevo, y también cada formato de una misma edición: el impreso, el PDF y el EPUB tienen números distintos.
+    </para>
+  </section>
+  <section xml:id="cap-74.el-issn">
+    <title>El ISSN</title>
+    <para>
+      El ISSN (International Standard Serial Number) identifica publicaciones seriadas: revistas, periódicos, anuarios y colecciones. Tiene ocho caracteres, en dos grupos de cuatro separados por un guion; el último es un dígito de control y puede ser una X. Lo regula la norma ISO 3297, de 1975 <biblioref linkend="bib-iso3297"/>, y lo administra una red de centros nacionales coordinada desde París.
+    </para>
+    <para>
+      El ISSN identifica el título de la publicación, no cada número ni cada artículo. Esa limitación, irrelevante mientras la revista circulaba en papel, se volvió decisiva cuando los artículos empezaron a circular por separado en la red.
+    </para>
+  </section>
+  <section xml:id="cap-74.identificar-no-es-localizar">
+    <title>Identificar no es localizar</title>
+    <para>
+      El ISBN y el ISSN nombran objetos, pero no dicen dónde están. Su función primaria es el comercio y la catalogación, no la consulta en línea: con un ISBN se puede pedir un libro a un distribuidor o encontrar su registro en un catálogo, pero el número no lleva por sí mismo a ninguna copia.
+    </para>
+    <para>
+      Ambos sistemas sobrevivieron durante décadas sin ninguna infraestructura digital compleja. Su persistencia no viene de un servidor, sino de su institucionalización: normas internacionales, redes de agencias nacionales y, en el caso del ISSN, el respaldo de las bibliotecas nacionales.
+    </para>
+  </section>
+</section>
+<section xml:id="cap-74.lo-que-deja-esta-etapa">
+  <title>Lo que deja esta etapa</title>
+  <para>
+    Las tres experiencias de este capítulo dejan tres lecciones que el libro va a poner a prueba en cada etapa siguiente:
+  </para>
+  <orderedlist numeration="arabic" spacing="compact">
+    <listitem>
+      <para>
+        Un nombre persiste porque existen reglas públicas y una comunidad que las aplica.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Esas reglas necesitan una institución que las mantenga en el tiempo.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Identificar un objeto no es lo mismo que saber dónde está.
+      </para>
+    </listitem>
+  </orderedlist>
+  <para>
+    La tercera lección es la que la web volvió urgente. Cuando los documentos pasaron a vivir en servidores, el problema dejó de ser solo qué es un objeto y pasó a ser también dónde encontrarlo hoy, y dónde encontrarlo mañana. De eso trata el capítulo siguiente.
+  </para>
+</section>
+</chapter><chapter xml:lang="es" xml:id="cap-75"><info>
+  <title>La web de los noventa: la fragilidad del enlace</title>
+  
+  
+  
+  
+<bibliomisc role="seccion-libro">a</bibliomisc><bibliomisc role="orden-seccion">02</bibliomisc><bibliomisc role="tipo-capitulo">capitulo</bibliomisc></info>
+<para>
+  La web prometió acceso universal y trajo, al mismo tiempo, una fragilidad inesperada. Un documento publicado en un servidor se volvía accesible para cualquiera con una conexión, pero la dirección que llevaba hasta él podía dejar de funcionar en cualquier momento. Este capítulo explica por qué ocurre eso y cómo respondieron los primeros sistemas pensados para resolverlo: el Handle System y los PURL.
+</para>
+<section xml:id="cap-75.por-que-se-rompen-los-enlaces">
+  <title>Por qué se rompen los enlaces</title>
+  <para>
+    Una URL (Uniform Resource Locator) es una dirección: indica en qué servidor y en qué ruta está un recurso. No dice qué es el recurso, sino dónde se lo encuentra hoy. Por eso basta un cambio cualquiera para que deje de servir: la institución rediseña su sitio, migra a otra plataforma, cambia de dominio, reorganiza sus carpetas o, simplemente, deja de pagar el servidor.
+  </para>
+  <para>
+    El problema no es menor ni pertenece al pasado. Un estudio del Pew Research Center publicado en 2024 encontró que más de un tercio de las páginas web que existían en 2013 ya no estaban disponibles una década después <biblioref linkend="bib-pew2024"/>. Para la comunicación científica, esto significa citas que llevan a ninguna parte y referencias que ya no permiten verificar lo que se afirma.
+  </para>
+  <para>
+    La arquitectura de la web distingue dos funciones que en la práctica suelen confundirse. Un URI (Uniform Resource Identifier) es cualquier cadena que identifica un recurso <biblioref linkend="bib-bernerslee2005"/>. Una URL es un URI que, además, dice cómo llegar a él. Un URN (Uniform Resource Name) es un URI que nombra un recurso con independencia de dónde esté. La pregunta de los años noventa fue cómo tener nombres estables, del tipo URN, que pudieran convertirse en cada momento en direcciones vigentes, del tipo URL.
+  </para>
+</section>
+<section xml:id="cap-75.la-respuesta-comun-un-nivel-intermedio">
+  <title>La respuesta común: un nivel intermedio</title>
+  <para>
+    Todas las soluciones de esa década comparten una idea: interponer un nivel intermedio entre el nombre y la dirección. El documento recibe un identificador que no cambia. Un servicio, llamado <emphasis role="strong">resolutor</emphasis>, mantiene un registro que asocia ese identificador con la dirección actual del documento. Quien consulta el identificador llega al resolutor, y el resolutor lo redirige al lugar donde el documento está hoy.
+  </para>
+  <para>
+    El mecanismo tiene una consecuencia que conviene subrayar desde ahora, porque recorre todo el libro: <emphasis role="strong">la persistencia depende de que alguien actualice el registro.</emphasis> Si el documento se muda y nadie avisa al resolutor, el identificador lleva a una dirección muerta, igual que una URL común. El nivel intermedio no elimina el trabajo de mantenimiento; lo concentra en un lugar donde puede hacerse.
+  </para>
+</section>
+<section xml:id="cap-75.el-handle-system">
+  <title>El Handle System</title>
+  <para>
+    El Handle System nació de un marco conceptual para servicios distribuidos de objetos digitales, propuesto por Robert Kahn y Robert Wilensky en 1995 <biblioref linkend="bib-kahn1995"/>. Lo desarrolló la Corporation for National Research Initiatives (CNRI), en Estados Unidos, y su descripción técnica se publicó como RFC 3650 en 2003 <biblioref linkend="bib-sun2003"/>.
+  </para>
+  <para>
+    Un handle tiene dos partes separadas por una barra: un prefijo, que identifica a la institución que administra el espacio de nombres, y un sufijo, que identifica al objeto dentro de ese espacio. Por ejemplo, en <literal>20.500.12345/abcd</literal> el prefijo es <literal>20.500.12345</literal>.
+  </para>
+  <para>
+    El diseño es descentralizado en un sentido preciso: cada institución gestiona sus propios handles. Pero hay un registro global que asigna los prefijos, y quien lo administra tiene un lugar central en el sistema. Hoy ese registro, el Global Handle Registry, está a cargo de la DONA Foundation, con sede en Ginebra <biblioref linkend="bib-dona2025"/>. Esa combinación de gestión local y raíz central reaparecerá en los capítulos sobre gobernanza.
+  </para>
+  <para>
+    El Handle System tuvo una adopción amplia en el mundo de los repositorios. La mayoría de los repositorios construidos con el software DSpace usan handles para identificar sus objetos <biblioref linkend="bib-sayao2007"/>. Y, sobre todo, el Handle System es la infraestructura sobre la que se construyó el DOI, tema del capítulo siguiente.
+  </para>
+</section>
+<section xml:id="cap-75.los-purl">
+  <title>Los PURL</title>
+  <para>
+    Los PURL (Persistent Uniform Resource Locators) fueron desarrollados por OCLC y presentados en 1996 <biblioref linkend="bib-shafer1996"/>. Su idea es más simple que la del Handle System: un PURL es una URL común que, en lugar de apuntar al recurso, apunta a un servidor de resolución, y ese servidor redirige a la dirección vigente mediante el mecanismo normal de redirección de la web. No requiere software especial del lado de quien consulta.
+  </para>
+  <para>
+    La historia de los PURL ofrece el primer ejemplo claro de la fragilidad institucional de estos sistemas. Entre 2015 y 2016, la administración del servicio pasó de OCLC al Internet Archive <biblioref linkend="bib-internetarchive2016"/>. Los identificadores siguieron funcionando, pero solo porque otra institución aceptó hacerse cargo. Si nadie lo hubiera hecho, todos los PURL emitidos durante dos décadas habrían quedado sin resolutor.
+  </para>
+</section>
+<section xml:id="cap-75.lo-que-deja-esta-etapa">
+  <title>Lo que deja esta etapa</title>
+  <para>
+    Los sistemas de los años noventa resolvieron el problema técnico de separar el nombre de la dirección. Pero dejaron a la vista el problema que el capítulo anterior ya anticipaba: un identificador persiste mientras exista una institución que mantenga el registro y una comunidad que lo use. El nivel intermedio desplaza la fragilidad de la URL hacia el resolutor y hacia quien lo sostiene.
+  </para>
+  <para>
+    La pregunta siguiente es quién iba a sostener esos resolutores, y con qué intereses. La respuesta que dominó la comunicación científica vino de la industria editorial.
+  </para>
+</section>
+</chapter><chapter xml:lang="es" xml:id="cap-76"><info>
+  <title>El DOI y la industria editorial</title>
+  
+  
+  
+  
+<bibliomisc role="seccion-libro">a</bibliomisc><bibliomisc role="orden-seccion">03</bibliomisc><bibliomisc role="tipo-capitulo">capitulo</bibliomisc></info>
+<para>
+  A fines de los años noventa, la industria editorial encontró en el Handle System la base para un identificador propio. El resultado fue el DOI (Digital Object Identifier), que en dos décadas se convirtió en el identificador más visible de la comunicación científica. Este capítulo cuenta su origen, explica cómo funciona y reúne las críticas que lo acompañaron desde el comienzo.
+</para>
+<section xml:id="cap-76.un-identificador-nacido-de-la-industria">
+  <title>Un identificador nacido de la industria</title>
+  <para>
+    El DOI fue impulsado por la industria editorial y gestionado desde 1998 por la International DOI Foundation <biblioref linkend="bib-idf2000"/>. Su propósito inicial estaba ligado a la gestión de derechos en el entorno digital: identificar contenidos para poder comerciarlos y controlarlos en la red. Los debates de la época en las listas técnicas de Internet registran el anuncio del sistema desarrollado por la asociación de editores estadounidenses <biblioref linkend="bib-mallery1998"/>.
+  </para>
+  <para>
+    Técnicamente, un DOI es un handle. Tiene un prefijo, que comienza siempre con <literal>10.</literal> e identifica al registrante, y un sufijo que el registrante define: <literal>10.xxxx/xxxxx</literal>. Se resuelve a través de <literal>doi.org</literal>, que consulta el registro y redirige a la dirección vigente del contenido.
+  </para>
+</section>
+<section xml:id="cap-76.crossref-y-las-agencias-de-registro">
+  <title>Crossref y las agencias de registro</title>
+  <para>
+    El DOI no se obtiene directamente de la fundación, sino a través de agencias de registro. La más importante para la comunicación científica es Crossref, fundada en 2000 por un grupo de editores. Su nombre legal es Publishers International Linking Association (PILA), una entidad con sede en Estados Unidos <biblioref linkend="bib-crossref2025"/>.
+  </para>
+  <para>
+    Para una editorial, tener DOI significa hacerse miembro de Crossref (directamente o a través de un patrocinador), pagar una cuota anual y una tarifa por cada registro, depositar los metadatos de cada publicación y mantener actualizada la dirección a la que apunta cada DOI. Más adelante se sumaron otras agencias, como DataCite para los datos de investigación, que se tratan en el capítulo 5.
+  </para>
+</section>
+<section xml:id="cap-76.el-desplazamiento-del-sici">
+  <title>El desplazamiento del SICI</title>
+  <para>
+    El DOI no llegó a un terreno vacío. En la década de 1980, el Serials Industry Systems Advisory Committee (SISAC) había diseñado el SICI (Serial Item and Contribution Identifier), un código para identificar artículos dentro de publicaciones seriadas <biblioref linkend="bib-sisac1988"/>. Un SICI tiene la forma <literal>0363-0277(1995)120:3&lt;15:AAOOTW&gt;2.0.TX;2</literal> y, a diferencia del DOI, se construye a partir de datos del propio artículo: el ISSN de la revista, el año, el volumen, el número, la página y las iniciales del título.
+  </para>
+  <para>
+    El SICI era técnicamente funcional y no dependía de un registro central: cualquiera podía calcularlo a partir de la cita. Aun así, el DOI lo desplazó como forma de identificar artículos <biblioref linkend="bib-coyle2006"/>. No lo desplazó una falla técnica, sino la integración con los sistemas de las grandes editoriales y el respaldo de los principales actores del mercado.
+  </para>
+  <para>
+    El caso deja una advertencia que vale para todo el libro: un identificador puede ser sólido y estar bien adoptado y, aun así, quedar fuera de uso si otro sistema reúne más poder institucional. La persistencia de un esquema, como la de cada identificador, no está garantizada por su calidad técnica.
+  </para>
+</section>
+<section xml:id="cap-76.las-criticas-desde-el-comienzo">
+  <title>Las críticas desde el comienzo</title>
+  <para>
+    Las críticas al DOI son tan antiguas como el DOI. En los debates del IETF (Internet Engineering Task Force), el ingeniero Joe Touch señaló en 2000 que un DOI solo es útil si la entidad que lo registró actualiza el registro cuando el documento cambia de lugar, y que dura lo mismo que la organización con la que se registra, y no más <biblioref linkend="bib-touch2000"/>. Contó, además, que al revisar su propia lista de publicaciones terminó quitando los DOI, porque le resultaban menos confiables que las propias URL.
+  </para>
+  <para>
+    En 2005, John R. Levine, también participante del IETF, fue más lejos: sostuvo que el ISBN y el DOI no son simples códigos, sino claves de una base de datos <biblioref linkend="bib-levine2005"/>. La distinción importa. Un identificador en sentido estricto nombra un objeto; una clave de base de datos solo tiene sentido dentro del sistema que la administra, y vale mientras ese sistema exista y quiera mantenerla.
+  </para>
+  <para>
+    Estudios posteriores sobre la persistencia de los identificadores de la web académica confirmaron que el comportamiento de los DOI al resolverse no es tan uniforme como su promesa sugiere <biblioref linkend="bib-klein2020"/>, <biblioref linkend="bib-klein2022"/>.
+  </para>
+</section>
+<section xml:id="cap-76.la-paradoja-del-doi">
+  <title>La paradoja del DOI</title>
+  <para>
+    El DOI reúne una paradoja que atraviesa el resto del libro. Es el identificador más utilizado porque es el que la industria editorial controla y promueve. Y es frágil por la misma razón: su persistencia depende de que cada editor mantenga sus registros, y de que la infraestructura que lo sostiene siga existiendo con las mismas reglas.
+  </para>
+  <para>
+    Para quien trabaja en edición, la consecuencia es práctica. Asignar un DOI no termina en el depósito: es un compromiso de mantenimiento. Cada cambio de plataforma, de dominio o de sistema de gestión de la revista obliga a actualizar los registros. Un DOI que apunta a una dirección muerta es, a los ojos del lector, una promesa incumplida de la editorial.
+  </para>
+</section>
+<section xml:id="cap-76.lo-que-deja-esta-etapa">
+  <title>Lo que deja esta etapa</title>
+  <para>
+    Con el DOI, la identificación persistente dejó de ser un problema técnico de bibliotecarios e ingenieros y pasó a ser parte del negocio editorial. Esa decisión fijó para las décadas siguientes quién controla la infraestructura, cuánto cuesta participar y bajo qué jurisdicción opera el sistema.
+  </para>
+  <para>
+    No todos aceptaron ese modelo. Al mismo tiempo que el DOI se expandía, bibliotecas y archivos construían alternativas basadas en otra idea: la identificación como servicio público. De ellas trata la parte siguiente.
+  </para>
+</section>
+</chapter><chapter xml:lang="es" xml:id="cap-77"><info>
+  <title>Las alternativas públicas: ARK, URN:NBN y las bibliotecas nacionales</title>
+  
+  
+  
+  
+<bibliomisc role="seccion-libro">a</bibliomisc><bibliomisc role="orden-seccion">04</bibliomisc><bibliomisc role="tipo-capitulo">capitulo</bibliomisc></info>
+<para>
+  Mientras el DOI se consolidaba como identificador de la industria editorial, bibliotecas y archivos desarrollaban otra respuesta. Su punto de partida era distinto: la identificación persistente como parte de la misión pública de preservar y dar acceso, no como un servicio que se compra. Este capítulo presenta los dos esquemas que encarnan esa idea, el ARK y el URN:NBN, y las decisiones de algunas bibliotecas nacionales que los adoptaron.
+</para>
+<section xml:id="cap-77.ark-identificar-sin-pagar-a-un-tercero">
+  <title>ARK: identificar sin pagar a un tercero</title>
+  <para>
+    El ARK (Archival Resource Key) fue desarrollado en 2001 por John Kunze y R. P. Channing Rodgers <biblioref linkend="bib-kunze2003"/>; su especificación se mantiene como borrador en el IETF <biblioref linkend="bib-kunze2022"/>. Desde temprano quedó asociado a la California Digital Library, que lo impulsó durante dos décadas.
+  </para>
+  <para>
+    Un ARK tiene esta forma:
+  </para>
+  <para>
+    <literal>https://example.org/ark:/12345/x54xz321</literal>
+  </para>
+  <para>
+    El componente <literal>ark:</literal> indica que se trata de un ARK. El número que sigue, <literal>12345</literal> en el ejemplo, es el NAAN (Name Assigning Authority Number): identifica a la institución autorizada a asignar nombres. El resto es el nombre que esa institución le dio al recurso.
+  </para>
+  <para>
+    Tres rasgos distinguen al ARK del DOI:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">No hay tarifas.</emphasis> Obtener un NAAN es gratuito, y la institución asigna sus propios ARK sin pagar por cada uno.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">La resolución puede ser local.</emphasis> Un ARK puede resolverse en el propio servidor de la institución, sin pasar por un resolutor central. También existe un resolutor global, <literal>n2t.net</literal>, para quien lo prefiera.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Puede identificar cualquier cosa.</emphasis> Recursos digitales, objetos físicos e incluso entidades abstractas.
+      </para>
+    </listitem>
+  </itemizedlist>
+  <para>
+    La autonomía tiene un costo propio: la institución debe mantener sus servidores, garantizar su disponibilidad y actualizar sus registros. El ARK no elimina el trabajo de la persistencia; lo deja en manos de quien asigna los nombres.
+  </para>
+  <para>
+    Según la ARK Alliance, en 2023 más de mil organizaciones usaban ARK <biblioref linkend="bib-arkalliance2023"/>. Tras el retiro de John Kunze en 2022, la iniciativa <emphasis>ARKs in the Open</emphasis> trasladó parte de las responsabilidades operativas desde la California Digital Library a una coalición más amplia, con organizaciones como Lyrasis. El capítulo 7 vuelve sobre esa transición, porque matiza la lectura del ARK como alternativa enteramente independiente del ecosistema del DOI.
+  </para>
+</section>
+<section xml:id="cap-77.urnnbn-el-identificador-de-las-bibliotecas-nacionales">
+  <title>URN:NBN: el identificador de las bibliotecas nacionales</title>
+  <para>
+    El URN:NBN (Uniform Resource Name: National Bibliography Number) es un espacio de nombres dentro del sistema de URN, pensado para las bibliografías nacionales. Se registró ante el IETF en 2001 con la RFC 3188, gestionada por la Biblioteca Nacional de Finlandia en nombre de las conferencias de bibliotecarios nacionales europeos (CENL) y de directores de bibliotecas nacionales (CDNL). La RFC 8458, de 2018, actualizó esa especificación <biblioref linkend="bib-hakala2018"/>.
+  </para>
+  <para>
+    Su forma es <literal>urn:nbn:&lt;código de país&gt;-&lt;número asignado&gt;</literal>. El código de país garantiza la unicidad global, y cada biblioteca nacional administra el subespacio de su país. Según la RFC 8458, el espacio de nombres está disponible sin costo para las bibliotecas nacionales, que pueden permitir a otras organizaciones asignar URN:NBN y usar sus servicios de resolución, en forma gratuita o con tarifas que cubran el mantenimiento <biblioref linkend="bib-hakala2018"/>.
+  </para>
+  <para>
+    Su ventaja principal para una bibliografía nacional es que cubre lo que otros identificadores normalizados dejan afuera: el URN:NBN puede asignarse a recursos para los que el ISBN o el ISSN no se aplican.
+  </para>
+  <para>
+    Hoy el URN:NBN está en uso en bibliotecas nacionales de trece países europeos: Austria, Croacia, Chequia, Eslovenia, Finlandia, Alemania, Hungría, Italia, Letonia, Noruega, Países Bajos, Suecia y Suiza <biblioref linkend="bib-issn2024"/>. Algunos casos muestran cómo funciona en la práctica:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Finlandia.</emphasis> La Biblioteca Nacional ofrece URN gratuitos a instituciones de educación superior y de patrimonio cultural, y mantiene desde 2007 el resolutor nacional <literal>urn.fi</literal>. En el ámbito académico finlandés es el identificador más usado en los repositorios institucionales.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Suecia.</emphasis> La Kungliga biblioteket administra el espacio <literal>urn:nbn:se</literal>, integrado con DiVA, el repositorio académico que asigna un URN:NBN a cada publicación depositada.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Alemania.</emphasis> La Deutsche Nationalbibliothek administra <literal>urn:nbn:de</literal> y ofrece un servicio de resolución para Alemania y Suiza en <literal>nbn-resolving.org</literal>.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Noruega y Croacia.</emphasis> Mantienen sus propios resolutores, en <literal>urn.nb.no</literal> y <literal>urn.nsk.hr</literal>.
+      </para>
+    </listitem>
+  </itemizedlist>
+  <para>
+    El modelo tiene un límite: cada país necesita su propio resolutor, y para resolver un URN:NBN hay que saber a cuál consultar. La CENL promovió por eso un servicio común para descubrir el resolutor de cada país <biblioref linkend="bib-cenl2023"/>. El problema de unificar la resolución de esquemas distintos se retoma en el epílogo.
+  </para>
+</section>
+<section xml:id="cap-77.la-decision-de-la-biblioteca-nacional-de-francia">
+  <title>La decisión de la Biblioteca Nacional de Francia</title>
+  <para>
+    La Bibliothèque nationale de France (BnF) ofrece el caso más claro de una decisión razonada. En 2006 hizo un análisis de requisitos basado en riesgos para elegir un sistema de identificación persistente <biblioref linkend="bib-bermes2006"/>. Dos criterios fueron decisivos:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Independencia financiera</emphasis> de la autoridad que asigna los nombres, lo que descartó los identificadores sujetos a tarifas, como el DOI.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Independencia técnica</emphasis>, lo que descartó los que dependían de software especializado o de servicios externos, como el Handle System o los PURL.
+      </para>
+    </listitem>
+  </itemizedlist>
+  <para>
+    La BnF eligió ARK. La razón técnica es elocuente: un ARK puede resolverse en el propio servidor de la biblioteca, sin pasar por <literal>doi.org</literal> o <literal>handle.net</literal>. La BnF observó que esos puntos de resolución son tan frágiles como cualquier nombre de dominio, y que ninguno había demostrado ser tan duradero como <literal>bnf.fr</literal> <biblioref linkend="bib-bermes2006"/>. Hoy los ARK identifican los registros del Catálogo General y los documentos digitales de Gallica <biblioref linkend="bib-bnf2025"/>.
+  </para>
+</section>
+<section xml:id="cap-77.luxemburgo-persist.lu">
+  <title>Luxemburgo: persist.lu</title>
+  <para>
+    La Biblioteca Nacional de Luxemburgo (BnL) lanzó en julio de 2020 <literal>persist.lu</literal>, un servicio basado en ARK <biblioref linkend="bib-bnl2020"/>. Cualquier organización establecida en el país puede crear allí sus propios ARK, si cumple ciertos requisitos técnicos y organizativos. La BnL los asigna al contenido digitalizado y a las publicaciones digitales, como parte de su misión legal de preservar el patrimonio escrito.
+  </para>
+  <para>
+    La elección también surgió de un análisis comparado de ARK, DOI, Handle, PURL y URN:NBN. La BnL, que es además la agencia nacional del ISBN, el ISSN y el ISMN, participa en <emphasis>ARKs in the Open</emphasis> y en su grupo de trabajo técnico.
+  </para>
+</section>
+<section xml:id="cap-77.fuera-de-europa-otros-modelos">
+  <title>Fuera de Europa: otros modelos</title>
+  <para>
+    Fuera de Europa, las bibliotecas nacionales siguieron caminos más diversos, sin un estándar regional común:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Japón.</emphasis> La Biblioteca Nacional de la Dieta asigna identificadores propios (<literal>info:ndljp/pid/</literal>) a los libros y revistas electrónicos de la bibliografía nacional y a los objetos digitales que adquiere, y además asigna DOI a sus reproducciones digitales <biblioref linkend="bib-ndl2025"/>. Combina el control local con la interoperabilidad editorial.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">China.</emphasis> La Biblioteca Nacional desarrolló un identificador propio, el CDOI (Chinese Digital Object Identifier), basado en el Handle System y orientado a los recursos de las bibliotecas públicas <biblioref linkend="bib-nlc2025"/>.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Corea del Sur.</emphasis> La Biblioteca Nacional creó en 2016 un consorcio para asignar ISNI y, en 2021, acordó vincularlo con los sistemas de información sobre investigadores <biblioref linkend="bib-nlk2025"/>.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-77.lo-que-deja-esta-etapa">
+  <title>Lo que deja esta etapa</title>
+  <para>
+    Las alternativas públicas demuestran que la identificación persistente puede sostenerse sin un modelo comercial: con acuerdos institucionales, normas abiertas y cooperación entre bibliotecas. Su fortaleza es la misma que señalaba el capítulo 1: la persistencia se apoya en instituciones con mandato legal y vocación de permanencia.
+  </para>
+  <para>
+    Su debilidad es la fragmentación. Cada biblioteca resuelve sus propios identificadores, y el mundo editorial, que necesita interoperar a escala global, siguió usando mayoritariamente el DOI. En la década siguiente, el ecosistema no se unificó: se multiplicó.
+  </para>
+</section>
+</chapter><chapter xml:lang="es" xml:id="cap-78"><info>
+  <title>La ampliación del ecosistema: de los documentos a todo lo demás</title>
+  
+  
+  
+  
+<bibliomisc role="seccion-libro">a</bibliomisc><bibliomisc role="orden-seccion">05</bibliomisc><bibliomisc role="tipo-capitulo">capitulo</bibliomisc></info>
+<para>
+  Durante la primera década del siglo XXI, los identificadores persistentes se ocupaban sobre todo de documentos: artículos, libros, objetos de un repositorio. A partir de entonces, el ecosistema se extendió en dos direcciones. Hacia los agentes que producen el conocimiento: personas e instituciones. Y hacia todo lo que la investigación genera además de textos: datos, muestras, instrumentos, proyectos y software. Este capítulo sigue esa expansión. Las características de cada identificador se resumen en el anexo <quote>Catálogo de tipos de PID</quote>.
+</para>
+<section xml:id="cap-78.los-datos-como-objetos-citables">
+  <title>Los datos como objetos citables</title>
+  <para>
+    DataCite es una organización internacional que promueve el uso de DOI para los datos de investigación <biblioref linkend="bib-datacite2025"/>. Su aporte fue convertir los datos en objetos que se pueden citar del mismo modo que un artículo, y que por eso pueden reconocerse como productos científicos. DataCite define un conjunto mínimo de metadatos para describir cualquier conjunto de datos: identificador, creador, título, editor, año de publicación y tipo de recurso.
+  </para>
+  <para>
+    El cambio fue importante para la ciencia abierta: los datos dejaron de ser un apéndice del artículo para ser un resultado en sí mismo <biblioref linkend="bib-cousijn2021"/>. Pero DataCite se financia con tarifas, como Crossref, y reproduce la misma barrera de entrada: las instituciones con recursos registran sus datos; las que no los tienen quedan afuera.
+  </para>
+  <para>
+    En paralelo, la comunidad de investigación europea organizó sus propios servicios. El consorcio ePIC (Persistent Identifiers for eResearch), fundado en 2009 por socios europeos, ofrece identificadores basados en el Handle System para la investigación <biblioref linkend="bib-epic2025"/>.
+  </para>
+</section>
+<section xml:id="cap-78.personas-orcid-e-isni">
+  <title>Personas: ORCID e ISNI</title>
+  <para>
+    El problema de saber quién escribió qué es antiguo: homónimos, cambios de nombre, variantes en la transcripción. ORCID (Open Researcher and Contributor ID), lanzado en 2012, propone una solución: un identificador que acompaña a una persona durante toda su carrera, con independencia de sus cambios de nombre o de afiliación <biblioref linkend="bib-meadows2019"/>. Un ORCID tiene dieciséis caracteres; el último es un dígito de control y puede ser una X.
+  </para>
+  <para>
+    ORCID se volvió casi obligatorio en poco tiempo: muchas revistas y agencias de financiación lo piden para enviar manuscritos y proyectos. Esa adopción masiva le da un papel de control. ORCID es una organización sin fines de lucro, pero su gobierno está influido por los mismos actores editoriales que dominan el ecosistema del DOI <biblioref linkend="bib-okune2023"/>. Además, al ofrecer su servicio en países que no tienen un registro propio de investigadores, puede desalentar el desarrollo de registros nacionales; esa práctica recibió críticas de comunidades académicas del Sur Global.
+  </para>
+  <para>
+    El ISNI (International Standard Name Identifier) tiene un alcance más amplio: identifica a creadores y entidades de todo tipo, como autores, artistas, editores e instituciones. Es una norma ISO, la 27729, y lo respalda una agencia internacional que incluye bibliotecas nacionales, entidades de gestión de derechos y editores <biblioref linkend="bib-isni2025"/>. Su estructura permite reunir bajo un mismo registro distintas identidades de una persona. Por su gobierno, que combina actores públicos y privados, es un caso híbrido.
+  </para>
+</section>
+<section xml:id="cap-78.instituciones-ror-y-lei">
+  <title>Instituciones: ROR y LEI</title>
+  <para>
+    ROR (Research Organization Registry) es un registro abierto y gratuito de organizaciones de investigación: universidades, centros de investigación y agencias de financiación <biblioref linkend="bib-ror2025"/>. Permite desambiguar las afiliaciones de los autores, que antes cada editor, repositorio o agencia codificaba a su manera.
+  </para>
+  <para>
+    ROR surgió de la iniciativa Org ID, en la que participaron Crossref, DataCite, ORCID y la California Digital Library. Hoy no es una entidad legal propia: lo operan en conjunto la California Digital Library, Crossref y DataCite, bajo un acuerdo que les da responsabilidad compartida sobre su gobierno, sus operaciones y sus recursos. Es abierto y gratuito, pero lo gobiernan los mismos actores que dominan el DOI, un punto que el capítulo 7 desarrolla.
+  </para>
+  <para>
+    El LEI (Legal Entity Identifier) viene de otro mundo. Es un código de veinte caracteres para entidades jurídicas, basado en la norma ISO 17442, que el G20 adoptó para las transacciones financieras <biblioref linkend="bib-gleif2025"/>. Empezó a usarse en el ámbito académico para identificar a las instituciones que reciben financiamiento o participan de consorcios internacionales. Su respaldo legal le da una alta persistencia institucional, aunque su gobierno responde al cumplimiento normativo y no a la ciencia abierta.
+  </para>
+</section>
+<section xml:id="cap-78.muestras-recursos-e-instrumentos">
+  <title>Muestras, recursos e instrumentos</title>
+  <para>
+    La expansión llegó también a los objetos físicos y a las herramientas de la investigación:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">IGSN</emphasis> (International Generic Sample Number) identifica muestras físicas, sobre todo en geociencias y ciencias ambientales, y permite seguirlas desde la recolección hasta su citación <biblioref linkend="bib-igsn2025"/>.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">RRID</emphasis> (Research Resource Identifiers) identifica recursos de investigación biomédica, como anticuerpos, líneas celulares y organismos modelo, que antes se mencionaban de formas muy variadas. Su forma es <literal>RRID:AB_2783747</literal>, y lo administra la plataforma SciCrunch <biblioref linkend="bib-scicrunch2025"/>.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">PIDINST</emphasis> propone identificadores para instrumentos de investigación, desde un microscopio hasta un telescopio, con el fin de atribuir correctamente los datos que producen <biblioref linkend="bib-pidinst2025"/>.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-78.proyectos-y-software">
+  <title>Proyectos y software</title>
+  <para>
+    <emphasis role="strong">RAiD</emphasis> (Research Activity Identifier), desarrollado por el Australian Research Data Commons, identifica proyectos de investigación y vincula bajo un mismo identificador todo lo que producen: artículos, datos, software, muestras e informes <biblioref linkend="bib-ardc2025"/>. A diferencia de los demás, identifica una actividad que transcurre en el tiempo.
+  </para>
+  <para>
+    Para el software, los <emphasis role="strong">SWHID</emphasis> (SoftWare Hash IDentifiers) identifican el código fuente archivado por Software Heritage <biblioref linkend="bib-softwareheritage2025"/>. Se calculan a partir del propio contenido, mediante una función de hash, y tienen la forma <literal>swh:1:cnt:94a9ed024d3859793618152ea559a168bbcbb5e2</literal>: versión del esquema, tipo de objeto y huella del contenido.
+  </para>
+</section>
+<section xml:id="cap-78.identificadores-que-nacen-del-contenido">
+  <title>Identificadores que nacen del contenido</title>
+  <para>
+    Los SWHID pertenecen a una familia distinta de las anteriores. En la mayoría de los esquemas, una autoridad asigna el identificador. En esta familia, el identificador se calcula a partir del contenido: si el contenido es el mismo, el identificador es el mismo, y cualquier cambio lo modifica. El ISCC (International Standard Content Code), normalizado como ISO 24138, aplica la misma idea a textos, imágenes y audio <biblioref linkend="bib-iscc2025"/>. Estos identificadores sirven para verificar la integridad de un objeto y detectar duplicados, pero no dicen por sí mismos dónde encontrarlo.
+  </para>
+</section>
+<section xml:id="cap-78.la-inteligencia-artificial-como-nuevo-territorio">
+  <title>La inteligencia artificial como nuevo territorio</title>
+  <para>
+    La expansión más reciente alcanza a la inteligencia artificial. Croissant, un formato de metadatos para conjuntos de datos de aprendizaje automático desarrollado por MLCommons, normaliza su descripción para que sean más fáciles de encontrar y de usar <biblioref linkend="bib-mlcommons2023"/>. No es un identificador, pero puede incluir identificadores existentes, como un DOI. Para los modelos, propuestas como las <emphasis>model cards</emphasis> documentan sus características <biblioref linkend="bib-mitchell2019"/>.
+  </para>
+  <para>
+    Los identificadores descentralizados del W3C, que el capítulo 6 presenta, empezaron a usarse para identificar agentes de IA. La identificación persistente se extiende así a entidades no humanas, y con ella se extienden las preguntas sobre quién gobierna esos identificadores.
+  </para>
+</section>
+<section xml:id="cap-78.el-pid-graph">
+  <title>El PID Graph</title>
+  <para>
+    La multiplicación de identificadores tiene sentido si se pueden conectar. Un artículo, con su DOI, debería poder vincularse con sus autores (ORCID), con la institución que lo financió (ROR), con los datos que lo sustentan (DOI de DataCite), con las muestras analizadas (IGSN) y con el proyecto del que forma parte (RAiD). Esa red de relaciones se conoce como PID Graph <biblioref linkend="bib-cousijn2021"/>, y fue uno de los ejes del proyecto europeo FREYA.
+  </para>
+  <para>
+    La realidad está lejos de ese ideal. No todos los sistemas comparten estándares de metadatos, no todos son abiertos y no todos ofrecen interfaces de programación accesibles. La integración entre ORCID, ROR y Crossref está relativamente avanzada; con IGSN, RAiD o PIDINST es mucho más limitada <biblioref linkend="bib-hugo2025"/>.
+  </para>
+</section>
+<section xml:id="cap-78.lo-que-deja-esta-etapa">
+  <title>Lo que deja esta etapa</title>
+  <para>
+    En poco más de una década, el ecosistema pasó de un puñado de esquemas para documentos a una red de identificadores para casi todo lo que interviene en la investigación. Esa diversidad no es un defecto: cada comunidad tiene necesidades propias. Pero tiene dos costos. Exige interoperabilidad, que depende de metadatos abiertos y de acuerdos entre organizaciones. Y concentra poder en quienes controlan los nodos centrales de la red, que en buena parte son los mismos que controlan el DOI.
+  </para>
+  <para>
+    Esa concentración no afecta a todos por igual. Para las instituciones del Sur Global, el ecosistema que se expandía era, sobre todo, una infraestructura ajena y costosa. De ellas y de sus respuestas trata la parte siguiente.
+  </para>
+</section>
+</chapter><chapter xml:lang="es" xml:id="cap-79"><info>
+  <title>El Sur Global y la descentralización</title>
+  
+  
+  
+  
+<bibliomisc role="seccion-libro">a</bibliomisc><bibliomisc role="orden-seccion">06</bibliomisc><bibliomisc role="tipo-capitulo">capitulo</bibliomisc></info>
+<para>
+  La expansión del ecosistema que describió el capítulo anterior tuvo un centro geográfico: organizaciones radicadas en Estados Unidos y Europa, financiadas con tarifas y gobernadas por actores del Norte Global. Para buena parte del mundo, participar de esa infraestructura significó pagar por un servicio ajeno o quedar fuera de él. Este capítulo examina ese costo y las respuestas que surgieron desde América Latina y África.
+</para>
+<section xml:id="cap-79.el-costo-de-la-exclusion">
+  <title>El costo de la exclusión</title>
+  <para>
+    Asignar un DOI cuesta dinero: una cuota de membresía y una tarifa por registro. Para una revista universitaria de América Latina, África o el Sudeste Asiático, ese costo puede ser prohibitivo. En la reunión anual de la Confederation of Open Access Repositories (COAR) de 2024, Lautaro Matas presentó un dato elocuente: en América Latina, solo el <phrase role="cantidad" remap="SI 20 percent">20 %</phrase> de los objetos depositados en repositorios de acceso abierto tiene DOI <biblioref linkend="bib-matas2024"/>. La causa no es la calidad de la ciencia producida, sino la capacidad de pagar por su visibilidad.
+  </para>
+  <para>
+    La exclusión se acumula. Los sistemas de indexación y descubrimiento, que influyen en la visibilidad y el prestigio de investigadores e instituciones, dependen cada vez más de los metadatos asociados a los identificadores. En muchos de esos sistemas, un artículo sin DOI es un artículo invisible.
+  </para>
+  <para>
+    El resultado puede describirse como un ciclo de extractivismo académico. Para ganar visibilidad, los investigadores depositan sus trabajos en repositorios del Norte Global, como Zenodo o Figshare, que asignan DOI sin costo. El conocimiento producido en el Sur se indexa, se cita y se mide en infraestructuras del Norte, y las instituciones que lo produjeron pierden el control sobre sus propios resultados.
+  </para>
+  <para>
+    En África, los informes regionales describen el mismo cuadro: altos costos y falta de infraestructura para asignar y gestionar identificadores, y una dependencia de sistemas basados en tarifas que impone pagos recurrentes y control externo sobre una infraestructura crítica para la investigación <biblioref linkend="bib-unesco2022"/>, <biblioref linkend="bib-libsense2023"/>.
+  </para>
+</section>
+<section xml:id="cap-79.ark-caicyt-un-servicio-publico-en-argentina">
+  <title>ARK-CAICYT: un servicio público en Argentina</title>
+  <para>
+    Desde 2018, el Centro Argentino de Información Científica y Tecnológica (CAICYT), del CONICET, ofrece ARK-CAICYT, un servicio de identificadores persistentes basado en el estándar ARK <biblioref linkend="bib-authier2018"/>. Es gratuito para las publicaciones científicas argentinas: no exige tarifas de asignación ni condiciones comerciales.
+  </para>
+  <para>
+    Su rasgo distintivo es el vínculo con el ISSN: el servicio se apoya en el registro de las publicaciones seriadas del país, que el mismo CAICYT administra como centro nacional del ISSN. Su gobierno es nacional y público, de modo que las decisiones responden a la comunidad científica local. El proyecto sirvió de referencia para otras iniciativas de la región y mostró que es posible una infraestructura de identificación soberana e interoperable <biblioref linkend="bib-authier2023"/>.
+  </para>
+</section>
+<section xml:id="cap-79.dark-el-ark-descentralizado-en-brasil">
+  <title>dARK: el ARK descentralizado en Brasil</title>
+  <para>
+    dARK (decentralized ARK) lleva el modelo ARK hacia la descentralización. Lo desarrolló el Instituto Brasileño de Información en Ciencia y Tecnología (IBICT), con apoyo de LA Referencia, sobre un registro distribuido basado en <emphasis>blockchain</emphasis> <biblioref linkend="bib-segundo2022"/>. La idea es eliminar la dependencia de un servidor central: el registro de los identificadores se replica entre varios nodos.
+  </para>
+  <para>
+    En 2024, dARK pasó del prototipo a la producción, integrado con Oasisbr, una plataforma federada que reúne más de cinco millones de objetos digitales. En la fase piloto, cuatrocientos mil objetos recibieron identificadores dARK <biblioref linkend="bib-marques2025"/>. Mediante el resolutor global de la ARK Alliance, los identificadores siguen siendo interoperables con el resto del ecosistema ARK.
+  </para>
+  <para>
+    Sus desarrolladores plantean la descentralización no solo como una solución técnica, sino como un compromiso con la apertura, la transparencia y el acceso equitativo al conocimiento, y con la identificación persistente como bien público digital <biblioref linkend="bib-marques2025"/>.
+  </para>
+</section>
+<section xml:id="cap-79.pidslink-y-la-hoja-de-ruta-africana">
+  <title>PIDsLink y la hoja de ruta africana</title>
+  <para>
+    En África, la West and Central African Research and Education Network (WACREN) desarrolló PIDsLink, un servicio para asignar y gestionar ARK destinado a las redes nacionales de investigación y educación del continente <biblioref linkend="bib-wacren2025"/>. Ofrece un panel de gestión que no exige conocimientos técnicos especializados y una interfaz de programación para integrarlo con otros sistemas.
+  </para>
+  <para>
+    La elección del ARK no fue casual. Surgió de un análisis de opciones documentado en la hoja de ruta para la implementación de identificadores persistentes en África de la iniciativa LIBSENSE, que consideró al ARK una opción abierta, de bajo costo, interoperable a escala global y con un gobierno transparente <biblioref linkend="bib-libsense2023"/>.
+  </para>
+</section>
+<section xml:id="cap-79.la-africa-pid-alliance-y-docid">
+  <title>La Africa PID Alliance y DOCiD</title>
+  <para>
+    La Africa PID Alliance, una comunidad de especialistas en identificadores persistentes de África y desde África, desarrolló DOCiD (Digital Object Container Identifier), un sistema pensado para el contexto africano <biblioref linkend="bib-africapidalliance2025"/>. La alianza presenta los identificadores como herramientas para proteger la soberanía sobre los datos, asegurar la visibilidad y permitir que el conocimiento africano, incluido el conocimiento indígena, se use en sus propios términos.
+  </para>
+  <para>
+    La alianza estableció vínculos con la ARK Alliance y con la African Library and Information Associations and Institutions (AfLIA) para promover la adopción de identificadores en el continente <biblioref linkend="bib-aflia2025"/>. Es una estrategia de construcción de capacidades locales que no renuncia a la interoperabilidad global.
+  </para>
+</section>
+<section xml:id="cap-79.los-identificadores-descentralizados">
+  <title>Los identificadores descentralizados</title>
+  <para>
+    Los identificadores descentralizados (DID), definidos por el W3C, llevan la descentralización más lejos <biblioref linkend="bib-w3c2022"/>. Un DID puede referirse a cualquier sujeto, sea una persona, una organización o un objeto, y está diseñado para no depender de registros centrales, proveedores de identidad ni autoridades de certificación. Quien controla un DID puede probarlo criptográficamente sin pedir permiso a nadie.
+  </para>
+  <para>
+    Para los contextos donde la soberanía digital es una preocupación central, la promesa es grande. Pero la adopción en la comunicación científica todavía es incipiente, y el gobierno de estos sistemas sigue abierto: quién define los estándares, quién garantiza la interoperabilidad y cómo se resuelven los conflictos.
+  </para>
+</section>
+<section xml:id="cap-79.la-respuesta-de-las-organizaciones-internacionales">
+  <title>La respuesta de las organizaciones internacionales</title>
+  <para>
+    Las organizaciones del ecosistema dominante reconocieron el problema. DataCite creó el Global Access Program para mejorar el acceso y la adopción de identificadores en comunidades de países subrepresentados <biblioref linkend="bib-datacite2025"/>. COAR formó un grupo de trabajo para elaborar un modelo de identificadores más distribuido, que atienda las necesidades de distintas regiones y sea interoperable a escala internacional <biblioref linkend="bib-coar2024"/>.
+  </para>
+  <para>
+    Estos programas son valiosos, pero no tocan el problema estructural. Siguen dependiendo de infraestructuras controladas desde el Norte Global, siguen cobrando tarifas, aunque estén subsidiadas, y siguen sujetando a las instituciones del Sur a decisiones tomadas en otros países.
+  </para>
+  <para>
+    El contraste se ve en las decisiones nacionales. En enero de 2025, la Biblioteca y Archivos Nacionales de los Emiratos Árabes Unidos se incorporó a DataCite y creó un consorcio nacional de DOI <biblioref linkend="bib-nla2025"/>. Es una vía legítima, la de la adopción del estándar dominante, y muestra que la alternativa entre sistema propio e integración al ecosistema global es una decisión política, no solo técnica.
+  </para>
+</section>
+<section xml:id="cap-79.lo-que-deja-esta-etapa">
+  <title>Lo que deja esta etapa</title>
+  <para>
+    Las iniciativas del Sur Global muestran que las alternativas existen y funcionan. ARK-CAICYT prueba que un sistema soberano es posible a escala nacional; dARK, que la descentralización técnica puede eliminar puntos únicos de falla; PIDsLink y DOCiD, que se puede construir capacidad regional sin renunciar a la interoperabilidad.
+  </para>
+  <para>
+    Pero operan dentro de un ecosistema cuyas reglas se deciden en otro lado. Quién decide esas reglas, y qué otras fragilidades tiene la infraestructura global, es el tema del capítulo siguiente.
+  </para>
+</section>
+</chapter><chapter xml:lang="es" xml:id="cap-80"><info>
+  <title>Gobernanza y geopolítica</title>
+  
+  
+  
+  
+<bibliomisc role="seccion-libro">a</bibliomisc><bibliomisc role="orden-seccion">07</bibliomisc><bibliomisc role="tipo-capitulo">capitulo</bibliomisc></info>
+<para>
+  Los capítulos anteriores mostraron que la persistencia de un identificador depende de instituciones. Este capítulo pregunta por esas instituciones: quién las gobierna, bajo qué leyes operan y a qué riesgos están expuestas. La respuesta muestra que la infraestructura de identificadores no es un conjunto de sistemas técnicos independientes, sino una red de organizaciones y personas concentrada en el Norte Global.
+</para>
+<section xml:id="cap-80.el-contrato-social-del-identificador">
+  <title>El contrato social del identificador</title>
+  <para>
+    Un identificador persistente es, ante todo, una promesa: el objeto que nombra podrá encontrarse, citarse y recuperarse en el futuro, aunque cambien la tecnología, la institución o la ubicación. Esa promesa puede describirse como un contrato social. Quien ofrece un servicio de identificadores asume, explícita o implícitamente, una serie de compromisos:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        Se presenta como responsable social, política, legal y técnica del servicio.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Elige los algoritmos y la infraestructura, y define una política sobre ellos.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Responde por cada acto de resolución: cada vez que un identificador lleva a un objeto.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Promete aplicar a largo plazo un conjunto conocido de reglas, públicas o no, sobre cómo se forman y se resuelven los identificadores.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Afirma que podrá mantener la persistencia y la estabilidad del servicio sin un final previsible.
+      </para>
+    </listitem>
+  </itemizedlist>
+  <para>
+    Ningún código asegura por sí mismo esos compromisos. Los asegura, o no, la institución que los asume y el marco político en el que opera.
+  </para>
+</section>
+<section xml:id="cap-80.sanciones-y-jurisdiccion">
+  <title>Sanciones y jurisdicción</title>
+  <para>
+    Crossref, el principal registrador de DOI de la comunicación científica, es una organización radicada en Estados Unidos y está sujeta a sus leyes. Su política de membresía establece que no puede aceptar solicitudes de organizaciones sujetas a sanciones de Estados Unidos, el Reino Unido o la Unión Europea, ni de organizaciones que formen parte del gobierno ruso. Tampoco acepta organizaciones ubicadas en las regiones en disputa de Crimea, Donetsk, Jersón, Lugansk y Zaporiyia, y somete a revisiones adicionales las solicitudes de Rusia y Bielorrusia <biblioref linkend="bib-crossref2025"/>.
+  </para>
+  <para>
+    En la práctica, una institución de un país sancionado no puede obtener DOI a través de Crossref. Sus trabajos quedan fuera del principal circuito de identificación y citación por razones geopolíticas, ajenas a su calidad científica. Angela Okune y Leslie Chan describen el gobierno del DOI como centralizado, comercial y geopolíticamente sesgado <biblioref linkend="bib-okune2023"/>: una infraestructura diseñada en el Norte y para el Norte, donde las necesidades del Sur son, en el mejor de los casos, secundarias.
+  </para>
+  <para>
+    La exposición es también política en un sentido más inmediato. Una infraestructura radicada en un país depende de las decisiones de su gobierno. En Estados Unidos, la orden ejecutiva <emphasis>Restoring Gold Standard Science</emphasis>, de mayo de 2025, revocó las políticas de integridad científica de la administración anterior <biblioref linkend="bib-whitehouse2025"/>. Peter Suber documentó las acciones de la administración Trump en materia de ciencia abierta durante su primer mandato y continúa haciéndolo durante el segundo <biblioref linkend="bib-suber2025"/>. Un cambio de administración, una orden ejecutiva o una sanción pueden alterar las condiciones de acceso a una infraestructura que el resto del mundo usa como si fuera neutral.
+  </para>
+</section>
+<section xml:id="cap-80.quien-decide-los-consejos-de-gobierno">
+  <title>Quién decide: los consejos de gobierno</title>
+  <para>
+    Las páginas de gobierno de Crossref, DataCite, la DOI Foundation, la DONA Foundation, ORCID y ROR permiten reconstruir quién ocupa los puestos de decisión. El cuadro que sigue describe la situación a la fecha de corte de este libro, el 16 de noviembre de 2026, y cambiará con cada renovación de los consejos.
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Crossref</emphasis> tiene un consejo que eligen sus miembros y que se renueva parcialmente cada año. Lo integran representantes de editoriales comerciales, sociedades científicas, agencias de financiación y bibliotecas, entre ellas la California Digital Library. En marzo de 2026 se incorporó Oscar Donde, del Pan Africa Science Journal, el cambio reciente más visible en una composición dominada por actores del Norte Global.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">DataCite</emphasis> se gobierna por sus miembros y un consejo ejecutivo de doce personas. La presencia de instituciones africanas y latinoamericanas es mayor que en Crossref; entre ellas, la Universidad Nacional de Rosario. Su director ejecutivo, Matt Buys, ocupa además un puesto en el consejo de la DOI Foundation.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">La DOI Foundation</emphasis> tiene un consejo integrado por organizaciones, no por personas a título individual: sus agencias de registro y miembros, entre ellos Crossref y DataCite. Las principales agencias son, a la vez, miembros del consejo que las regula.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">La DONA Foundation</emphasis>, con sede en Ginebra, administra el Global Handle Registry. En julio de 2025, Robert Kahn (CNRI) pasó a presidente emérito y Ed Pentz (Crossref) fue elegido presidente.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">ORCID</emphasis> tiene un consejo con mayor presencia del Sur Global que el de Crossref, aunque la presidencia y los puestos clave siguen en instituciones del Norte.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">ROR</emphasis> no tiene consejo propio: lo operan la California Digital Library, Crossref y DataCite. Quienes gobiernan esas organizaciones gobiernan ROR.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-80.las-mismas-personas-los-mismos-nodos">
+  <title>Las mismas personas, los mismos nodos</title>
+  <para>
+    El cruce de los consejos muestra un patrón. Ed Pentz, de Crossref, ocupa puestos en Crossref, la DOI Foundation y la DONA Foundation, y presidió ORCID en sus primeros años. Matt Buys dirige DataCite y forma parte del consejo de la DOI Foundation. John Chodacki, de la California Digital Library, representó a su institución ante Crossref y DataCite, participó en la iniciativa que dio origen a ROR y encabezó la transición de ARK hacia <emphasis>ARKs in the Open</emphasis>.
+  </para>
+  <para>
+    Entre las organizaciones, la California Digital Library es el nodo más conectado: es una de las tres que operan ROR, tiene representación en Crossref y DataCite y administró durante dos décadas la infraestructura de ARK. Eso matiza la lectura del ARK como alternativa soberana: su especificación y su gobierno global se apoyan en instituciones vinculadas con las que gobiernan el ecosistema del DOI. La misma institución, por otra parte, adhirió en 2025 a la Declaración de Barcelona sobre información de investigación abierta <biblioref linkend="bib-barcelona2024"/>, que promueve metadatos abiertos frente a su privatización.
+  </para>
+  <para>
+    Del mapa se desprenden tres observaciones:
+  </para>
+  <orderedlist numeration="arabic" spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Concentración de personas.</emphasis> Un número reducido de nombres se repite de un consejo a otro. No es un detalle administrativo: es la estructura del gobierno.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Arquitectura en capas.</emphasis> ROR depende de Crossref y DataCite, que integran la DOI Foundation, que a su vez opera dentro del Handle System administrado por DONA. Las decisiones sobre organizaciones, objetos y resolución pasan por las mismas manos.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Distribución geográfica.</emphasis> La presidencia, la tesorería y la secretaría de estas organizaciones están en manos de personas radicadas en Estados Unidos y Europa. La representación del Sur Global existe, pero no llega a los puestos de dirección.
+      </para>
+    </listitem>
+  </orderedlist>
+  <para>
+    La consecuencia para las iniciativas del capítulo anterior es directa. ARK-CAICYT, dARK, PIDsLink y DOCiD pueden construir infraestructuras propias, pero las reglas de interoperabilidad, los estándares de metadatos y las políticas de resolución con las que deben conectarse se deciden en foros donde el Sur Global es minoritario.
+  </para>
+</section>
+<section xml:id="cap-80.reproducir-o-confiar-el-problema-de-la-verificacion">
+  <title>Reproducir o confiar: el problema de la verificación</title>
+  <para>
+    Hay otra forma de mirar la centralización, que viene de la relación entre un identificador y los datos que identifica <biblioref linkend="bib-vukolov2021"/>. En el modelo dominante, el identificador surge de una base de datos: el operador lo asigna y es el único responsable de que corresponda al objeto correcto. Ni el resolutor ni el usuario pueden comprobarlo por sí mismos; solo pueden confiar en el operador.
+  </para>
+  <para>
+    Ese modelo funciona mientras la confianza se apoya en la reputación, como en la comunidad científica. Pero entra en tensión con un principio de la ciencia: la verificación independiente. Un identificador que se calcula a partir del contenido, como los que presentó el capítulo 5, permite que cualquiera compruebe que el objeto recibido es el que el identificador nombra <biblioref linkend="bib-vukolov2024"/>. La pregunta de fondo es si la resolución debe poder reproducirse y verificarse, o si debe quedar delegada en el operador como parte del contrato social. La primera opción distribuye la responsabilidad entre los usuarios; la segunda la concentra en quien controla el registro.
+  </para>
+</section>
+<section xml:id="cap-80.datos-sensibles-y-la-inflacion-de-la-responsabilidad">
+  <title>Datos sensibles y la inflación de la responsabilidad</title>
+  <para>
+    Un problema relacionado aparece con los llamados datos sensibles: los que una política institucional, un acuerdo de confidencialidad o una restricción gubernamental declaran cerrados. Lo habitual es que los datos queden ocultos y los metadatos sigan siendo visibles. Pero las categorías de lo sensible tienden a expandirse. Primero se protegen los datos; después, el hecho mismo de que existan; después, los metadatos que los describen y todo lo vinculado con ellos.
+  </para>
+  <para>
+    Ese fenómeno puede llamarse inflación de la responsabilidad. Quien sabe que ciertos datos existen, o que podrían declararse sensibles, puede quedar implícitamente obligado a guardar ese conocimiento, y cualquier operación sobre los metadatos vinculados puede leerse como asumir una responsabilidad legal. Para los identificadores, la consecuencia es concreta: un identificador asociado a metadatos de datos sensibles puede ser aceptable en una jurisdicción e inaceptable en otra al mismo tiempo. El efecto fragmenta el ecosistema y crea zonas privilegiadas a las que solo algunos acceden.
+  </para>
+</section>
+<section xml:id="cap-80.la-fragilidad-fisica">
+  <title>La fragilidad física</title>
+  <para>
+    La persistencia tiene también una dimensión material. Un DOI o un ARK son solo una cadena de caracteres si el resolutor que los procesa no tiene electricidad o si el servidor que guarda los registros quedó dañado. Los centros de datos que sostienen la infraestructura digital están expuestos a eventos climáticos extremos, a fallas de las redes eléctricas y, cada vez más, a conflictos armados que los tratan como infraestructura crítica.
+  </para>
+  <para>
+    Un sistema que concentra sus resolutores y registros en pocos lugares concentra también su riesgo. La lógica que guió el diseño original de Internet, la distribución de nodos con energía y refrigeración independientes, debería aplicarse a la infraestructura de identificadores: resolutores en varias regiones y copias de los registros en jurisdicciones distintas. En un mundo donde la infraestructura digital es un objetivo, la distribución geográfica y la redundancia dejan de ser una opción de diseño y pasan a ser una condición de continuidad.
+  </para>
+</section>
+<section xml:id="cap-80.lo-que-deja-esta-etapa">
+  <title>Lo que deja esta etapa</title>
+  <para>
+    El gobierno de la identificación persistente no es neutral ni disperso. Está concentrado en pocas organizaciones y personas, sometido a la jurisdicción de pocos países y apoyado en una infraestructura física frágil. Cualquier estrategia de persistencia, para una editorial, una biblioteca o un país, tiene que contar con esas condiciones.
+  </para>
+  <para>
+    El capítulo siguiente lleva esa pregunta a un caso concreto: la Argentina, su biblioteca nacional y la posibilidad de un identificador persistente propio.
+  </para>
+</section>
+</chapter><chapter xml:lang="es" xml:id="cap-81"><info>
+  <title>El caso argentino: la Biblioteca Nacional y un identificador propio</title>
+  
+  
+  
+  
+<bibliomisc role="seccion-libro">a</bibliomisc><bibliomisc role="orden-seccion">08</bibliomisc><bibliomisc role="tipo-capitulo">capitulo</bibliomisc></info>
+<para>
+  Este capítulo aplica las preguntas del libro a un caso concreto. La Argentina no tiene un mecanismo claro para identificar y registrar su producción editorial digital. La Biblioteca Nacional Mariano Moreno (BNMM) tiene el mandato de compilar la bibliografía nacional, pero las herramientas legales y técnicas con las que cuenta fueron pensadas para el papel. El capítulo describe esa situación y presenta una propuesta: un sistema de identificación persistente basado en URN:NBN, administrado por la propia biblioteca.
+</para>
+<section xml:id="cap-81.bibliotecas-nacionales-y-bibliografias-nacionales">
+  <title>Bibliotecas nacionales y bibliografías nacionales</title>
+  <para>
+    Las bibliotecas nacionales surgieron en Europa entre los siglos XVI y XIX, ligadas a las colecciones reales y a la formación de los Estados modernos. Rosa María Fernández de Zamora las define como las instituciones responsables de organizar, conservar y difundir el patrimonio bibliográfico y documental de una nación <biblioref linkend="bib-fernandezdezamora1986"/>. Maurice Line advirtió que no hay un modelo único: su definición depende del contexto político y cultural de cada país <biblioref linkend="bib-line1979"/>. Luisa Orera Orera resume sus funciones distintivas en tres: ser depositarias del patrimonio bibliográfico, coordinar el sistema bibliotecario y producir la bibliografía nacional <biblioref linkend="bib-orera1997"/>.
+  </para>
+  <para>
+    En América Latina, las bibliotecas nacionales nacieron con los procesos de independencia y arrastran desde su origen tensiones entre la herencia colonial, los proyectos nacionales y la dependencia de modelos externos <biblioref linkend="bib-soriano2004"/>. Esas tensiones persisten en la debilidad institucional y en la insuficiencia presupuestaria.
+  </para>
+  <para>
+    La bibliografía nacional es el instrumento que registra la producción editorial de un país. Puede ser corriente, si registra lo que se publica a medida que aparece, o retrospectiva, si reconstruye lo publicado en el pasado <biblioref linkend="bib-gonzalez2011"/>. En general rige un criterio territorial: incluye lo publicado en el país, cualquiera sea la nacionalidad de los autores o la lengua. La IFLA la describe como un espejo de la cultura de un país, y aclara que debe incluir todos los tipos de publicaciones, aunque no necesariamente todas las publicaciones <biblioref linkend="bib-ifla2009"/>.
+  </para>
+  <para>
+    La función se ejerce a través de una agencia bibliográfica nacional, que la IFLA define como la unidad responsable de preparar el registro bibliográfico completo y fidedigno de cada nueva publicación del país, según normas internacionales, y de publicarlo con el menor retraso posible <biblioref linkend="bib-ifla1979"/>. En la mayoría de los países, esa agencia es la biblioteca nacional.
+  </para>
+</section>
+<section xml:id="cap-81.el-deposito-legal-y-su-desfase">
+  <title>El depósito legal y su desfase</title>
+  <para>
+    El depósito legal es la herramienta jurídica que permite a la biblioteca nacional reunir lo que se publica. Su eficacia depende de que la ley acompañe los cambios del ecosistema editorial <biblioref linkend="bib-fuentesromero2017"/>. La Conferencia Internacional sobre Servicios Bibliográficos Nacionales, celebrada en Copenhague en 1998, recomendó a los Estados revisar con urgencia su legislación de depósito y redactarla con una terminología amplia, capaz de abarcar todos los tipos de documentos existentes y los que pudieran desarrollarse <biblioref linkend="bib-ifla1998"/>.
+  </para>
+  <para>
+    En la Argentina, el depósito legal está regulado por los artículos 57 a 64 de la Ley 11.723 y por el Decreto 41.223/1934. Establecen la obligación de depositar ejemplares de toda obra publicada, pero se refieren a obras impresas y no contemplan las publicaciones electrónicas. Esos artículos no se han modificado. La Disposición 8/2019 de la Dirección Nacional del Derecho de Autor reguló el registro y el depósito de obras nativas digitales y de ediciones bajo demanda, pero su rango es inferior al de una ley y su cumplimiento depende, en la práctica, de la voluntad de los editores. Cuando una obra se publica a la vez en papel y en digital, el depósito de la versión digital es optativo.
+  </para>
+</section>
+<section xml:id="cap-81.el-isbn-en-manos-privadas">
+  <title>El ISBN en manos privadas</title>
+  <para>
+    El ISBN, el identificador normalizado del libro, lo administra en la Argentina la Cámara Argentina del Libro (CAL), una asociación gremial empresaria sin fines de lucro, que tiene a su cargo la agencia nacional desde 1982 <biblioref linkend="bib-cal2025"/>. Su base de datos se arma con los formularios que completan editores y autores. Según la propia institución, no está obligada a producir registros oficiales ni a cumplir el nivel más alto de descripción, y su fuerte son los libros impresos.
+  </para>
+  <para>
+    El diagnóstico de la BNMM resume la situación con una imagen: si la red del depósito legal deja pasar muchas obras sin registrar, a la del ISBN le ocurre otro tanto <biblioref linkend="bib-bnmm2020"/>. Tres actores deberían coordinarse, la Biblioteca Nacional, la Dirección Nacional del Derecho de Autor y la CAL, y esa coordinación no ha funcionado. Para las publicaciones periódicas, la biblioteca recurre a la Bibliografía Nacional de Publicaciones Periódicas Argentinas Registradas con ISSN (BINPAR).
+  </para>
+  <para>
+    Desde 2020, la BNMM lleva adelante un proyecto para reconstruir la bibliografía nacional retrospectiva e identificar a las autoras y los autores nacidos en el país <biblioref linkend="bib-bnmm2020"/>. El obstáculo estructural sigue siendo el mismo: la producción digital y la que circula fuera de los canales comerciales quedan fuera del registro.
+  </para>
+</section>
+<section xml:id="cap-81.una-deuda-antigua">
+  <title>Una deuda antigua</title>
+  <para>
+    La deuda tiene historia. Josefa Emilia Sabor advertía en 1957 que la bibliografía argentina había comenzado tarde, a mediados del siglo XIX, con trabajos de gran rigor, pero que el siglo XX había marcado un descenso notable. No se había compilado una bibliografía retrospectiva completa, y el único representante de la bibliografía corriente, el <emphasis>Boletín Bibliográfico Nacional</emphasis>, no la reunía en su totalidad <biblioref linkend="bib-sabor1957"/>. Sabor concluía que el país tenía dos tareas pendientes: compilar la bibliografía retrospectiva y mantener al día una bibliografía periódica completa y técnicamente rigurosa. En 1991 volvió sobre el tema y señaló, entre otras causas, la falta de un liderazgo profesional con peso suficiente ante los poderes públicos <biblioref linkend="bib-sabor1991"/>. En 2004, Romanos de Tiratel resumió la situación en el título de su ponencia ante la IFLA: la bibliografía nacional argentina es <quote>una deuda pendiente</quote> <biblioref linkend="bib-romanosdetiratel2004"/>.
+  </para>
+</section>
+<section xml:id="cap-81.el-panorama-internacional">
+  <title>El panorama internacional</title>
+  <para>
+    El National Bibliographic Register de la IFLA permite comparar la situación argentina con la de otros países <biblioref linkend="bib-ifla2021"/>. Su versión de 2021 reúne datos de 48 bibliografías nacionales y muestra que la inclusión de recursos digitales todavía es incipiente:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        Los libros impresos están en todas las bibliografías relevadas; las publicaciones seriadas impresas, en 42.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Solo 13 de las 48 bibliografías declaran criterios de selección para recursos digitales.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        En la mayoría de los casos, la bibliografía nacional se construye con los materiales del depósito legal.
+      </para>
+    </listitem>
+  </itemizedlist>
+  <para>
+    Las bibliotecas nacionales que lograron incorporar los recursos digitales a sus bibliografías desarrollaron infraestructuras de identificación persistente. El URN:NBN, presentado en el capítulo 4, es la herramienta que adoptaron trece bibliotecas nacionales europeas.
+  </para>
+</section>
+<section xml:id="cap-81.la-propuesta-urnnbn-con-czidlo">
+  <title>La propuesta: URN:NBN con CZIDLO</title>
+  <para>
+    Este capítulo sostiene que la Biblioteca Nacional debería desarrollar su propio sistema de identificación persistente basado en URN:NBN. El URN:NBN ofrece cuatro ventajas para la biblioteca:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Persistencia institucional.</emphasis> A diferencia del ISBN, lo administra la propia biblioteca nacional.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Resolución en línea.</emphasis> Está diseñado para resolverse a una dirección web vigente.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Cobertura amplia.</emphasis> Puede asignarse a recursos para los que el ISBN o el ISSN no se aplican <biblioref linkend="bib-hakala2018"/>.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Gratuidad.</emphasis> El espacio de nombres está disponible sin costo para las bibliotecas nacionales.
+      </para>
+    </listitem>
+  </itemizedlist>
+  <para>
+    Para implementarlo hace falta un software de asignación y resolución. Existe uno probado: CZIDLO (CZech IDentification and LOcalization tool), desarrollado por la Biblioteca Nacional de la República Checa entre 2011 y 2012, con financiamiento del Ministerio de Cultura <biblioref linkend="bib-czidlo2025"/>. Sus características principales son estas:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Licencia libre:</emphasis> GNU GPL v3.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Arquitectura:</emphasis> una API central, un proveedor OAI-PMH opcional, un módulo de administración separado y una interfaz web.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Tecnología:</emphasis> Java, Spring y GWT, con PostgreSQL como base de datos y Elasticsearch para búsquedas y estadísticas.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Funciones:</emphasis> asignación de URN:NBN por API o de forma manual, gestión de metadatos y de direcciones, resolución del identificador a la dirección vigente, cuentas de usuario con permisos y recolección masiva de registros por OAI-PMH.
+      </para>
+    </listitem>
+  </itemizedlist>
+  <para>
+    CZIDLO funciona en la República Checa desde hace más de una década. Según datos de 2020, tenía 64 registradores y más de <phrase role="cantidad" remap="num 325000">325 000</phrase> registros activos, y desde entonces se actualizó hasta la versión 4.6. Para la Biblioteca Nacional argentina, su adopción ofrecería un costo bajo, por ser software libre; madurez probada; posibilidad de adaptación; control completo de la infraestructura; y una comunidad de práctica con otras bibliotecas que usan URN:NBN.
+  </para>
+</section>
+<section xml:id="cap-81.los-desafios">
+  <title>Los desafíos</title>
+  <para>
+    La propuesta enfrenta obstáculos concretos: resistencias institucionales, una normativa de depósito legal desactualizada, la capacidad técnica que exige operar el servicio y la sostenibilidad de su financiamiento. Ninguno es técnico en sentido estricto. Todos requieren voluntad política, coordinación entre instituciones y un compromiso sostenido con la preservación del patrimonio.
+  </para>
+</section>
+<section xml:id="cap-81.lo-que-deja-este-caso">
+  <title>Lo que deja este caso</title>
+  <para>
+    El caso argentino reúne en pequeño todas las tensiones del libro. Una función pública, la bibliografía nacional, depende de un identificador administrado por una entidad privada y de una ley pensada para el papel. La alternativa existe, es libre y está probada. Lo que falta no es tecnología, sino una institución dispuesta a sostenerla.
+  </para>
+  <para>
+    Con este caso termina el recorrido histórico. El epílogo mira hacia adelante: qué intentos existen para unificar la resolución de identificadores y qué agenda propone la comunidad del acceso abierto para la próxima década.
+  </para>
+</section>
+</chapter><chapter xml:lang="es" xml:id="cap-82" role="epilogo"><info>
+  <title>Epílogo. Horizontes</title>
+  
+  
+  
+  
+<bibliomisc role="seccion-libro">bm</bibliomisc><bibliomisc role="orden-seccion">10</bibliomisc><bibliomisc role="tipo-capitulo">epilogo</bibliomisc></info>
+<para>
+  El recorrido de este libro termina en un ecosistema diverso, desigual y concentrado. Este epílogo no intenta predecir su futuro, porque la historia de la tecnología está llena de pronósticos fallidos. Se limita a señalar tres direcciones en las que el ecosistema ya se está moviendo y las preguntas que cada una deja abiertas: los intentos de unificar la resolución, la agenda del acceso abierto diamante y el lugar de la inteligencia artificial.
+</para>
+<section xml:id="cap-82.unificar-la-resolucion-los-metaresolvedores">
+  <title>Unificar la resolución: los metaresolvedores</title>
+  <para>
+    Con decenas de esquemas en uso, saber qué resolutor corresponde a cada identificador ya es un problema para una persona, y lo es mucho más para un sistema automatizado que procesa miles de identificadores de tipos distintos. Los metaresolvedores son la respuesta a ese problema.
+  </para>
+  <para>
+    Un metaresolvedor es un servicio web que reconoce en un identificador la información suficiente para saber qué sistema debe resolverlo y redirigir la consulta al resolutor correspondiente <biblioref linkend="bib-juty2020"/>. Si recibe un DOI, lo envía a <literal>doi.org</literal>; si recibe un ARK, al resolutor ARK; si recibe un URN:NBN, al de la biblioteca nacional que lo asignó. Para hacerlo, mantiene un registro de qué autoridades corresponden a cada esquema.
+  </para>
+  <para>
+    La idea no es nueva. En el dominio biomédico, Identifiers.org y N2T.net redirigen identificadores de cientos de bases de datos a sus fuentes <biblioref linkend="bib-juty2020"/>. Entre 2009 y 2011, el proyecto PersID, financiado por Knowledge Exchange, buscó una infraestructura con un servidor central que conectara los resolutores de los países participantes; no se consolidó como servicio permanente, pero sentó bases para la cooperación posterior <biblioref linkend="bib-knowledgeexchange2015"/>.
+  </para>
+  <para>
+    El intento más ambicioso es el PID Meta Resolver (PIDMR) de la European Open Science Cloud (EOSC), desarrollado en el proyecto FAIRCORE4EOSC <biblioref linkend="bib-bingert2024"/>. Recibe un identificador, reconoce a qué sistema corresponde, lo resuelve, valida el proveedor e integra información adicional. Es extensible, para que nuevos proveedores registren sus servicios, y ofrece una interfaz para personas y una API para procesos automatizados.
+  </para>
+  <para>
+    Los metaresolvedores tienen límites claros:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Dependen de un registro activo.</emphasis> Solo resuelven los esquemas que conocen. Un esquema nuevo que no se registra queda afuera, y el metaresolvedor reproduce a otra escala el problema que quería resolver.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Trasladan el punto único de falla.</emphasis> Un metaresolvedor centralizado no elimina la dependencia de un servidor: la sube un nivel.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Tienen su propio gobierno.</emphasis> ¿Quién decide qué esquemas se incluyen y con qué criterios? En el caso del PIDMR, el gobierno está ligado a la EOSC y a las prioridades de la política científica europea, lo que plantea dudas sobre su capacidad para integrar sistemas de otras regiones.
+      </para>
+    </listitem>
+  </itemizedlist>
+  <para>
+    Un metaresolvedor puede ocultar la fragmentación del ecosistema, pero no la resuelve. Tampoco garantiza que el objeto identificado siga existiendo ni que sus metadatos sean correctos.
+  </para>
+</section>
+<section xml:id="cap-82.la-agenda-del-acceso-abierto-diamante">
+  <title>La agenda del acceso abierto diamante</title>
+  <para>
+    La reunión global sobre acceso abierto diamante celebrada en Bengaluru, India, produjo una hoja de ruta y un plan de acción que colocan a los identificadores persistentes en el centro de la infraestructura académica <biblioref linkend="bib-bengaluru2026"/>. El documento los presenta como instrumentos de equidad, y sostiene que eliminar los muros de pago no alcanza si la investigación no puede encontrarse, indexarse ni conectarse a escala global.
+  </para>
+  <para>
+    La hoja de ruta propone cuatro líneas de acción con consecuencias directas para los identificadores:
+  </para>
+  <orderedlist numeration="arabic" spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Infraestructura pública, integrada y resiliente.</emphasis> Infraestructuras abiertas, gobernadas por la comunidad y descentralizadas, protegidas de la apropiación comercial, con ecosistemas de identificadores, preservación a largo plazo y copias en varias jurisdicciones.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Metadatos abiertos y multilingües como bien público.</emphasis> Estándares compartidos, interoperabilidad semántica y vocabularios controlados, con metadatos protegidos de la explotación comercial.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Coordinación de capacidades.</emphasis> Centros regionales que ofrezcan servicios compartidos, formación y asistencia técnica, para que revistas y plataformas cumplan los estándares de interoperabilidad sin quedar excluidas.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Flujos de trabajo interoperables.</emphasis> Circuitos de publicación, revisión y curaduría que permitan seguir las versiones de un trabajo entre plataformas.
+      </para>
+    </listitem>
+  </orderedlist>
+  <para>
+    La hoja de ruta reconoce explícitamente la fragilidad geopolítica que describió el capítulo 7: pide infraestructuras resistentes a la inestabilidad política, con copias en distintas jurisdicciones. Las iniciativas del capítulo 6, como ARK-CAICYT, dARK y PIDsLink, encuentran en ella un marco para proyectarse.
+  </para>
+</section>
+<section xml:id="cap-82.la-inteligencia-artificial">
+  <title>La inteligencia artificial</title>
+  <para>
+    La inteligencia artificial puede automatizar tareas que hoy se hacen a mano: completar metadatos a partir del texto completo, detectar enlaces rotos, sugerir vínculos entre identificadores. Para el PID Graph, eso podría significar conexiones que de otro modo nunca se harían.
+  </para>
+  <para>
+    Pero la automatización tiene riesgos. Una asignación automática sin supervisión puede producir errores difíciles de corregir; los modelos pueden reproducir los sesgos de sus datos de entrenamiento; y los procesos automatizados son más difíciles de auditar. La hoja de ruta de Bengaluru propone tratar las tecnologías emergentes, incluida la inteligencia artificial, como sistemas habilitantes y gobernados por la comunidad, que reduzcan las barreras de participación en lugar de levantarlas <biblioref linkend="bib-bengaluru2026"/>.
+  </para>
+</section>
+<section xml:id="cap-82.la-tesis-otra-vez">
+  <title>La tesis, otra vez</title>
+  <para>
+    Si algo queda claro después de este recorrido, es que un identificador persistente no es una línea de código. Es un acuerdo. Persiste en la medida en que la comunidad que lo usa lo reconoce, la institución que lo administra lo mantiene y el marco político que lo regula lo protege. Así fue con los nombres de las plantas, con las fichas de Otlet, con el ISBN, el DOI y el ARK, y así será con lo que venga.
+  </para>
+  <para>
+    Esa tesis tiene una consecuencia práctica para quien edita. Elegir un identificador es elegir de quién depender. Asignarlo es asumir un compromiso de mantenimiento. Y la persistencia del conocimiento que se publica no se gana con tecnología, sino con instituciones y comunidades que la sostengan. Construirlas, con más apertura, distribución y equidad que las actuales, es una tarea colectiva que excede a cualquier editorial, pero que ninguna puede delegar por completo.
+  </para>
+</section>
+</chapter><appendix xml:lang="es" xml:id="cap-83"><info>
+  <title>Anexo 1. Catálogo de tipos de PID</title>
+  
+  
+  
+  
+<bibliomisc role="seccion-libro">bm</bibliomisc><bibliomisc role="orden-seccion">20</bibliomisc><bibliomisc role="tipo-capitulo">apendice</bibliomisc></info>
+<para>
+  Este anexo reúne en fichas breves los identificadores que aparecen en el libro, para consultarlos después de la lectura. Están agrupados por lo que identifican. Cada ficha indica qué identifica, qué forma tiene, quién lo administra, si tiene costo y en qué capítulo se trata. Los datos corresponden a la fecha de corte del libro, el 16 de noviembre de 2026.
+</para>
+<section xml:id="cap-83.publicaciones">
+  <title>Publicaciones</title>
+  <section xml:id="cap-83.isbn-international-standard-book-number">
+    <title>ISBN (International Standard Book Number)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> una edición determinada de un libro. Cada formato de la edición (impreso, PDF, EPUB) lleva su propio número.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> 13 dígitos.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> agencias nacionales; en la Argentina, la Cámara Argentina del Libro.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Norma:</emphasis> ISO 2108.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 1 y 8.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.issn-international-standard-serial-number">
+    <title>ISSN (International Standard Serial Number)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> el título de una publicación seriada, no cada número ni cada artículo.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> ocho caracteres en dos grupos de cuatro; el último es un dígito de control y puede ser una X.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> una red de centros nacionales coordinada desde París.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Norma:</emphasis> ISO 3297.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 1.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.issn-l-linking-issn">
+    <title>ISSN-L (Linking ISSN)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> el conjunto de formatos de una misma publicación seriada (impreso, en línea), bajo un solo número.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Introducido:</emphasis> en 2007.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 1.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.doi-digital-object-identifier">
+    <title>DOI (Digital Object Identifier)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> cualquier objeto registrado: artículos, libros, capítulos, datos, software.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> <literal>10.xxxx/xxxxx</literal>; se resuelve en <literal>doi.org</literal>.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> la DOI Foundation, a través de agencias de registro como Crossref y DataCite.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Costo:</emphasis> cuota de membresía y tarifa por registro.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Base técnica:</emphasis> el Handle System.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 3, 6 y 7.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+</section>
+<section xml:id="cap-83.infraestructuras-de-resolucion">
+  <title>Infraestructuras de resolución</title>
+  <section xml:id="cap-83.handle-system">
+    <title>Handle System</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> objetos digitales en general; es la base del DOI.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> <literal>prefijo/sufijo</literal>, por ejemplo <literal>20.500.12345/abcd</literal>.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> cada institución sus propios handles; el registro global de prefijos, la DONA Foundation (Ginebra). Lo desarrolló CNRI.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Uso típico:</emphasis> repositorios construidos con DSpace.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 2.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.purl-persistent-uniform-resource-locator">
+    <title>PURL (Persistent Uniform Resource Locator)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> recursos web, mediante una URL que redirige a la dirección vigente.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> desde 2015-2016, el Internet Archive; antes, OCLC.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 2.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.ark-archival-resource-key">
+    <title>ARK (Archival Resource Key)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> recursos digitales, objetos físicos o entidades abstractas.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> <literal>https://ejemplo.org/ark:/NAAN/nombre</literal>. El NAAN (Name Assigning Authority Number) identifica a la institución que asigna.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> cada institución sus propios ARK; la especificación, la ARK Alliance. Resolutor global optativo: <literal>n2t.net</literal>.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Costo:</emphasis> sin tarifas.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 4 y 6.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.urnnbn-uniform-resource-name-national-bibliography-number">
+    <title>URN:NBN (Uniform Resource Name: National Bibliography Number)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> recursos registrados por una bibliografía nacional, incluidos los que no tienen ISBN ni ISSN.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> <literal>urn:nbn:&lt;código de país&gt;-&lt;número&gt;</literal>.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> cada biblioteca nacional su subespacio. Especificación: RFC 3188 (2001) y RFC 8458 (2018).
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Costo:</emphasis> gratuito para las bibliotecas nacionales.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 4 y 8.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+</section>
+<section xml:id="cap-83.personas-e-instituciones">
+  <title>Personas e instituciones</title>
+  <section xml:id="cap-83.orcid-open-researcher-and-contributor-id">
+    <title>ORCID (Open Researcher and Contributor ID)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> a investigadores y autores.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> 16 caracteres; el último es un dígito de control y puede ser una X.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> ORCID, organización sin fines de lucro. Lanzado en 2012.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 5.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.isni-international-standard-name-identifier">
+    <title>ISNI (International Standard Name Identifier)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> a creadores y entidades: autores, artistas, editores, instituciones.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> 16 caracteres.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Norma:</emphasis> ISO 27729.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 4 y 5.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.ror-research-organization-registry">
+    <title>ROR (Research Organization Registry)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> a organizaciones de investigación.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> la California Digital Library, Crossref y DataCite, en conjunto.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Costo:</emphasis> abierto y gratuito.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 5 y 7.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.lei-legal-entity-identifier">
+    <title>LEI (Legal Entity Identifier)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> a entidades jurídicas, sobre todo en transacciones financieras.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> 20 caracteres.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Norma:</emphasis> ISO 17442.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 5.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+</section>
+<section xml:id="cap-83.datos-muestras-recursos-e-instrumentos">
+  <title>Datos, muestras, recursos e instrumentos</title>
+  <section xml:id="cap-83.doi-de-datacite">
+    <title>DOI de DataCite</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> conjuntos de datos y otros resultados de investigación.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Metadatos mínimos:</emphasis> identificador, creador, título, editor, año de publicación y tipo de recurso.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Costo:</emphasis> tarifas de registro; existe un programa de acceso para países subrepresentados.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 5 y 6.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.igsn-international-generic-sample-number">
+    <title>IGSN (International Generic Sample Number)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> muestras físicas, sobre todo en geociencias y ciencias ambientales.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 5.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.rrid-research-resource-identifier">
+    <title>RRID (Research Resource Identifier)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> recursos de investigación biomédica: anticuerpos, líneas celulares, organismos modelo.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> <literal>RRID:AB_2783747</literal>.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> SciCrunch.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 5.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.pidinst">
+    <title>PIDINST</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> instrumentos de investigación.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 5.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+</section>
+<section xml:id="cap-83.proyectos-y-software">
+  <title>Proyectos y software</title>
+  <section xml:id="cap-83.raid-research-activity-identifier">
+    <title>RAiD (Research Activity Identifier)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> proyectos de investigación y los vincula con sus resultados.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> Australian Research Data Commons.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 5.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.swhid-software-hash-identifier">
+    <title>SWHID (SoftWare Hash IDentifier)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> código fuente archivado en Software Heritage.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> <literal>swh:1:cnt:&lt;huella&gt;</literal>; se calcula a partir del contenido.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 5.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.iscc-international-standard-content-code">
+    <title>ISCC (International Standard Content Code)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> contenidos digitales (texto, imagen, audio) a partir del propio contenido.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Norma:</emphasis> ISO 24138.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 5.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+</section>
+<section xml:id="cap-83.identificadores-descentralizados-y-regionales">
+  <title>Identificadores descentralizados y regionales</title>
+  <section xml:id="cap-83.did-decentralized-identifier">
+    <title>DID (Decentralized Identifier)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> cualquier sujeto que su controlador determine.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Rasgo distintivo:</emphasis> no depende de registros centrales; el control se prueba criptográficamente.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Especificación:</emphasis> W3C.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 5 y 6.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.ark-caicyt">
+    <title>ARK-CAICYT</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> publicaciones científicas argentinas.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> el CAICYT (CONICET), desde 2018.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Costo:</emphasis> gratuito.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 6.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.dark-decentralized-ark">
+    <title>dARK (decentralized ARK)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> objetos digitales, con un registro distribuido basado en <emphasis>blockchain</emphasis>.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> IBICT (Brasil), con apoyo de LA Referencia.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 6.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.pidslink">
+    <title>PIDsLink</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> objetos de las redes nacionales de investigación y educación africanas, mediante ARK.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> WACREN.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 6.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.docid-digital-object-container-identifier">
+    <title>DOCiD (Digital Object Container Identifier)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> la producción académica y el conocimiento indígena africanos.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> la Africa PID Alliance.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 6.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.cdoi-chinese-digital-object-identifier">
+    <title>CDOI (Chinese Digital Object Identifier)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> recursos de las bibliotecas públicas de China.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> la Biblioteca Nacional de China; se basa en el Handle System.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 4.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+</section>
+</appendix><appendix xml:lang="es" xml:id="cap-84"><info>
+  <title>Anexo 2. Guía práctica para el flujo editorial</title>
+  
+  
+  
+  
+<bibliomisc role="seccion-libro">bm</bibliomisc><bibliomisc role="orden-seccion">30</bibliomisc><bibliomisc role="tipo-capitulo">apendice</bibliomisc></info>
+<para>
+  Este anexo traduce las ideas del libro a decisiones y controles concretos del trabajo editorial. Está pensado para consultarse durante la producción de un libro o de un número de revista. No reemplaza las instrucciones de cada agencia de registro, que cambian con el tiempo y deben consultarse en sus fuentes oficiales.
+</para>
+<section xml:id="cap-84.antes-de-publicar-elegir">
+  <title>Antes de publicar: elegir</title>
+  <para>
+    Elegir un identificador es elegir de quién depender. Conviene responder estas preguntas antes de asignar ninguno:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">¿Qué se va a identificar?</emphasis> El libro completo, cada capítulo, cada artículo, los datos asociados.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">¿Quién va a mantener los registros?</emphasis> Todo identificador exige actualizar su destino cuando el contenido cambia de lugar. Hay que saber quién lo hará, y durante cuánto tiempo.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">¿Cuánto cuesta, y durante cuánto tiempo?</emphasis> Las cuotas de membresía y las tarifas por registro son recurrentes.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">¿Bajo qué jurisdicción opera el servicio?</emphasis> Las sanciones y las políticas del país donde está radicado el servicio pueden afectar el acceso.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">¿Hay una alternativa pública disponible?</emphasis> Un servicio nacional, como ARK-CAICYT en la Argentina, o un repositorio institucional con sus propios identificadores.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-84.libros">
+  <title>Libros</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">ISBN por formato.</emphasis> Cada formato de una edición lleva su propio ISBN: el impreso, el PDF y el EPUB. Una nueva edición lleva números nuevos.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">DOI por libro y por capítulo.</emphasis> Si se usa DOI, puede asignarse al libro completo y también a cada capítulo, lo que permite citar y medir los capítulos por separado.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Coherencia de metadatos.</emphasis> Título, autores, fecha y editorial deben coincidir en todos los registros: el de la agencia del ISBN, el depósito del DOI, el catálogo y el propio libro.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-84.autoria-y-afiliacion">
+  <title>Autoría y afiliación</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">ORCID verificado.</emphasis> Pedir a cada autor su ORCID y comprobar en <literal>orcid.org</literal> que el registro corresponde a esa persona. Un dígito equivocado lleva a otro investigador.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">ROR de las instituciones.</emphasis> Registrar la afiliación con su identificador ROR, además del nombre, para que no dependa de cómo se escribió.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Una sola forma por persona.</emphasis> El nombre del autor debe escribirse igual en toda la obra y en todos los metadatos.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-84.referencias-bibliograficas">
+  <title>Referencias bibliográficas</title>
+  <para>
+    El aparato de referencias es el lugar donde los identificadores se ponen a prueba. Para el corrector, cada identificador de una referencia es un dato que se verifica, no un adorno:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Forma de enlace.</emphasis> El DOI se escribe como enlace completo: <literal>https://doi.org/10.xxxx/xxxxx</literal>.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Que resuelva.</emphasis> Cada DOI, ARK o handle de la lista de referencias debe llevar a algún lugar.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Que lleve a la obra citada.</emphasis> No basta con que resuelva: tiene que llevar al trabajo que la referencia describe. Un error en un dígito puede llevar a otro artículo.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Que exista.</emphasis> Las referencias generadas o completadas con herramientas automáticas, incluida la inteligencia artificial, pueden contener identificadores inventados con forma correcta. Toda referencia se coteja con su fuente.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Coherencia con el texto.</emphasis> Cada cita del texto debe tener su referencia, y cada referencia, al menos una cita.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-84.en-el-marcado">
+  <title>En el marcado</title>
+  <para>
+    Si la producción pasa por XML, los identificadores tienen elementos propios. En JATS, por ejemplo:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        El DOI de una publicación o de una referencia va en <literal>&lt;pub-id pub-id-type="doi"&gt;</literal>.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        El ORCID de un autor va en <literal>&lt;contrib-id contrib-id-type="orcid"&gt;</literal>.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        El ROR de una institución va en <literal>&lt;institution-id institution-id-type="ror"&gt;</literal>.
+      </para>
+    </listitem>
+  </itemizedlist>
+  <para>
+    Marcar los identificadores en sus elementos, y no solo como texto, permite que los sistemas de indexación los lean y que el PID Graph conecte la publicación con sus autores, sus instituciones y sus referencias.
+  </para>
+</section>
+<section xml:id="cap-84.despues-de-publicar-mantener">
+  <title>Después de publicar: mantener</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Cada mudanza obliga a actualizar.</emphasis> Un cambio de plataforma, de dominio o de sistema de gestión de la revista exige actualizar el destino de todos los identificadores asignados. Conviene planificarlo como parte de la migración.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Controles periódicos.</emphasis> Revisar cada tanto que los identificadores propios sigan resolviendo y lleven al contenido correcto.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Preservar el objeto.</emphasis> Un identificador no preserva nada: si el contenido desaparece, el identificador lleva a un error. La identificación tiene que ir acompañada de una política de preservación.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-84.lista-de-control">
+  <title>Lista de control</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        Se decidió qué identificar, con qué esquema y quién mantiene los registros.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Cada formato del libro tiene su ISBN.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Los ORCID de los autores están verificados.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Las afiliaciones llevan su ROR.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Todos los identificadores de las referencias resuelven y llevan a la obra citada.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Los identificadores están marcados en sus elementos en el XML.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Los metadatos coinciden en todos los registros.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Hay un plan para actualizar los registros si cambia la plataforma.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+</appendix><glossary xml:lang="es" xml:id="cap-85"><info>
+  <title>Glosario</title>
+  
+  
+  
+  
+<bibliomisc role="seccion-libro">bm</bibliomisc><bibliomisc role="orden-seccion">40</bibliomisc><bibliomisc role="tipo-capitulo">glosario</bibliomisc></info>
+<para>
+  Términos y siglas que se usan en el libro. Los identificadores particulares tienen su ficha en el anexo 1.
+</para>
+<glossdiv><title>A</title>
+<glossentry xml:id="cap-85.gl-abn-agencia-bibliografica-nacional">
+<glossterm>ABN (agencia bibliográfica nacional)</glossterm>
+<glossdef><para>
+  Unidad responsable de preparar el registro bibliográfico de cada publicación de un país y de publicarlo en la bibliografía nacional. Suele ser la biblioteca nacional.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="cap-85.gl-agencia-de-registro">
+<glossterm>Agencia de registro</glossterm>
+<glossdef><para>
+  Organización autorizada a asignar identificadores de un esquema y a mantener sus registros. Crossref y DataCite son agencias de registro del DOI.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>B</title>
+<glossentry xml:id="cap-85.gl-bibliografia-nacional">
+<glossterm>Bibliografía nacional</glossterm>
+<glossdef><para>
+  Registro de la producción editorial de un país. Es corriente si registra lo que se publica a medida que aparece, y retrospectiva si reconstruye lo publicado en el pasado.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>C</title>
+<glossentry xml:id="cap-85.gl-cdl-california-digital-library">
+<glossterm>CDL (California Digital Library)</glossterm>
+<glossdef><para>
+  Biblioteca digital de la Universidad de California. Impulsó el ARK durante dos décadas y es una de las tres organizaciones que operan ROR.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="cap-85.gl-coar-confederation-of-open-access-repositories">
+<glossterm>COAR (Confederation of Open Access Repositories)</glossterm>
+<glossdef><para>
+  Asociación internacional de repositorios de acceso abierto.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="cap-85.gl-contrato-social-del-identificador">
+<glossterm>Contrato social del identificador</glossterm>
+<glossdef><para>
+  Conjunto de compromisos que asume quien ofrece un servicio de identificadores: mantener la resolución, aplicar reglas conocidas y garantizar la continuidad del servicio.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="cap-85.gl-crossref">
+<glossterm>Crossref</glossterm>
+<glossdef><para>
+  La principal agencia de registro de DOI para la comunicación científica, radicada en Estados Unidos.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>D</title>
+<glossentry xml:id="cap-85.gl-datacite">
+<glossterm>DataCite</glossterm>
+<glossdef><para>
+  Agencia de registro de DOI especializada en datos de investigación.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="cap-85.gl-deposito-legal">
+<glossterm>Depósito legal</glossterm>
+<glossdef><para>
+  Obligación legal de entregar ejemplares de lo que se publica a una institución depositaria, por lo general la biblioteca nacional.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="cap-85.gl-dona-foundation">
+<glossterm>DONA Foundation</glossterm>
+<glossdef><para>
+  Fundación con sede en Ginebra que administra el registro global del Handle System.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>E</title>
+<glossentry xml:id="cap-85.gl-enlace-roto">
+<glossterm>Enlace roto</glossterm>
+<glossdef><para>
+  Enlace que ya no lleva al recurso al que apuntaba, porque el recurso cambió de lugar o desapareció.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="cap-85.gl-eosc-european-open-science-cloud">
+<glossterm>EOSC (European Open Science Cloud)</glossterm>
+<glossdef><para>
+  Iniciativa europea para conectar infraestructuras de investigación abiertas.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>I</title>
+<glossentry xml:id="cap-85.gl-identificador-persistente-pid">
+<glossterm>Identificador persistente (PID)</glossterm>
+<glossdef><para>
+  Cadena de caracteres que nombra de manera única y duradera un objeto, una persona o una organización, y permite encontrarlo a lo largo del tiempo aunque cambie su ubicación. La sigla, del inglés <emphasis>persistent identifier</emphasis>, es invariable en plural: <quote>los PID</quote>.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="cap-85.gl-inflacion-de-la-responsabilidad">
+<glossterm>Inflación de la responsabilidad</glossterm>
+<glossdef><para>
+  Expansión progresiva de lo que se considera sensible: de los datos a su existencia, y de ahí a los metadatos vinculados, con la consecuente responsabilidad para quien los conoce o los maneja.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>M</title>
+<glossentry xml:id="cap-85.gl-metadatos">
+<glossterm>Metadatos</glossterm>
+<glossdef><para>
+  Datos que describen un objeto: título, autores, fecha, tipo, identificadores. Un identificador sin metadatos no dice qué nombra.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="cap-85.gl-metaresolvedor">
+<glossterm>Metaresolvedor</glossterm>
+<glossdef><para>
+  Servicio que reconoce el esquema de un identificador y redirige la consulta al resolutor correspondiente.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>N</title>
+<glossentry xml:id="cap-85.gl-naan-name-assigning-authority-number">
+<glossterm>NAAN (Name Assigning Authority Number)</glossterm>
+<glossdef><para>
+  Número que identifica, dentro de un ARK, a la institución autorizada a asignar nombres.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>P</title>
+<glossentry xml:id="cap-85.gl-pid-graph">
+<glossterm>PID Graph</glossterm>
+<glossdef><para>
+  Red de relaciones entre identificadores que conecta publicaciones, personas, instituciones, datos, muestras y proyectos.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>R</title>
+<glossentry xml:id="cap-85.gl-resolutor">
+<glossterm>Resolutor</glossterm>
+<glossdef><para>
+  Servicio que recibe un identificador y redirige a la dirección vigente del objeto que nombra.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>S</title>
+<glossentry xml:id="cap-85.gl-soberania-digital">
+<glossterm>Soberanía digital</glossterm>
+<glossdef><para>
+  Capacidad de una institución, una región o un país de controlar su propia infraestructura de identificación y de datos, sin depender exclusivamente de actores externos.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>U</title>
+<glossentry xml:id="cap-85.gl-uri-uniform-resource-identifier">
+<glossterm>URI (Uniform Resource Identifier)</glossterm>
+<glossdef><para>
+  Cualquier cadena que identifica un recurso en la web. Las URL y los URN son tipos de URI.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="cap-85.gl-url-uniform-resource-locator">
+<glossterm>URL (Uniform Resource Locator)</glossterm>
+<glossdef><para>
+  URI que indica dónde está un recurso y cómo llegar a él.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="cap-85.gl-urn-uniform-resource-name">
+<glossterm>URN (Uniform Resource Name)</glossterm>
+<glossdef><para>
+  URI que nombra un recurso con independencia de su ubicación.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+</glossary></book>

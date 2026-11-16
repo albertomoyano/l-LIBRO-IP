@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-02-la-web-de-los-noventa.md" sha256="c812fca573808c6e5f5378c5fb604db395ddc59fe9e6fb864de0fa8d8407d655"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-75"><info>
+  <title>La web de los noventa: la fragilidad del enlace</title>
+  <bibliomisc role="seccion-libro">a</bibliomisc>
+  <bibliomisc role="orden-seccion">02</bibliomisc>
+  <bibliomisc role="tipo-capitulo">capitulo</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+</info>
+<para>
+  La web prometió acceso universal y trajo, al mismo tiempo, una fragilidad inesperada. Un documento publicado en un servidor se volvía accesible para cualquiera con una conexión, pero la dirección que llevaba hasta él podía dejar de funcionar en cualquier momento. Este capítulo explica por qué ocurre eso y cómo respondieron los primeros sistemas pensados para resolverlo: el Handle System y los PURL.
+</para>
+<section xml:id="cap-75.por-que-se-rompen-los-enlaces">
+  <title>Por qué se rompen los enlaces</title>
+  <para>
+    Una URL (Uniform Resource Locator) es una dirección: indica en qué servidor y en qué ruta está un recurso. No dice qué es el recurso, sino dónde se lo encuentra hoy. Por eso basta un cambio cualquiera para que deje de servir: la institución rediseña su sitio, migra a otra plataforma, cambia de dominio, reorganiza sus carpetas o, simplemente, deja de pagar el servidor.
+  </para>
+  <para>
+    El problema no es menor ni pertenece al pasado. Un estudio del Pew Research Center publicado en 2024 encontró que más de un tercio de las páginas web que existían en 2013 ya no estaban disponibles una década después <biblioref linkend="bib-pew2024"/>. Para la comunicación científica, esto significa citas que llevan a ninguna parte y referencias que ya no permiten verificar lo que se afirma.
+  </para>
+  <para>
+    La arquitectura de la web distingue dos funciones que en la práctica suelen confundirse. Un URI (Uniform Resource Identifier) es cualquier cadena que identifica un recurso <biblioref linkend="bib-bernerslee2005"/>. Una URL es un URI que, además, dice cómo llegar a él. Un URN (Uniform Resource Name) es un URI que nombra un recurso con independencia de dónde esté. La pregunta de los años noventa fue cómo tener nombres estables, del tipo URN, que pudieran convertirse en cada momento en direcciones vigentes, del tipo URL.
+  </para>
+</section>
+<section xml:id="cap-75.la-respuesta-comun-un-nivel-intermedio">
+  <title>La respuesta común: un nivel intermedio</title>
+  <para>
+    Todas las soluciones de esa década comparten una idea: interponer un nivel intermedio entre el nombre y la dirección. El documento recibe un identificador que no cambia. Un servicio, llamado <emphasis role="strong">resolutor</emphasis>, mantiene un registro que asocia ese identificador con la dirección actual del documento. Quien consulta el identificador llega al resolutor, y el resolutor lo redirige al lugar donde el documento está hoy.
+  </para>
+  <para>
+    El mecanismo tiene una consecuencia que conviene subrayar desde ahora, porque recorre todo el libro: <emphasis role="strong">la persistencia depende de que alguien actualice el registro.</emphasis> Si el documento se muda y nadie avisa al resolutor, el identificador lleva a una dirección muerta, igual que una URL común. El nivel intermedio no elimina el trabajo de mantenimiento; lo concentra en un lugar donde puede hacerse.
+  </para>
+</section>
+<section xml:id="cap-75.el-handle-system">
+  <title>El Handle System</title>
+  <para>
+    El Handle System nació de un marco conceptual para servicios distribuidos de objetos digitales, propuesto por Robert Kahn y Robert Wilensky en 1995 <biblioref linkend="bib-kahn1995"/>. Lo desarrolló la Corporation for National Research Initiatives (CNRI), en Estados Unidos, y su descripción técnica se publicó como RFC 3650 en 2003 <biblioref linkend="bib-sun2003"/>.
+  </para>
+  <para>
+    Un handle tiene dos partes separadas por una barra: un prefijo, que identifica a la institución que administra el espacio de nombres, y un sufijo, que identifica al objeto dentro de ese espacio. Por ejemplo, en <literal>20.500.12345/abcd</literal> el prefijo es <literal>20.500.12345</literal>.
+  </para>
+  <para>
+    El diseño es descentralizado en un sentido preciso: cada institución gestiona sus propios handles. Pero hay un registro global que asigna los prefijos, y quien lo administra tiene un lugar central en el sistema. Hoy ese registro, el Global Handle Registry, está a cargo de la DONA Foundation, con sede en Ginebra <biblioref linkend="bib-dona2025"/>. Esa combinación de gestión local y raíz central reaparecerá en los capítulos sobre gobernanza.
+  </para>
+  <para>
+    El Handle System tuvo una adopción amplia en el mundo de los repositorios. La mayoría de los repositorios construidos con el software DSpace usan handles para identificar sus objetos <biblioref linkend="bib-sayao2007"/>. Y, sobre todo, el Handle System es la infraestructura sobre la que se construyó el DOI, tema del capítulo siguiente.
+  </para>
+</section>
+<section xml:id="cap-75.los-purl">
+  <title>Los PURL</title>
+  <para>
+    Los PURL (Persistent Uniform Resource Locators) fueron desarrollados por OCLC y presentados en 1996 <biblioref linkend="bib-shafer1996"/>. Su idea es más simple que la del Handle System: un PURL es una URL común que, en lugar de apuntar al recurso, apunta a un servidor de resolución, y ese servidor redirige a la dirección vigente mediante el mecanismo normal de redirección de la web. No requiere software especial del lado de quien consulta.
+  </para>
+  <para>
+    La historia de los PURL ofrece el primer ejemplo claro de la fragilidad institucional de estos sistemas. Entre 2015 y 2016, la administración del servicio pasó de OCLC al Internet Archive <biblioref linkend="bib-internetarchive2016"/>. Los identificadores siguieron funcionando, pero solo porque otra institución aceptó hacerse cargo. Si nadie lo hubiera hecho, todos los PURL emitidos durante dos décadas habrían quedado sin resolutor.
+  </para>
+</section>
+<section xml:id="cap-75.lo-que-deja-esta-etapa">
+  <title>Lo que deja esta etapa</title>
+  <para>
+    Los sistemas de los años noventa resolvieron el problema técnico de separar el nombre de la dirección. Pero dejaron a la vista el problema que el capítulo anterior ya anticipaba: un identificador persiste mientras exista una institución que mantenga el registro y una comunidad que lo use. El nivel intermedio desplaza la fragilidad de la URL hacia el resolutor y hacia quien lo sostiene.
+  </para>
+  <para>
+    La pregunta siguiente es quién iba a sostener esos resolutores, y con qué intereses. La respuesta que dominó la comunicación científica vino de la industria editorial.
+  </para>
+</section>
+</chapter>

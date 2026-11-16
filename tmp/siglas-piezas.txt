@@ -1,0 +1,13 @@
+pieza	jats/c-fm-10-introduccion.xml
+pieza	jats/c-a-01-antes-de-lo-digital.xml
+pieza	jats/c-a-02-la-web-de-los-noventa.xml
+pieza	jats/c-a-03-el-doi-y-la-industria-editorial.xml
+pieza	jats/c-a-04-alternativas-publicas.xml
+pieza	jats/c-a-05-ampliacion-del-ecosistema.xml
+pieza	jats/c-a-06-sur-global-y-descentralizacion.xml
+pieza	jats/c-a-07-gobernanza-y-geopolitica.xml
+pieza	jats/c-a-08-el-caso-argentino.xml
+pieza	jats/c-bm-10-epilogo.xml
+pieza	jats/c-bm-20-catalogo-de-pid.xml
+pieza	jats/c-bm-30-guia-flujo-editorial.xml
+pieza	jats/c-bm-40-glosario.xml

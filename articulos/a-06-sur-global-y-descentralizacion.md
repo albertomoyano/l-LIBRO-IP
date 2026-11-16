@@ -1,5 +1,3 @@
-# El Sur Global y la descentralización
-
 La expansión del ecosistema que describió el capítulo anterior tuvo un centro geográfico: organizaciones radicadas en Estados Unidos y Europa, financiadas con tarifas y gobernadas por actores del Norte Global. Para buena parte del mundo, participar de esa infraestructura significó pagar por un servicio ajeno o quedar fuera de él. Este capítulo examina ese costo y las respuestas que surgieron desde América Latina y África.
 
 ## El costo de la exclusión
@@ -10,7 +8,7 @@ La exclusión se acumula. Los sistemas de indexación y descubrimiento, que infl
 
 El resultado puede describirse como un ciclo de extractivismo académico. Para ganar visibilidad, los investigadores depositan sus trabajos en repositorios del Norte Global, como Zenodo o Figshare, que asignan DOI sin costo. El conocimiento producido en el Sur se indexa, se cita y se mide en infraestructuras del Norte, y las instituciones que lo produjeron pierden el control sobre sus propios resultados.
 
-En África, los informes regionales describen el mismo cuadro: altos costos y falta de infraestructura para asignar y gestionar identificadores, y una dependencia de sistemas basados en tarifas que impone pagos recurrentes y control externo sobre una infraestructura crítica para la investigación [@unesco2022; @libsense2023].
+En África, los informes regionales describen el mismo cuadro: altos costos y falta de infraestructura para asignar y gestionar identificadores, y una dependencia de sistemas basados en tarifas que impone pagos recurrentes y control externo sobre una infraestructura crítica para la investigación [@libsense2023].
 
 ## ARK-CAICYT: un servicio público en Argentina
 
@@ -46,7 +44,7 @@ Para los contextos donde la soberanía digital es una preocupación central, la 
 
 ## La respuesta de las organizaciones internacionales
 
-Las organizaciones del ecosistema dominante reconocieron el problema. DataCite creó el Global Access Program para mejorar el acceso y la adopción de identificadores en comunidades de países subrepresentados [@datacite2025]. COAR formó un grupo de trabajo para elaborar un modelo de identificadores más distribuido, que atienda las necesidades de distintas regiones y sea interoperable a escala internacional [@coar2024].
+Las organizaciones del ecosistema dominante reconocieron el problema. DataCite creó el Global Access Program para mejorar el acceso y la adopción de identificadores en comunidades de países subrepresentados [@datacite2025]. COAR formó un grupo de trabajo para elaborar un modelo de identificadores más distribuido, que atienda las necesidades de distintas regiones y sea interoperable a escala internacional [@5222-COAR2023].
 
 Estos programas son valiosos, pero no tocan el problema estructural. Siguen dependiendo de infraestructuras controladas desde el Norte Global, siguen cobrando tarifas, aunque estén subsidiadas, y siguen sujetando a las instituciones del Sur a decisiones tomadas en otros países.
 

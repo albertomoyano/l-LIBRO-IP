@@ -1,4 +1,3 @@
-# Antes de lo digital: nombrar para encontrar
 
 La pregunta que responden los identificadores persistentes es anterior a la computación. ¿Cómo se nombra una cosa para que otra persona, en otro lugar y en otro tiempo, pueda encontrarla y saber que es la misma? Mucho antes de que existieran la URL, el DOI o el Handle, distintas comunidades ya habían dado respuestas a esa pregunta.
 

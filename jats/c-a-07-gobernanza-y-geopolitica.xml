@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-07-gobernanza-y-geopolitica.md" sha256="aa6d7aabc1c5c6c9b6ead7ef65da02c084a0e6a0ba63532bd095ecc585663aa6"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-80"><info>
+  <title>Gobernanza y geopolítica</title>
+  <bibliomisc role="seccion-libro">a</bibliomisc>
+  <bibliomisc role="orden-seccion">07</bibliomisc>
+  <bibliomisc role="tipo-capitulo">capitulo</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+</info>
+<para>
+  Los capítulos anteriores mostraron que la persistencia de un identificador depende de instituciones. Este capítulo pregunta por esas instituciones: quién las gobierna, bajo qué leyes operan y a qué riesgos están expuestas. La respuesta muestra que la infraestructura de identificadores no es un conjunto de sistemas técnicos independientes, sino una red de organizaciones y personas concentrada en el Norte Global.
+</para>
+<section xml:id="cap-80.el-contrato-social-del-identificador">
+  <title>El contrato social del identificador</title>
+  <para>
+    Un identificador persistente es, ante todo, una promesa: el objeto que nombra podrá encontrarse, citarse y recuperarse en el futuro, aunque cambien la tecnología, la institución o la ubicación. Esa promesa puede describirse como un contrato social. Quien ofrece un servicio de identificadores asume, explícita o implícitamente, una serie de compromisos:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        Se presenta como responsable social, política, legal y técnica del servicio.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Elige los algoritmos y la infraestructura, y define una política sobre ellos.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Responde por cada acto de resolución: cada vez que un identificador lleva a un objeto.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Promete aplicar a largo plazo un conjunto conocido de reglas, públicas o no, sobre cómo se forman y se resuelven los identificadores.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Afirma que podrá mantener la persistencia y la estabilidad del servicio sin un final previsible.
+      </para>
+    </listitem>
+  </itemizedlist>
+  <para>
+    Ningún código asegura por sí mismo esos compromisos. Los asegura, o no, la institución que los asume y el marco político en el que opera.
+  </para>
+</section>
+<section xml:id="cap-80.sanciones-y-jurisdiccion">
+  <title>Sanciones y jurisdicción</title>
+  <para>
+    Crossref, el principal registrador de DOI de la comunicación científica, es una organización radicada en Estados Unidos y está sujeta a sus leyes. Su política de membresía establece que no puede aceptar solicitudes de organizaciones sujetas a sanciones de Estados Unidos, el Reino Unido o la Unión Europea, ni de organizaciones que formen parte del gobierno ruso. Tampoco acepta organizaciones ubicadas en las regiones en disputa de Crimea, Donetsk, Jersón, Lugansk y Zaporiyia, y somete a revisiones adicionales las solicitudes de Rusia y Bielorrusia <biblioref linkend="bib-crossref2025"/>.
+  </para>
+  <para>
+    En la práctica, una institución de un país sancionado no puede obtener DOI a través de Crossref. Sus trabajos quedan fuera del principal circuito de identificación y citación por razones geopolíticas, ajenas a su calidad científica. Angela Okune y Leslie Chan describen el gobierno del DOI como centralizado, comercial y geopolíticamente sesgado <biblioref linkend="bib-okune2023"/>: una infraestructura diseñada en el Norte y para el Norte, donde las necesidades del Sur son, en el mejor de los casos, secundarias.
+  </para>
+  <para>
+    La exposición es también política en un sentido más inmediato. Una infraestructura radicada en un país depende de las decisiones de su gobierno. En Estados Unidos, la orden ejecutiva <emphasis>Restoring Gold Standard Science</emphasis>, de mayo de 2025, revocó las políticas de integridad científica de la administración anterior <biblioref linkend="bib-whitehouse2025"/>. Peter Suber documentó las acciones de la administración Trump en materia de ciencia abierta durante su primer mandato y continúa haciéndolo durante el segundo <biblioref linkend="bib-suber2025"/>. Un cambio de administración, una orden ejecutiva o una sanción pueden alterar las condiciones de acceso a una infraestructura que el resto del mundo usa como si fuera neutral.
+  </para>
+</section>
+<section xml:id="cap-80.quien-decide-los-consejos-de-gobierno">
+  <title>Quién decide: los consejos de gobierno</title>
+  <para>
+    Las páginas de gobierno de Crossref, DataCite, la DOI Foundation, la DONA Foundation, ORCID y ROR permiten reconstruir quién ocupa los puestos de decisión. El cuadro que sigue describe la situación a la fecha de corte de este libro, el 16 de noviembre de 2026, y cambiará con cada renovación de los consejos.
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Crossref</emphasis> tiene un consejo que eligen sus miembros y que se renueva parcialmente cada año. Lo integran representantes de editoriales comerciales, sociedades científicas, agencias de financiación y bibliotecas, entre ellas la California Digital Library. En marzo de 2026 se incorporó Oscar Donde, del Pan Africa Science Journal, el cambio reciente más visible en una composición dominada por actores del Norte Global.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">DataCite</emphasis> se gobierna por sus miembros y un consejo ejecutivo de doce personas. La presencia de instituciones africanas y latinoamericanas es mayor que en Crossref; entre ellas, la Universidad Nacional de Rosario. Su director ejecutivo, Matt Buys, ocupa además un puesto en el consejo de la DOI Foundation.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">La DOI Foundation</emphasis> tiene un consejo integrado por organizaciones, no por personas a título individual: sus agencias de registro y miembros, entre ellos Crossref y DataCite. Las principales agencias son, a la vez, miembros del consejo que las regula.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">La DONA Foundation</emphasis>, con sede en Ginebra, administra el Global Handle Registry. En julio de 2025, Robert Kahn (CNRI) pasó a presidente emérito y Ed Pentz (Crossref) fue elegido presidente.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">ORCID</emphasis> tiene un consejo con mayor presencia del Sur Global que el de Crossref, aunque la presidencia y los puestos clave siguen en instituciones del Norte.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">ROR</emphasis> no tiene consejo propio: lo operan la California Digital Library, Crossref y DataCite. Quienes gobiernan esas organizaciones gobiernan ROR.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-80.las-mismas-personas-los-mismos-nodos">
+  <title>Las mismas personas, los mismos nodos</title>
+  <para>
+    El cruce de los consejos muestra un patrón. Ed Pentz, de Crossref, ocupa puestos en Crossref, la DOI Foundation y la DONA Foundation, y presidió ORCID en sus primeros años. Matt Buys dirige DataCite y forma parte del consejo de la DOI Foundation. John Chodacki, de la California Digital Library, representó a su institución ante Crossref y DataCite, participó en la iniciativa que dio origen a ROR y encabezó la transición de ARK hacia <emphasis>ARKs in the Open</emphasis>.
+  </para>
+  <para>
+    Entre las organizaciones, la California Digital Library es el nodo más conectado: es una de las tres que operan ROR, tiene representación en Crossref y DataCite y administró durante dos décadas la infraestructura de ARK. Eso matiza la lectura del ARK como alternativa soberana: su especificación y su gobierno global se apoyan en instituciones vinculadas con las que gobiernan el ecosistema del DOI. La misma institución, por otra parte, adhirió en 2025 a la Declaración de Barcelona sobre información de investigación abierta <biblioref linkend="bib-barcelona2024"/>, que promueve metadatos abiertos frente a su privatización.
+  </para>
+  <para>
+    Del mapa se desprenden tres observaciones:
+  </para>
+  <orderedlist numeration="arabic" spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Concentración de personas.</emphasis> Un número reducido de nombres se repite de un consejo a otro. No es un detalle administrativo: es la estructura del gobierno.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Arquitectura en capas.</emphasis> ROR depende de Crossref y DataCite, que integran la DOI Foundation, que a su vez opera dentro del Handle System administrado por DONA. Las decisiones sobre organizaciones, objetos y resolución pasan por las mismas manos.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Distribución geográfica.</emphasis> La presidencia, la tesorería y la secretaría de estas organizaciones están en manos de personas radicadas en Estados Unidos y Europa. La representación del Sur Global existe, pero no llega a los puestos de dirección.
+      </para>
+    </listitem>
+  </orderedlist>
+  <para>
+    La consecuencia para las iniciativas del capítulo anterior es directa. ARK-CAICYT, dARK, PIDsLink y DOCiD pueden construir infraestructuras propias, pero las reglas de interoperabilidad, los estándares de metadatos y las políticas de resolución con las que deben conectarse se deciden en foros donde el Sur Global es minoritario.
+  </para>
+</section>
+<section xml:id="cap-80.reproducir-o-confiar-el-problema-de-la-verificacion">
+  <title>Reproducir o confiar: el problema de la verificación</title>
+  <para>
+    Hay otra forma de mirar la centralización, que viene de la relación entre un identificador y los datos que identifica <biblioref linkend="bib-vukolov2021"/>. En el modelo dominante, el identificador surge de una base de datos: el operador lo asigna y es el único responsable de que corresponda al objeto correcto. Ni el resolutor ni el usuario pueden comprobarlo por sí mismos; solo pueden confiar en el operador.
+  </para>
+  <para>
+    Ese modelo funciona mientras la confianza se apoya en la reputación, como en la comunidad científica. Pero entra en tensión con un principio de la ciencia: la verificación independiente. Un identificador que se calcula a partir del contenido, como los que presentó el capítulo 5, permite que cualquiera compruebe que el objeto recibido es el que el identificador nombra <biblioref linkend="bib-vukolov2024"/>. La pregunta de fondo es si la resolución debe poder reproducirse y verificarse, o si debe quedar delegada en el operador como parte del contrato social. La primera opción distribuye la responsabilidad entre los usuarios; la segunda la concentra en quien controla el registro.
+  </para>
+</section>
+<section xml:id="cap-80.datos-sensibles-y-la-inflacion-de-la-responsabilidad">
+  <title>Datos sensibles y la inflación de la responsabilidad</title>
+  <para>
+    Un problema relacionado aparece con los llamados datos sensibles: los que una política institucional, un acuerdo de confidencialidad o una restricción gubernamental declaran cerrados. Lo habitual es que los datos queden ocultos y los metadatos sigan siendo visibles. Pero las categorías de lo sensible tienden a expandirse. Primero se protegen los datos; después, el hecho mismo de que existan; después, los metadatos que los describen y todo lo vinculado con ellos.
+  </para>
+  <para>
+    Ese fenómeno puede llamarse inflación de la responsabilidad. Quien sabe que ciertos datos existen, o que podrían declararse sensibles, puede quedar implícitamente obligado a guardar ese conocimiento, y cualquier operación sobre los metadatos vinculados puede leerse como asumir una responsabilidad legal. Para los identificadores, la consecuencia es concreta: un identificador asociado a metadatos de datos sensibles puede ser aceptable en una jurisdicción e inaceptable en otra al mismo tiempo. El efecto fragmenta el ecosistema y crea zonas privilegiadas a las que solo algunos acceden.
+  </para>
+</section>
+<section xml:id="cap-80.la-fragilidad-fisica">
+  <title>La fragilidad física</title>
+  <para>
+    La persistencia tiene también una dimensión material. Un DOI o un ARK son solo una cadena de caracteres si el resolutor que los procesa no tiene electricidad o si el servidor que guarda los registros quedó dañado. Los centros de datos que sostienen la infraestructura digital están expuestos a eventos climáticos extremos, a fallas de las redes eléctricas y, cada vez más, a conflictos armados que los tratan como infraestructura crítica.
+  </para>
+  <para>
+    Un sistema que concentra sus resolutores y registros en pocos lugares concentra también su riesgo. La lógica que guió el diseño original de Internet, la distribución de nodos con energía y refrigeración independientes, debería aplicarse a la infraestructura de identificadores: resolutores en varias regiones y copias de los registros en jurisdicciones distintas. En un mundo donde la infraestructura digital es un objetivo, la distribución geográfica y la redundancia dejan de ser una opción de diseño y pasan a ser una condición de continuidad.
+  </para>
+</section>
+<section xml:id="cap-80.lo-que-deja-esta-etapa">
+  <title>Lo que deja esta etapa</title>
+  <para>
+    El gobierno de la identificación persistente no es neutral ni disperso. Está concentrado en pocas organizaciones y personas, sometido a la jurisdicción de pocos países y apoyado en una infraestructura física frágil. Cualquier estrategia de persistencia, para una editorial, una biblioteca o un país, tiene que contar con esas condiciones.
+  </para>
+  <para>
+    El capítulo siguiente lleva esa pregunta a un caso concreto: la Argentina, su biblioteca nacional y la posibilidad de un identificador persistente propio.
+  </para>
+</section>
+</chapter>

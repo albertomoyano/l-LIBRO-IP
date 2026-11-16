@@ -1,4 +1,3 @@
-# La ampliación del ecosistema: de los documentos a todo lo demás
 
 Durante la primera década del siglo XXI, los identificadores persistentes se ocupaban sobre todo de documentos: artículos, libros, objetos de un repositorio. A partir de entonces, el ecosistema se extendió en dos direcciones. Hacia los agentes que producen el conocimiento: personas e instituciones. Y hacia todo lo que la investigación genera además de textos: datos, muestras, instrumentos, proyectos y software. Este capítulo sigue esa expansión. Las características de cada identificador se resumen en el anexo «Catálogo de tipos de PID».
 
@@ -6,7 +5,7 @@ Durante la primera década del siglo XXI, los identificadores persistentes se oc
 
 DataCite es una organización internacional que promueve el uso de DOI para los datos de investigación [@datacite2025]. Su aporte fue convertir los datos en objetos que se pueden citar del mismo modo que un artículo, y que por eso pueden reconocerse como productos científicos. DataCite define un conjunto mínimo de metadatos para describir cualquier conjunto de datos: identificador, creador, título, editor, año de publicación y tipo de recurso.
 
-El cambio fue importante para la ciencia abierta: los datos dejaron de ser un apéndice del artículo para ser un resultado en sí mismo [@cousijn2021]. Pero DataCite se financia con tarifas, como Crossref, y reproduce la misma barrera de entrada: las instituciones con recursos registran sus datos; las que no los tienen quedan afuera.
+El cambio fue importante para la ciencia abierta: los datos dejaron de ser un apéndice del artículo para ser un resultado en sí mismo [@5224-HELENA2021]. Pero DataCite se financia con tarifas, como Crossref, y reproduce la misma barrera de entrada: las instituciones con recursos registran sus datos; las que no los tienen quedan afuera.
 
 En paralelo, la comunidad de investigación europea organizó sus propios servicios. El consorcio ePIC (Persistent Identifiers for eResearch), fundado en 2009 por socios europeos, ofrece identificadores basados en el Handle System para la investigación [@epic2025].
 
@@ -52,7 +51,7 @@ Los identificadores descentralizados del W3C, que el capítulo 6 presenta, empez
 
 ## El PID Graph
 
-La multiplicación de identificadores tiene sentido si se pueden conectar. Un artículo, con su DOI, debería poder vincularse con sus autores (ORCID), con la institución que lo financió (ROR), con los datos que lo sustentan (DOI de DataCite), con las muestras analizadas (IGSN) y con el proyecto del que forma parte (RAiD). Esa red de relaciones se conoce como PID Graph [@cousijn2021], y fue uno de los ejes del proyecto europeo FREYA.
+La multiplicación de identificadores tiene sentido si se pueden conectar. Un artículo, con su DOI, debería poder vincularse con sus autores (ORCID), con la institución que lo financió (ROR), con los datos que lo sustentan (DOI de DataCite), con las muestras analizadas (IGSN) y con el proyecto del que forma parte (RAiD). Esa red de relaciones se conoce como PID Graph [@5224-HELENA2021], y fue uno de los ejes del proyecto europeo FREYA.
 
 La realidad está lejos de ese ideal. No todos los sistemas comparten estándares de metadatos, no todos son abiertos y no todos ofrecen interfaces de programación accesibles. La integración entre ORCID, ROR y Crossref está relativamente avanzada; con IGSN, RAiD o PIDINST es mucho más limitada [@hugo2025].
 

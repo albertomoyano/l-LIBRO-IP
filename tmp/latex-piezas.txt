@@ -1,0 +1,13 @@
+fm-10-introduccion
+a-01-antes-de-lo-digital
+a-02-la-web-de-los-noventa
+a-03-el-doi-y-la-industria-editorial
+a-04-alternativas-publicas
+a-05-ampliacion-del-ecosistema
+a-06-sur-global-y-descentralizacion
+a-07-gobernanza-y-geopolitica
+a-08-el-caso-argentino
+bm-10-epilogo
+bm-20-catalogo-de-pid
+bm-30-guia-flujo-editorial
+bm-40-glosario

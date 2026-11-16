@@ -1,4 +1,3 @@
-# Introducción
 
 Los identificadores persistentes son cadenas de caracteres que nombran de manera única y duradera un objeto, una persona o una organización, y que permiten encontrarlos a lo largo del tiempo. Un DOI, un ORCID, un ARK o un handle comparten la misma promesa: que un artículo, un conjunto de datos o una investigadora puedan encontrarse, citarse y verificarse décadas después, aunque cambien su ubicación, su formato o la plataforma que los aloja.
 

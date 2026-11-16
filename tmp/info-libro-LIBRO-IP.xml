@@ -1,0 +1,38 @@
+<info xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <title>El libro blanco de los identificadores persistentes</title>
+  <author>
+    <personname>
+      <firstname>Alberto Alejandro</firstname>
+      <surname>Moyano</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0002-6047-3868</uri>
+  </author>
+  <author>
+    <personname>
+      <firstname>Carlos Norberto</firstname>
+      <surname>Authier</surname>
+    </personname>
+  </author>
+  <author>
+    <personname>
+      <firstname>Sergio</firstname>
+      <surname>Santamarina</surname>
+    </personname>
+  </author>
+  <author>
+    <personname>
+      <firstname>Andrey</firstname>
+      <surname>Vukolov</surname>
+    </personname>
+  </author>
+  <publisher>
+    <address>
+      <city>Buenos Aires</city>
+      <country>Argentina</country>
+    </address>
+  </publisher>
+  <bibliomisc role="tipo-libro">obra_colectiva</bibliomisc>
+  <bibliomisc role="estado-publicacion">en_preparacion</bibliomisc>
+  <bibliomisc role="tipo-acceso">abierto</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+</info>

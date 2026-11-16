@@ -1,0 +1,106 @@
+<section xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink">
+<para>
+  Durante la primera década del siglo XXI, los identificadores persistentes se ocupaban sobre todo de documentos: artículos, libros, objetos de un repositorio. A partir de entonces, el ecosistema se extendió en dos direcciones. Hacia los agentes que producen el conocimiento: personas e instituciones. Y hacia todo lo que la investigación genera además de textos: datos, muestras, instrumentos, proyectos y software. Este capítulo sigue esa expansión. Las características de cada identificador se resumen en el anexo <quote>Catálogo de tipos de PID</quote>.
+</para>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="los-datos-como-objetos-citables">
+  <title>Los datos como objetos citables</title>
+  <para>
+    DataCite es una organización internacional que promueve el uso de DOI para los datos de investigación <biblioref linkend="bib-datacite2025"/>. Su aporte fue convertir los datos en objetos que se pueden citar del mismo modo que un artículo, y que por eso pueden reconocerse como productos científicos. DataCite define un conjunto mínimo de metadatos para describir cualquier conjunto de datos: identificador, creador, título, editor, año de publicación y tipo de recurso.
+  </para>
+  <para>
+    El cambio fue importante para la ciencia abierta: los datos dejaron de ser un apéndice del artículo para ser un resultado en sí mismo <biblioref linkend="bib-cousijn2021"/>. Pero DataCite se financia con tarifas, como Crossref, y reproduce la misma barrera de entrada: las instituciones con recursos registran sus datos; las que no los tienen quedan afuera.
+  </para>
+  <para>
+    En paralelo, la comunidad de investigación europea organizó sus propios servicios. El consorcio ePIC (Persistent Identifiers for eResearch), fundado en 2009 por socios europeos, ofrece identificadores basados en el Handle System para la investigación <biblioref linkend="bib-epic2025"/>.
+  </para>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="personas-orcid-e-isni">
+  <title>Personas: ORCID e ISNI</title>
+  <para>
+    El problema de saber quién escribió qué es antiguo: homónimos, cambios de nombre, variantes en la transcripción. ORCID (Open Researcher and Contributor ID), lanzado en 2012, propone una solución: un identificador que acompaña a una persona durante toda su carrera, con independencia de sus cambios de nombre o de afiliación <biblioref linkend="bib-meadows2019"/>. Un ORCID tiene dieciséis caracteres; el último es un dígito de control y puede ser una X.
+  </para>
+  <para>
+    ORCID se volvió casi obligatorio en poco tiempo: muchas revistas y agencias de financiación lo piden para enviar manuscritos y proyectos. Esa adopción masiva le da un papel de control. ORCID es una organización sin fines de lucro, pero su gobierno está influido por los mismos actores editoriales que dominan el ecosistema del DOI <biblioref linkend="bib-okune2023"/>. Además, al ofrecer su servicio en países que no tienen un registro propio de investigadores, puede desalentar el desarrollo de registros nacionales; esa práctica recibió críticas de comunidades académicas del Sur Global.
+  </para>
+  <para>
+    El ISNI (International Standard Name Identifier) tiene un alcance más amplio: identifica a creadores y entidades de todo tipo, como autores, artistas, editores e instituciones. Es una norma ISO, la 27729, y lo respalda una agencia internacional que incluye bibliotecas nacionales, entidades de gestión de derechos y editores <biblioref linkend="bib-isni2025"/>. Su estructura permite reunir bajo un mismo registro distintas identidades de una persona. Por su gobierno, que combina actores públicos y privados, es un caso híbrido.
+  </para>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="instituciones-ror-y-lei">
+  <title>Instituciones: ROR y LEI</title>
+  <para>
+    ROR (Research Organization Registry) es un registro abierto y gratuito de organizaciones de investigación: universidades, centros de investigación y agencias de financiación <biblioref linkend="bib-ror2025"/>. Permite desambiguar las afiliaciones de los autores, que antes cada editor, repositorio o agencia codificaba a su manera.
+  </para>
+  <para>
+    ROR surgió de la iniciativa Org ID, en la que participaron Crossref, DataCite, ORCID y la California Digital Library. Hoy no es una entidad legal propia: lo operan en conjunto la California Digital Library, Crossref y DataCite, bajo un acuerdo que les da responsabilidad compartida sobre su gobierno, sus operaciones y sus recursos. Es abierto y gratuito, pero lo gobiernan los mismos actores que dominan el DOI, un punto que el capítulo 7 desarrolla.
+  </para>
+  <para>
+    El LEI (Legal Entity Identifier) viene de otro mundo. Es un código de veinte caracteres para entidades jurídicas, basado en la norma ISO 17442, que el G20 adoptó para las transacciones financieras <biblioref linkend="bib-gleif2025"/>. Empezó a usarse en el ámbito académico para identificar a las instituciones que reciben financiamiento o participan de consorcios internacionales. Su respaldo legal le da una alta persistencia institucional, aunque su gobierno responde al cumplimiento normativo y no a la ciencia abierta.
+  </para>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="muestras-recursos-e-instrumentos">
+  <title>Muestras, recursos e instrumentos</title>
+  <para>
+    La expansión llegó también a los objetos físicos y a las herramientas de la investigación:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">IGSN</emphasis> (International Generic Sample Number) identifica muestras físicas, sobre todo en geociencias y ciencias ambientales, y permite seguirlas desde la recolección hasta su citación <biblioref linkend="bib-igsn2025"/>.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">RRID</emphasis> (Research Resource Identifiers) identifica recursos de investigación biomédica, como anticuerpos, líneas celulares y organismos modelo, que antes se mencionaban de formas muy variadas. Su forma es <literal>RRID:AB_2783747</literal>, y lo administra la plataforma SciCrunch <biblioref linkend="bib-scicrunch2025"/>.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">PIDINST</emphasis> propone identificadores para instrumentos de investigación, desde un microscopio hasta un telescopio, con el fin de atribuir correctamente los datos que producen <biblioref linkend="bib-pidinst2025"/>.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="proyectos-y-software">
+  <title>Proyectos y software</title>
+  <para>
+    <emphasis role="strong">RAiD</emphasis> (Research Activity Identifier), desarrollado por el Australian Research Data Commons, identifica proyectos de investigación y vincula bajo un mismo identificador todo lo que producen: artículos, datos, software, muestras e informes <biblioref linkend="bib-ardc2025"/>. A diferencia de los demás, identifica una actividad que transcurre en el tiempo.
+  </para>
+  <para>
+    Para el software, los <emphasis role="strong">SWHID</emphasis> (SoftWare Hash IDentifiers) identifican el código fuente archivado por Software Heritage <biblioref linkend="bib-softwareheritage2025"/>. Se calculan a partir del propio contenido, mediante una función de hash, y tienen la forma <literal>swh:1:cnt:94a9ed024d3859793618152ea559a168bbcbb5e2</literal>: versión del esquema, tipo de objeto y huella del contenido.
+  </para>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="identificadores-que-nacen-del-contenido">
+  <title>Identificadores que nacen del contenido</title>
+  <para>
+    Los SWHID pertenecen a una familia distinta de las anteriores. En la mayoría de los esquemas, una autoridad asigna el identificador. En esta familia, el identificador se calcula a partir del contenido: si el contenido es el mismo, el identificador es el mismo, y cualquier cambio lo modifica. El ISCC (International Standard Content Code), normalizado como ISO 24138, aplica la misma idea a textos, imágenes y audio <biblioref linkend="bib-iscc2025"/>. Estos identificadores sirven para verificar la integridad de un objeto y detectar duplicados, pero no dicen por sí mismos dónde encontrarlo.
+  </para>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="la-inteligencia-artificial-como-nuevo-territorio">
+  <title>La inteligencia artificial como nuevo territorio</title>
+  <para>
+    La expansión más reciente alcanza a la inteligencia artificial. Croissant, un formato de metadatos para conjuntos de datos de aprendizaje automático desarrollado por MLCommons, normaliza su descripción para que sean más fáciles de encontrar y de usar <biblioref linkend="bib-mlcommons2023"/>. No es un identificador, pero puede incluir identificadores existentes, como un DOI. Para los modelos, propuestas como las <emphasis>model cards</emphasis> documentan sus características <biblioref linkend="bib-mitchell2019"/>.
+  </para>
+  <para>
+    Los identificadores descentralizados del W3C, que el capítulo 6 presenta, empezaron a usarse para identificar agentes de IA. La identificación persistente se extiende así a entidades no humanas, y con ella se extienden las preguntas sobre quién gobierna esos identificadores.
+  </para>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="el-pid-graph">
+  <title>El PID Graph</title>
+  <para>
+    La multiplicación de identificadores tiene sentido si se pueden conectar. Un artículo, con su DOI, debería poder vincularse con sus autores (ORCID), con la institución que lo financió (ROR), con los datos que lo sustentan (DOI de DataCite), con las muestras analizadas (IGSN) y con el proyecto del que forma parte (RAiD). Esa red de relaciones se conoce como PID Graph <biblioref linkend="bib-cousijn2021"/>, y fue uno de los ejes del proyecto europeo FREYA.
+  </para>
+  <para>
+    La realidad está lejos de ese ideal. No todos los sistemas comparten estándares de metadatos, no todos son abiertos y no todos ofrecen interfaces de programación accesibles. La integración entre ORCID, ROR y Crossref está relativamente avanzada; con IGSN, RAiD o PIDINST es mucho más limitada <biblioref linkend="bib-hugo2025"/>.
+  </para>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="lo-que-deja-esta-etapa">
+  <title>Lo que deja esta etapa</title>
+  <para>
+    En poco más de una década, el ecosistema pasó de un puñado de esquemas para documentos a una red de identificadores para casi todo lo que interviene en la investigación. Esa diversidad no es un defecto: cada comunidad tiene necesidades propias. Pero tiene dos costos. Exige interoperabilidad, que depende de metadatos abiertos y de acuerdos entre organizaciones. Y concentra poder en quienes controlan los nodos centrales de la red, que en buena parte son los mismos que controlan el DOI.
+  </para>
+  <para>
+    Esa concentración no afecta a todos por igual. Para las instituciones del Sur Global, el ecosistema que se expandía era, sobre todo, una infraestructura ajena y costosa. De ellas y de sus respuestas trata la parte siguiente.
+  </para>
+</section>
+</section>
