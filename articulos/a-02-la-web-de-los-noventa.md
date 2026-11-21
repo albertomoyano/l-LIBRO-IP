@@ -4,7 +4,7 @@ La web prometió acceso universal y trajo, al mismo tiempo, una fragilidad inesp
 
 Una URL (Uniform Resource Locator) es una dirección: indica en qué servidor y en qué ruta está un recurso. No dice qué es el recurso, sino dónde se lo encuentra hoy. Por eso basta un cambio cualquiera para que deje de servir: la institución rediseña su sitio, migra a otra plataforma, cambia de dominio, reorganiza sus carpetas o, simplemente, deja de pagar el servidor.
 
-El problema no es menor ni pertenece al pasado. Un estudio del Pew Research Center publicado en 2024 encontró que el 38 % de las páginas web que existían en 2013 ya no estaban disponibles una década después [@pew2024]. Para la comunicación científica, esto significa citas que llevan a ninguna parte y referencias que ya no permiten verificar lo que se afirma.
+El problema no es menor ni pertenece al pasado. Un estudio del Pew Research Center publicado en 2024 encontró que el \SI{38}{\percent} de las páginas web que existían en 2013 ya no estaban disponibles una década después [@pew2024]. Para la comunicación científica, esto significa citas que llevan a ninguna parte y referencias que ya no permiten verificar lo que se afirma.
 
 La arquitectura de la web distingue dos funciones que en la práctica suelen confundirse. Un URI (Uniform Resource Identifier) es cualquier cadena que identifica un recurso [@bernerslee2005]. Una URL es un URI que, además, dice cómo llegar a él. Un URN (Uniform Resource Name) es un URI que nombra un recurso con independencia de dónde esté. La pregunta de los años noventa fue cómo tener nombres estables, del tipo URN, que pudieran convertirse en cada momento en direcciones vigentes, del tipo URL.
 

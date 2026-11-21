@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-08-el-caso-argentino.md" sha256="66ef2d0fdbf51649147a68606e240e72723f3f89c689006690c73cd556ffe04a"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-81"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-08-el-caso-argentino.md" sha256="77cfd49afdabee5b3428d751ff44f170a56da0fecad4386211f0a66eb3dcdc04"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-81"><info>
   <title>El caso argentino: la Biblioteca Nacional y un identificador propio</title>
   <bibliomisc role="seccion-libro">a</bibliomisc>
   <bibliomisc role="orden-seccion">08</bibliomisc>
@@ -35,7 +35,7 @@
 <section xml:id="cap-81.el-isbn-en-manos-privadas">
   <title>El ISBN en manos privadas</title>
   <para>
-    El ISBN, el identificador normalizado del libro, lo administra en la Argentina la Cámara Argentina del Libro (CAL), una asociación gremial empresaria sin fines de lucro, que tiene a su cargo la agencia nacional desde 1982 <biblioref linkend="bib-cal2025"/>. Su base de datos se arma con los formularios que completan editores y autores. Según la propia institución, no está obligada a producir registros oficiales ni a cumplir el nivel más alto de descripción, y su fuerte son los libros impresos.
+    El ISBN, el identificador normalizado del libro, lo administra en la Argentina la Cámara Argentina del Libro (CAL), una asociación gremial empresaria sin fines de lucro, que tiene a su cargo la agencia nacional desde 1982 <biblioref linkend="bib-5221-CAL2025"/>. Su base de datos se arma con los formularios que completan editores y autores. Según la propia institución, no está obligada a producir registros oficiales ni a cumplir el nivel más alto de descripción, y su fuerte son los libros impresos.
   </para>
   <para>
     El diagnóstico de la BNMM resume la situación con una imagen: si la red del depósito legal deja pasar muchas obras sin registrar, a la del ISBN le ocurre otro tanto <biblioref linkend="bib-bnmm2020"/>. Tres actores deberían coordinarse, la Biblioteca Nacional, la Dirección Nacional del Derecho de Autor y la CAL, y esa coordinación no ha funcionado. Para las publicaciones periódicas, la biblioteca recurre a la Bibliografía Nacional de Publicaciones Periódicas Argentinas Registradas con ISSN (BINPAR).

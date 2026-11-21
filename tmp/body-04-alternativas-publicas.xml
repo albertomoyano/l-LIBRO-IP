@@ -5,7 +5,7 @@
 <section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="ark-identificar-sin-pagar-a-un-tercero">
   <title>ARK: identificar sin pagar a un tercero</title>
   <para>
-    El ARK (Archival Resource Key) fue desarrollado en 2001 por John Kunze y R. P. Channing Rodgers <biblioref linkend="bib-kunze2003"/>; su especificación se mantiene como borrador en el IETF <biblioref linkend="bib-kunze2022"/>. Desde temprano quedó asociado a la California Digital Library, que lo impulsó durante dos décadas.
+    El ARK (Archival Resource Key) fue desarrollado en 2001 por John Kunze y R. P. Channing Rodgers <biblioref linkend="bib-kunze2003"/>; su especificación se mantiene como borrador en el IETF, en revisión continua <biblioref linkend="bib-kunze2026"/>. Desde temprano quedó asociado a la California Digital Library, que lo impulsó durante dos décadas.
   </para>
   <para>
     Un ARK tiene esta forma:
@@ -55,7 +55,7 @@
     Su ventaja principal para una bibliografía nacional es que cubre lo que otros identificadores normalizados dejan afuera: el URN:NBN puede asignarse a recursos para los que el ISBN o el ISSN no se aplican.
   </para>
   <para>
-    Hoy el URN:NBN está en uso en bibliotecas nacionales de trece países europeos: Austria, Croacia, Chequia, Eslovenia, Finlandia, Alemania, Hungría, Italia, Letonia, Noruega, Países Bajos, Suecia y Suiza <biblioref linkend="bib-issn2024"/>. Algunos casos muestran cómo funciona en la práctica:
+    Hoy el URN:NBN está en uso en bibliotecas nacionales de trece países europeos: Austria, Croacia, Chequia, Eslovenia, Finlandia, Alemania, Hungría, Italia, Letonia, Noruega, Países Bajos, Suecia y Suiza <biblioref linkend="bib-vihervalli2024"/>. Algunos casos muestran cómo funciona en la práctica:
   </para>
   <itemizedlist spacing="compact">
     <listitem>

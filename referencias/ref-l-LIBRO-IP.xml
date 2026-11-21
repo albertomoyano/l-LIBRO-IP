@@ -1,4 +1,125 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <bibliography xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink">
   <title>Referencias</title>
+    <biblioentry xml:id="bib-5221-CAL2025" pubwork="webpage">
+      <author>
+        <personname>
+          <surname>CAL</surname>
+        </personname>
+      </author>
+      <citetitle pubwork="webpage">Institucional. Acerca de la CAL</citetitle>
+      <pubdate>2025</pubdate>
+      <bibliosource><link xlink:href="https://www.cal.org.ar/">https://www.cal.org.ar/</link></bibliosource>
+    </biblioentry>
+    <biblioentry xml:id="bib-5222-COAR2023" pubwork="webpage">
+      <author>
+        <personname>
+          <surname>COAR</surname>
+        </personname>
+      </author>
+      <citetitle pubwork="webpage">Persistent Identifiers: Addressing the challenges of global adoption</citetitle>
+      <pubdate>2023</pubdate>
+      <bibliosource><link xlink:href="https://www.coar-repositories.org/news-updates/persistent-identifiers-addressing-the-challenges-of-global-adoption/">https://www.coar-repositories.org/news-updates/persistent-identifiers-addressing-the-challenges-of-global-adoption/</link></bibliosource>
+    </biblioentry>
+    <biblioentry xml:id="bib-5223-SVEN2024" pubwork="article">
+      <author>
+        <personname>
+          <surname>Sven Bingert</surname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Ali Reza Sajedi</surname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Themis Zamani</surname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Konstantinos Kagkelidis</surname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Fotios Basios</surname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Serafeim Chatzopoulos</surname>
+        </personname>
+      </author>
+      <title>A PID Metaresolver to enable accurate citation and attribution of digital objects by providing reliable access to metadata and associated resources</title>
+      <citetitle pubwork="journal">Procedia Computer Science</citetitle>
+      <pubdate>2024</pubdate>
+      <volumenum>249</volumenum>
+      <artpagenums>280-285</artpagenums>
+      <biblioid class="doi">10.1016/j.procs.2024.11.073</biblioid>
+    </biblioentry>
+    <biblioentry xml:id="bib-5224-HELENA2021" pubwork="article">
+      <author>
+        <personname>
+          <surname>Helena Cousijn</surname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Ricarda Braukmann</surname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Martin Fenner</surname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Christine Ferguson</surname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>René van Horik</surname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Rachael Lammey</surname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Alice Meadows</surname>
+        </personname>
+      </author>
+      <author>
+        <personname>
+          <surname>Simon Lambert</surname>
+        </personname>
+      </author>
+      <title>Connected Research: The Potential of the PID Graph</title>
+      <citetitle pubwork="journal">Patterns</citetitle>
+      <pubdate>2021</pubdate>
+      <volumenum>2</volumenum>
+      <issuenum>1</issuenum>
+      <artpagenums>100-180</artpagenums>
+      <biblioid class="doi">10.1016/j.patter.2020.100180</biblioid>
+    </biblioentry>
+    <biblioentry xml:id="bib-5225-KAREN2006" pubwork="article">
+      <author>
+        <personname>
+          <surname>Karen Coyle</surname>
+        </personname>
+      </author>
+      <title>Identifiers: Unique, Persistent, Global</title>
+      <citetitle pubwork="journal">The Journal of Academic Librarianship</citetitle>
+      <pubdate>2006/2007</pubdate>
+      <volumenum>32</volumenum>
+      <issuenum>4</issuenum>
+      <artpagenums>428-431</artpagenums>
+      <biblioid class="doi">10.1016/j.acalib.2006.04.004</biblioid>
+    </biblioentry>
 </bibliography>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-03-el-doi-y-la-industria-editorial.md" sha256="869b2fc740dccf8b0a2c0535bb6779a56f96060d8fe8d8365da73ebbb623f1c7"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-76"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-03-el-doi-y-la-industria-editorial.md" sha256="9be330f0103e5052df7cb19b5c165d6b3e6394fef498f62200e3f0610dacc74e"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-76"><info>
   <title>El DOI y la industria editorial</title>
   <bibliomisc role="seccion-libro">a</bibliomisc>
   <bibliomisc role="orden-seccion">03</bibliomisc>
@@ -29,22 +29,22 @@
 <section xml:id="cap-76.el-desplazamiento-del-sici">
   <title>El desplazamiento del SICI</title>
   <para>
-    El DOI no llegó a un terreno vacío. En la década de 1980, el Serials Industry Systems Advisory Committee (SISAC) había diseñado el SICI (Serial Item and Contribution Identifier), un código para identificar artículos dentro de publicaciones seriadas <biblioref linkend="bib-sisac1988"/>. Un SICI tiene la forma <literal>0363-0277(1995)120:3&lt;15:AAOOTW&gt;2.0.TX;2</literal> y, a diferencia del DOI, se construye a partir de datos del propio artículo: el ISSN de la revista, el año, el volumen, el número, la página y las iniciales del título.
+    El DOI no llegó a un terreno vacío. El Serials Industry Systems Advisory Committee (SISAC) había impulsado el SICI (Serial Item and Contribution Identifier), un código para identificar números y artículos dentro de publicaciones seriadas, normalizado en Estados Unidos como ANSI/NISO Z39.56 en 1991 y revisado en 1996 <biblioref linkend="bib-niso1996"/>. Un SICI tiene la forma <literal>0363-0277(1995)120:3&lt;15:AAOOTW&gt;2.0.TX;2</literal> y, a diferencia del DOI, se construye a partir de datos del propio artículo: el ISSN de la revista, el año, el volumen, el número, la página y las iniciales del título.
   </para>
   <para>
-    El SICI era técnicamente funcional y no dependía de un registro central: cualquiera podía calcularlo a partir de la cita. Aun así, el DOI lo desplazó como forma de identificar artículos <biblioref linkend="bib-coyle2006"/>. No lo desplazó una falla técnica, sino la integración con los sistemas de las grandes editoriales y el respaldo de los principales actores del mercado.
+    El SICI era técnicamente funcional y no dependía de un registro central: cualquiera podía calcularlo a partir de la cita. Aun así, el DOI lo desplazó como forma de identificar artículos <biblioref linkend="bib-5225-KAREN2006"/>. No lo desplazó una falla técnica, sino la integración con los sistemas de las grandes editoriales y el respaldo de los principales actores del mercado.
   </para>
   <para>
     El caso deja una advertencia que vale para todo el libro: un identificador puede ser sólido y estar bien adoptado y, aun así, quedar fuera de uso si otro sistema reúne más poder institucional. La persistencia de un esquema, como la de cada identificador, no está garantizada por su calidad técnica.
   </para>
 </section>
-<section xml:id="cap-76.las-criticas-desde-el-comienzo">
-  <title>Las críticas desde el comienzo</title>
+<section xml:id="cap-76.las-criticas">
+  <title>Las críticas</title>
   <para>
-    Las críticas al DOI son tan antiguas como el DOI. En los debates del IETF (Internet Engineering Task Force), el ingeniero Joe Touch señaló en 2000 que un DOI solo es útil si la entidad que lo registró actualiza el registro cuando el documento cambia de lugar, y que dura lo mismo que la organización con la que se registra, y no más <biblioref linkend="bib-touch2000"/>. Contó, además, que al revisar su propia lista de publicaciones terminó quitando los DOI, porque le resultaban menos confiables que las propias URL.
+    Las críticas más citadas vienen de la comunidad técnica de Internet. En 2011, en una discusión de la lista rfc-interest del IETF (Internet Engineering Task Force) sobre cómo citar documentos de forma estable, el ingeniero Joe Touch señaló que los DOI solo son útiles cuando la entidad dueña del documento actualiza el registro al cambiar su ubicación. Agregó que, en muchos casos, son más frágiles que una URL, porque exigen que funcionen a la vez el sistema DOI y la dirección final. Contó, además, que al actualizar su propia lista de publicaciones terminó quitando los DOI siempre que pudo, por su inestabilidad <biblioref linkend="bib-touch2011"/>.
   </para>
   <para>
-    En 2005, John R. Levine, también participante del IETF, fue más lejos: sostuvo que el ISBN y el DOI no son simples códigos, sino claves de una base de datos <biblioref linkend="bib-levine2005"/>. La distinción importa. Un identificador en sentido estricto nombra un objeto; una clave de base de datos solo tiene sentido dentro del sistema que la administra, y vale mientras ese sistema exista y quiera mantenerla.
+    En 2012, en la misma lista, John R. Levine fue más lejos: sostuvo que el ISBN y el DOI no son simples códigos, sino claves de una base de datos <biblioref linkend="bib-levine2012"/>. La distinción importa. Un identificador en sentido estricto nombra un objeto; una clave de base de datos solo tiene sentido dentro del sistema que la administra, y vale mientras ese sistema exista y quiera mantenerla.
   </para>
   <para>
     Estudios posteriores sobre la persistencia de los identificadores de la web académica confirmaron que el comportamiento de los DOI al resolverse no es tan uniforme como su promesa sugiere <biblioref linkend="bib-klein2020"/>, <biblioref linkend="bib-klein2022"/>.

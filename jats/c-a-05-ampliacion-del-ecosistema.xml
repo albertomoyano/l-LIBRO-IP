@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-05-ampliacion-del-ecosistema.md" sha256="0a3c8ed9482d44881f08abee7a45293fea9858b130c63b3430d4d3288dee7136"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-78"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-05-ampliacion-del-ecosistema.md" sha256="93e0f67102430a8e7893ee372aca4fd467b250ef3c3005a876e09dd7e904c01e"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-78"><info>
   <title>La ampliación del ecosistema: de los documentos a todo lo demás</title>
   <bibliomisc role="seccion-libro">a</bibliomisc>
   <bibliomisc role="orden-seccion">05</bibliomisc>
@@ -14,7 +14,7 @@
     DataCite es una organización internacional que promueve el uso de DOI para los datos de investigación <biblioref linkend="bib-datacite2025"/>. Su aporte fue convertir los datos en objetos que se pueden citar del mismo modo que un artículo, y que por eso pueden reconocerse como productos científicos. DataCite define un conjunto mínimo de metadatos para describir cualquier conjunto de datos: identificador, creador, título, editor, año de publicación y tipo de recurso.
   </para>
   <para>
-    El cambio fue importante para la ciencia abierta: los datos dejaron de ser un apéndice del artículo para ser un resultado en sí mismo <biblioref linkend="bib-cousijn2021"/>. Pero DataCite se financia con tarifas, como Crossref, y reproduce la misma barrera de entrada: las instituciones con recursos registran sus datos; las que no los tienen quedan afuera.
+    El cambio fue importante para la ciencia abierta: los datos dejaron de ser un apéndice del artículo para ser un resultado en sí mismo <biblioref linkend="bib-5224-HELENA2021"/>. Pero DataCite se financia con tarifas, como Crossref, y reproduce la misma barrera de entrada: las instituciones con recursos registran sus datos; las que no los tienen quedan afuera.
   </para>
   <para>
     En paralelo, la comunidad de investigación europea organizó sus propios servicios. El consorcio ePIC (Persistent Identifiers for eResearch), fundado en 2009 por socios europeos, ofrece identificadores basados en el Handle System para la investigación <biblioref linkend="bib-epic2025"/>.
@@ -94,7 +94,7 @@
 <section xml:id="cap-78.el-pid-graph">
   <title>El PID Graph</title>
   <para>
-    La multiplicación de identificadores tiene sentido si se pueden conectar. Un artículo, con su DOI, debería poder vincularse con sus autores (ORCID), con la institución que lo financió (ROR), con los datos que lo sustentan (DOI de DataCite), con las muestras analizadas (IGSN) y con el proyecto del que forma parte (RAiD). Esa red de relaciones se conoce como PID Graph <biblioref linkend="bib-cousijn2021"/>, y fue uno de los ejes del proyecto europeo FREYA.
+    La multiplicación de identificadores tiene sentido si se pueden conectar. Un artículo, con su DOI, debería poder vincularse con sus autores (ORCID), con la institución que lo financió (ROR), con los datos que lo sustentan (DOI de DataCite), con las muestras analizadas (IGSN) y con el proyecto del que forma parte (RAiD). Esa red de relaciones se conoce como PID Graph <biblioref linkend="bib-5224-HELENA2021"/>, y fue uno de los ejes del proyecto europeo FREYA.
   </para>
   <para>
     La realidad está lejos de ese ideal. No todos los sistemas comparten estándares de metadatos, no todos son abiertos y no todos ofrecen interfaces de programación accesibles. La integración entre ORCID, ROR y Crossref está relativamente avanzada; con IGSN, RAiD o PIDINST es mucho más limitada <biblioref linkend="bib-hugo2025"/>.

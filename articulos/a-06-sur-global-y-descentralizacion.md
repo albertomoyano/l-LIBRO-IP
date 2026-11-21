@@ -2,7 +2,7 @@ La expansión del ecosistema que describió el capítulo anterior tuvo un centro
 
 ## El costo de la exclusión
 
-Asignar un DOI cuesta dinero: una cuota de membresía y una tarifa por registro. Para una revista universitaria de América Latina, África o el Sudeste Asiático, ese costo puede ser prohibitivo. En la reunión anual de la Confederation of Open Access Repositories (COAR) de 2024, Lautaro Matas presentó un dato elocuente: en América Latina, solo el 20 % de los objetos depositados en repositorios de acceso abierto tiene DOI [@matas2024]. La causa no es la calidad de la ciencia producida, sino la capacidad de pagar por su visibilidad.
+Asignar un DOI cuesta dinero: una cuota de membresía y una tarifa por registro. Para una revista universitaria de América Latina, África o el Sudeste Asiático, ese costo puede ser prohibitivo. En la reunión anual de la Confederation of Open Access Repositories (COAR) de 2024, Lautaro Matas presentó un dato elocuente: en América Latina, solo el \SI{20}{\percent} de los objetos depositados en repositorios de acceso abierto tiene DOI [@matas2024]. La causa no es la calidad de la ciencia producida, sino la capacidad de pagar por su visibilidad.
 
 La exclusión se acumula. Los sistemas de indexación y descubrimiento, que influyen en la visibilidad y el prestigio de investigadores e instituciones, dependen cada vez más de los metadatos asociados a los identificadores. En muchos de esos sistemas, un artículo sin DOI es un artículo invisible.
 

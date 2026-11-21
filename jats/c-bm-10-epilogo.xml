@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="back-matter/bm-10-epilogo.md" sha256="717cc3ce5138c3d5a20464026ddde668f7e6ebe8f5b6bd31774d47735996a59b"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-82" role="epilogo"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="back-matter/bm-10-epilogo.md" sha256="324ecb60571506547e97ef3bb2de9cf40f55f86925fe927de3498da1457e3d27"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-82" role="epilogo"><info>
   <title>Epílogo. Horizontes</title>
   <bibliomisc role="seccion-libro">bm</bibliomisc>
   <bibliomisc role="orden-seccion">10</bibliomisc>
@@ -20,7 +20,7 @@
     La idea no es nueva. En el dominio biomédico, Identifiers.org y N2T.net redirigen identificadores de cientos de bases de datos a sus fuentes <biblioref linkend="bib-juty2020"/>. Entre 2009 y 2011, el proyecto PersID, financiado por Knowledge Exchange, buscó una infraestructura con un servidor central que conectara los resolutores de los países participantes; no se consolidó como servicio permanente, pero sentó bases para la cooperación posterior <biblioref linkend="bib-knowledgeexchange2015"/>.
   </para>
   <para>
-    El intento más ambicioso es el PID Meta Resolver (PIDMR) de la European Open Science Cloud (EOSC), desarrollado en el proyecto FAIRCORE4EOSC <biblioref linkend="bib-bingert2024"/>. Recibe un identificador, reconoce a qué sistema corresponde, lo resuelve, valida el proveedor e integra información adicional. Es extensible, para que nuevos proveedores registren sus servicios, y ofrece una interfaz para personas y una API para procesos automatizados.
+    El intento más ambicioso es el PID Meta Resolver (PIDMR) de la European Open Science Cloud (EOSC), desarrollado en el proyecto FAIRCORE4EOSC <biblioref linkend="bib-5223-SVEN2024"/>. Recibe un identificador, reconoce a qué sistema corresponde, lo resuelve, valida el proveedor e integra información adicional. Es extensible, para que nuevos proveedores registren sus servicios, y ofrece una interfaz para personas y una API para procesos automatizados.
   </para>
   <para>
     Los metaresolvedores tienen límites claros:

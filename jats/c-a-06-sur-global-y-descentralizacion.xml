@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-06-sur-global-y-descentralizacion.md" sha256="a77ce9af9f419d50ef1d306b630debe0736dc8d7a755064dbaee18dbe4bfb52b"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-79"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-06-sur-global-y-descentralizacion.md" sha256="616c559552e7cdb1391682fb14e6cc161876efe36cdd92e9319079f2997c3678"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-79"><info>
   <title>El Sur Global y la descentralización</title>
   <bibliomisc role="seccion-libro">a</bibliomisc>
   <bibliomisc role="orden-seccion">06</bibliomisc>
@@ -20,7 +20,7 @@
     El resultado puede describirse como un ciclo de extractivismo académico. Para ganar visibilidad, los investigadores depositan sus trabajos en repositorios del Norte Global, como Zenodo o Figshare, que asignan DOI sin costo. El conocimiento producido en el Sur se indexa, se cita y se mide en infraestructuras del Norte, y las instituciones que lo produjeron pierden el control sobre sus propios resultados.
   </para>
   <para>
-    En África, los informes regionales describen el mismo cuadro: altos costos y falta de infraestructura para asignar y gestionar identificadores, y una dependencia de sistemas basados en tarifas que impone pagos recurrentes y control externo sobre una infraestructura crítica para la investigación <biblioref linkend="bib-unesco2022"/>, <biblioref linkend="bib-libsense2023"/>.
+    En África, los informes regionales describen el mismo cuadro: altos costos y falta de infraestructura para asignar y gestionar identificadores, y una dependencia de sistemas basados en tarifas que impone pagos recurrentes y control externo sobre una infraestructura crítica para la investigación <biblioref linkend="bib-libsense2023"/>.
   </para>
 </section>
 <section xml:id="cap-79.ark-caicyt-un-servicio-publico-en-argentina">
@@ -74,7 +74,7 @@
 <section xml:id="cap-79.la-respuesta-de-las-organizaciones-internacionales">
   <title>La respuesta de las organizaciones internacionales</title>
   <para>
-    Las organizaciones del ecosistema dominante reconocieron el problema. DataCite creó el Global Access Program para mejorar el acceso y la adopción de identificadores en comunidades de países subrepresentados <biblioref linkend="bib-datacite2025"/>. COAR formó un grupo de trabajo para elaborar un modelo de identificadores más distribuido, que atienda las necesidades de distintas regiones y sea interoperable a escala internacional <biblioref linkend="bib-coar2024"/>.
+    Las organizaciones del ecosistema dominante reconocieron el problema. DataCite creó el Global Access Program para mejorar el acceso y la adopción de identificadores en comunidades de países subrepresentados <biblioref linkend="bib-datacite2025"/>. COAR formó un grupo de trabajo para elaborar un modelo de identificadores más distribuido, que atienda las necesidades de distintas regiones y sea interoperable a escala internacional <biblioref linkend="bib-5222-COAR2023"/>.
   </para>
   <para>
     Estos programas son valiosos, pero no tocan el problema estructural. Siguen dependiendo de infraestructuras controladas desde el Norte Global, siguen cobrando tarifas, aunque estén subsidiadas, y siguen sujetando a las instituciones del Sur a decisiones tomadas en otros países.

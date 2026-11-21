@@ -1,0 +1,157 @@
+%%GB:MAIN:1
+% ============================================================
+% main.tex — GENERADO POR gbpublisher
+% ------------------------------------------------------------
+% ARCHIVO DECLARATIVO. NO CONTIENE TEXTO DEL LIBRO: SOLO
+% DECLARA QUÉ SE COMPILA Y EN QUÉ ORDEN.
+%
+% LA LISTA DE PIEZAS SALE DE LA BASE, NO DE UN LISTADO DE LA
+% CARPETA. UN CANÓNICO QUE ESTÉ EN jats/ Y NO
+% ESTÉ DECLARADO EN EL PROYECTO NO ENTRA.
+%
+% LOS MARCADORES %%GB: SON CONTRATO CON LOS SCRIPTS EXTERNOS
+% DE PERSONALIZACIÓN, NO COMENTARIOS DECORATIVOS. %%GB:MAIN:1
+% ES LA VERSIÓN DEL FORMATO: UN SCRIPT QUE ENTIENDE LA 1 Y
+% ENCUENTRA UNA 2 DEBE FRENAR EN VEZ DE HACER UN REEMPLAZO A
+% MEDIAS.
+%
+% ESTE ARCHIVO Y TODO LO QUE DECLARA SON AUTÓNOMOS: LLEVANDO
+% LA CARPETA DEL PROYECTO A OTRA MÁQUINA CON TeX Live COMPLETO,
+% Y SIN gbpublisher, COMPILA. NINGUNA RUTA ABSOLUTA, NINGÚN
+% PAQUETE FUERA DE TeX Live, NINGÚN --shell-escape.
+% ============================================================
+
+\documentclass[twoside,openright]{book}
+
+%%GB:PREAMBULO:INICIO
+\input{preambulo-proyecto}
+\input{preambulo-contrato}
+\input{preambulo-estetica}
+\input{preambulo-hyperref}
+%%GB:PREAMBULO:FIN
+
+\gbRequiereContrato{23}
+
+%%GB:SELECCION:INICIO
+% PARA COMPILAR UNA SOLA PIEZA, DESCOMENTAR Y EDITAR.
+% ATENCIÓN: CON \includeonly LA PAGINACIÓN Y LAS REFERENCIAS
+% CRUZADAS SALEN DE LOS .aux EXISTENTES. SI EL LIBRO NUNCA SE
+% COMPILÓ ENTERO, LOS NÚMEROS ESTÁN MAL.
+% \includeonly{}
+%%GB:SELECCION:FIN
+
+%%GB:MODO:INICIO
+% COMPILACIÓN RÁPIDA SIN TOCAR EL PREÁMBULO.
+% \setkeys{Gin}{draft}
+% \overfullrule=5pt
+%%GB:MODO:FIN
+
+\begin{document}
+
+% ============================================================
+% CONTADORES EN PRELIMINARES Y POSLIMINARES
+% ------------------------------------------------------------
+% EN ESAS ZONAS \chapter NO EJECUTA \refstepcounter{chapter},
+% QUE ES LO ÚNICO QUE REINICIA section, footnote, figure, table
+% Y equation. SIN LOS AJUSTES DE ABAJO, UNA SECCIÓN DE
+% PRELIMINARES SALE «0.1», UNA DE POSLIMINARES CONTINÚA «1.3»,
+% LA NOTA DE LA SEGUNDA PIEZA ARRANCA EN 2 Y UNA FIGURA DE
+% POSLIMINARES SALE «Figura 1.2». ES CÓMO ESTÁ ESCRITA LA CLASE
+% book, NO UN ERROR DEL GENERADOR.
+% ============================================================
+
+%%GB:FRONT:INICIO
+\frontmatter
+\setcounter{secnumdepth}{0}
+\gbContadoresSinCapitulo
+\gbMarcasPieza{}{}
+\gbHojasCortesia
+\tableofcontents
+\setcounter{footnote}{0}
+\gbMarcasPieza{Introducción}{Alberto Alejandro Moyano et al.}
+\gbAperturaPieza{}
+\gbIndicePieza{}
+\include{c-fm-10-introduccion}
+%%GB:FRONT:FIN
+
+%%GB:BODY:INICIO
+\mainmatter
+\setcounter{secnumdepth}{3}
+
+\gbParte{Orígenes}{Orígenes}{}
+\gbMarcasPieza{Antes de lo digital: nombrar para encontrar}{Alberto Alejandro Moyano et al.}
+\gbAperturaPieza{}
+\gbIndicePieza{}
+\include{c-a-01-antes-de-lo-digital}
+\gbMarcasPieza{La web de los noventa: la fragilidad del enlace}{Alberto Alejandro Moyano et al.}
+\gbAperturaPieza{}
+\gbIndicePieza{}
+\include{c-a-02-la-web-de-los-noventa}
+\gbMarcasPieza{El DOI y la industria editorial}{Alberto Alejandro Moyano et al.}
+\gbAperturaPieza{}
+\gbIndicePieza{}
+\include{c-a-03-el-doi-y-la-industria-editorial}
+
+\gbParte{Expansión y alternativas}{Expansión y alternativas}{}
+\gbMarcasPieza{Las alternativas públicas: ARK, URN:NBN y las bibliotecas nacionales}{Alberto Alejandro Moyano et al.}
+\gbAperturaPieza{}
+\gbIndicePieza{}
+\include{c-a-04-alternativas-publicas}
+\gbMarcasPieza{La ampliación del ecosistema: de los documentos a todo lo demás}{Alberto Alejandro Moyano et al.}
+\gbAperturaPieza{}
+\gbIndicePieza{}
+\include{c-a-05-ampliacion-del-ecosistema}
+
+\gbParte{Disputas del presente}{Disputas del presente}{}
+\gbMarcasPieza{El Sur Global y la descentralización}{Alberto Alejandro Moyano et al.}
+\gbAperturaPieza{}
+\gbIndicePieza{}
+\include{c-a-06-sur-global-y-descentralizacion}
+\gbMarcasPieza{Gobernanza y geopolítica}{Alberto Alejandro Moyano et al.}
+\gbAperturaPieza{}
+\gbIndicePieza{}
+\include{c-a-07-gobernanza-y-geopolitica}
+\gbMarcasPieza{El caso argentino: la Biblioteca Nacional y un identificador propio}{Alberto Alejandro Moyano et al.}
+\gbAperturaPieza{}
+\gbIndicePieza{}
+\include{c-a-08-el-caso-argentino}
+\gbPiezaSinNumerar
+\gbMarcasPieza{Epílogo. Horizontes}{Alberto Alejandro Moyano et al.}
+\gbAperturaPieza{}
+\gbIndicePieza{}
+\include{c-bm-10-epilogo}
+%%GB:BODY:FIN
+
+%%GB:APENDICES:INICIO
+\setcounter{secnumdepth}{3}
+\appendix
+\gbMarcasPieza{Anexo 1. Catálogo de tipos de PID}{Alberto Alejandro Moyano et al.}
+\gbAperturaPieza{}
+\gbIndicePieza{}
+\include{c-bm-20-catalogo-de-pid}
+\gbMarcasPieza{Anexo 2. Guía práctica para el flujo editorial}{Alberto Alejandro Moyano et al.}
+\gbAperturaPieza{}
+\gbIndicePieza{}
+\include{c-bm-30-guia-flujo-editorial}
+%%GB:APENDICES:FIN
+
+%%GB:BACK:INICIO
+\backmatter
+\setcounter{secnumdepth}{0}
+\gbContadoresSinCapitulo
+\gbMarcasPieza{}{}
+\setcounter{footnote}{0}
+\gbMarcasPieza{Glosario}{Alberto Alejandro Moyano et al.}
+\gbAperturaPieza{}
+\gbIndicePieza{}
+\include{c-bm-40-glosario}
+\gbEncabezadoPieza{biblio}{biblio}
+\printbibliography[heading=none]
+\gbIndice{ind-autores}{ind-autores}{names}
+
+\begin{gbcolofon}
+\gbTextoColofon
+\end{gbcolofon}
+%%GB:BACK:FIN
+
+\end{document}

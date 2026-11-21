@@ -1,0 +1,123 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {chapter}{Introducción}{V}{chapter*.2}%
+\contentsline {section}{Una infraestructura, no solo un código}{V}{section*.3}%
+\contentsline {section}{A quién está dirigido}{VI}{section*.4}%
+\contentsline {section}{Cómo está organizado}{VI}{section*.5}%
+\contentsline {section}{Cómo leerlo}{VI}{section*.6}%
+\contentsline {part}{Parte 1\hspace {1em}Orígenes}{1}{part.1}%
+\contentsline {chapter}{\numberline {1}Antes de lo digital: nombrar para encontrar}{3}{chapter.1}%
+\contentsline {section}{\numberline {1.1}La nomenclatura botánica: reglas para un nombre estable}{3}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Paul Otlet: una infraestructura de papel}{4}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Los números del libro y de la revista: ISBN e ISSN}{5}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}El ISBN}{5}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}El ISSN}{5}{subsection.1.3.2}%
+\contentsline {subsection}{\numberline {1.3.3}Identificar no es localizar}{5}{subsection.1.3.3}%
+\contentsline {section}{\numberline {1.4}Lo que deja esta etapa}{6}{section.1.4}%
+\contentsline {chapter}{\numberline {2}La web de los noventa: la fragilidad del enlace}{7}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Por qué se rompen los enlaces}{7}{section.2.1}%
+\contentsline {section}{\numberline {2.2}La respuesta común: un nivel intermedio}{8}{section.2.2}%
+\contentsline {section}{\numberline {2.3}El Handle System}{8}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Los PURL}{9}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Lo que deja esta etapa}{9}{section.2.5}%
+\contentsline {chapter}{\numberline {3}El DOI y la industria editorial}{11}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Un identificador nacido de la industria}{11}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Crossref y las agencias de registro}{11}{section.3.2}%
+\contentsline {section}{\numberline {3.3}El desplazamiento del SICI}{12}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Las críticas}{12}{section.3.4}%
+\contentsline {section}{\numberline {3.5}La paradoja del DOI}{13}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Lo que deja esta etapa}{13}{section.3.6}%
+\contentsline {part}{Parte 2\hspace {1em}Expansión y alternativas}{15}{part.2}%
+\contentsline {chapter}{\numberline {4}Las alternativas públicas: ARK, URN:NBN y las bibliotecas nacionales}{17}{chapter.4}%
+\contentsline {section}{\numberline {4.1}ARK: identificar sin pagar a un tercero}{17}{section.4.1}%
+\contentsline {section}{\numberline {4.2}URN:NBN: el identificador de las bibliotecas nacionales}{18}{section.4.2}%
+\contentsline {section}{\numberline {4.3}La decisión de la Biblioteca Nacional de Francia}{19}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Luxemburgo: persist.lu}{20}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Fuera de Europa: otros modelos}{20}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Lo que deja esta etapa}{20}{section.4.6}%
+\contentsline {chapter}{\numberline {5}La ampliación del ecosistema: de los documentos a todo lo demás}{23}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Los datos como objetos citables}{23}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Personas: ORCID e ISNI}{24}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Instituciones: ROR y LEI}{24}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Muestras, recursos e instrumentos}{25}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Proyectos y software}{25}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Identificadores que nacen del contenido}{26}{section.5.6}%
+\contentsline {section}{\numberline {5.7}La inteligencia artificial como nuevo territorio}{26}{section.5.7}%
+\contentsline {section}{\numberline {5.8}El PID Graph}{26}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Lo que deja esta etapa}{27}{section.5.9}%
+\contentsline {part}{Parte 3\hspace {1em}Disputas del presente}{29}{part.3}%
+\contentsline {chapter}{\numberline {6}El Sur Global y la descentralización}{31}{chapter.6}%
+\contentsline {section}{\numberline {6.1}El costo de la exclusión}{31}{section.6.1}%
+\contentsline {section}{\numberline {6.2}ARK-CAICYT: un servicio público en Argentina}{32}{section.6.2}%
+\contentsline {section}{\numberline {6.3}dARK: el ARK descentralizado en Brasil}{32}{section.6.3}%
+\contentsline {section}{\numberline {6.4}PIDsLink y la hoja de ruta africana}{33}{section.6.4}%
+\contentsline {section}{\numberline {6.5}La Africa PID Alliance y DOCiD}{33}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Los identificadores descentralizados}{33}{section.6.6}%
+\contentsline {section}{\numberline {6.7}La respuesta de las organizaciones internacionales}{34}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Lo que deja esta etapa}{34}{section.6.8}%
+\contentsline {chapter}{\numberline {7}Gobernanza y geopolítica}{35}{chapter.7}%
+\contentsline {section}{\numberline {7.1}El contrato social del identificador}{35}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Sanciones y jurisdicción}{36}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Quién decide: los consejos de gobierno}{37}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Las mismas personas, los mismos nodos}{37}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Reproducir o confiar: el problema de la verificación}{38}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Datos sensibles y la inflación de la responsabilidad}{39}{section.7.6}%
+\contentsline {section}{\numberline {7.7}La fragilidad física}{39}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Lo que deja esta etapa}{40}{section.7.8}%
+\contentsline {chapter}{\numberline {8}El caso argentino: la Biblioteca Nacional y un identificador propio}{41}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Bibliotecas nacionales y bibliografías nacionales}{41}{section.8.1}%
+\contentsline {section}{\numberline {8.2}El depósito legal y su desfase}{42}{section.8.2}%
+\contentsline {section}{\numberline {8.3}El ISBN en manos privadas}{43}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Una deuda antigua}{43}{section.8.4}%
+\contentsline {section}{\numberline {8.5}El panorama internacional}{44}{section.8.5}%
+\contentsline {section}{\numberline {8.6}La propuesta: URN:NBN con CZIDLO}{44}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Los desafíos}{45}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Lo que deja este caso}{45}{section.8.8}%
+\contentsline {chapter}{Epílogo. Horizontes}{47}{chapter*.7}%
+\contentsline {section}{Unificar la resolución: los metaresolvedores}{47}{section*.8}%
+\contentsline {section}{La agenda del acceso abierto diamante}{48}{section*.9}%
+\contentsline {section}{La inteligencia artificial}{49}{section*.10}%
+\contentsline {section}{La tesis, otra vez}{49}{section*.11}%
+\contentsline {chapter}{\numberline {A}Anexo 1. Catálogo de tipos de PID}{51}{appendix.Alph1}%
+\contentsline {section}{\numberline {A.1}Publicaciones}{51}{section.Alph1.1}%
+\contentsline {subsection}{\numberline {A.1.1}ISBN (International Standard Book Number)}{51}{subsection.Alph1.1.1}%
+\contentsline {subsection}{\numberline {A.1.2}ISSN (International Standard Serial Number)}{51}{subsection.Alph1.1.2}%
+\contentsline {subsection}{\numberline {A.1.3}ISSN-L (Linking ISSN)}{52}{subsection.Alph1.1.3}%
+\contentsline {subsection}{\numberline {A.1.4}DOI (Digital Object Identifier)}{52}{subsection.Alph1.1.4}%
+\contentsline {section}{\numberline {A.2}Infraestructuras de resolución}{52}{section.Alph1.2}%
+\contentsline {subsection}{\numberline {A.2.1}Handle System}{52}{subsection.Alph1.2.1}%
+\contentsline {subsection}{\numberline {A.2.2}PURL (Persistent Uniform Resource Locator)}{52}{subsection.Alph1.2.2}%
+\contentsline {subsection}{\numberline {A.2.3}ARK (Archival Resource Key)}{53}{subsection.Alph1.2.3}%
+\contentsline {subsection}{\numberline {A.2.4}URN:NBN (Uniform Resource Name: National Bibliography Number)}{53}{subsection.Alph1.2.4}%
+\contentsline {section}{\numberline {A.3}Personas e instituciones}{53}{section.Alph1.3}%
+\contentsline {subsection}{\numberline {A.3.1}ORCID (Open Researcher and Contributor ID)}{53}{subsection.Alph1.3.1}%
+\contentsline {subsection}{\numberline {A.3.2}ISNI (International Standard Name Identifier)}{53}{subsection.Alph1.3.2}%
+\contentsline {subsection}{\numberline {A.3.3}ROR (Research Organization Registry)}{54}{subsection.Alph1.3.3}%
+\contentsline {subsection}{\numberline {A.3.4}LEI (Legal Entity Identifier)}{54}{subsection.Alph1.3.4}%
+\contentsline {section}{\numberline {A.4}Datos, muestras, recursos e instrumentos}{54}{section.Alph1.4}%
+\contentsline {subsection}{\numberline {A.4.1}DOI de DataCite}{54}{subsection.Alph1.4.1}%
+\contentsline {subsection}{\numberline {A.4.2}IGSN (International Generic Sample Number)}{54}{subsection.Alph1.4.2}%
+\contentsline {subsection}{\numberline {A.4.3}RRID (Research Resource Identifier)}{54}{subsection.Alph1.4.3}%
+\contentsline {subsection}{\numberline {A.4.4}PIDINST}{55}{subsection.Alph1.4.4}%
+\contentsline {section}{\numberline {A.5}Proyectos y software}{55}{section.Alph1.5}%
+\contentsline {subsection}{\numberline {A.5.1}RAiD (Research Activity Identifier)}{55}{subsection.Alph1.5.1}%
+\contentsline {subsection}{\numberline {A.5.2}SWHID (SoftWare Hash IDentifier)}{55}{subsection.Alph1.5.2}%
+\contentsline {subsection}{\numberline {A.5.3}ISCC (International Standard Content Code)}{55}{subsection.Alph1.5.3}%
+\contentsline {section}{\numberline {A.6}Identificadores descentralizados y regionales}{55}{section.Alph1.6}%
+\contentsline {subsection}{\numberline {A.6.1}DID (Decentralized Identifier)}{55}{subsection.Alph1.6.1}%
+\contentsline {subsection}{\numberline {A.6.2}ARK-CAICYT}{56}{subsection.Alph1.6.2}%
+\contentsline {subsection}{\numberline {A.6.3}dARK (decentralized ARK)}{56}{subsection.Alph1.6.3}%
+\contentsline {subsection}{\numberline {A.6.4}PIDsLink}{56}{subsection.Alph1.6.4}%
+\contentsline {subsection}{\numberline {A.6.5}DOCiD (Digital Object Container Identifier)}{56}{subsection.Alph1.6.5}%
+\contentsline {subsection}{\numberline {A.6.6}CDOI (Chinese Digital Object Identifier)}{56}{subsection.Alph1.6.6}%
+\contentsline {chapter}{\numberline {B}Anexo 2. Guía práctica para el flujo editorial}{57}{appendix.Alph2}%
+\contentsline {section}{\numberline {B.1}Antes de publicar: elegir}{57}{section.Alph2.1}%
+\contentsline {section}{\numberline {B.2}Libros}{57}{section.Alph2.2}%
+\contentsline {section}{\numberline {B.3}Autoría y afiliación}{58}{section.Alph2.3}%
+\contentsline {section}{\numberline {B.4}Referencias bibliográficas}{58}{section.Alph2.4}%
+\contentsline {section}{\numberline {B.5}En el marcado}{59}{section.Alph2.5}%
+\contentsline {section}{\numberline {B.6}Después de publicar: mantener}{59}{section.Alph2.6}%
+\contentsline {section}{\numberline {B.7}Lista de control}{59}{section.Alph2.7}%
+\contentsline {chapter}{Glosario}{61}{appendix*.12}%
+\contentsline {chapter}{biblio}{65}{appendix*.36}%
+\contentsline {chapter}{ind-autores}{67}{appendix*.37}%
+\contentsfinish 

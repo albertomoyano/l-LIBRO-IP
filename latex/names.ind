@@ -1,0 +1,59 @@
+\begin{theindex}
+  \providecommand*\lettergroupDefault[1]{}
+  \providecommand*\lettergroup[1]{%
+      \par\textbf{#1}\par
+      \nopagebreak
+  }
+
+  \lettergroup{B}
+  \item Basios, Fotios, \hyperpage{65}
+  \item Bingert, Sven, \hyperpage{47}, \hyperpage{65}
+  \item Braukmann, Ricarda, \hyperpage{65}
+
+  \indexspace
+
+  \lettergroup{C}
+  \item CAL, \hyperpage{43}, \hyperpage{65}
+  \item Chatzopoulos, Serafeim, \hyperpage{65}
+  \item COAR, \hyperpage{34}, \hyperpage{65}
+  \item Cousijn, Helena, \hyperpage{23}, \hyperpage{26}, \hyperpage{65}
+  \item Coyle, Karen, \hyperpage{12}, \hyperpage{65}
+
+  \indexspace
+
+  \lettergroup{F}
+  \item Fenner, Martin, \hyperpage{65}
+  \item Ferguson, Christine, \hyperpage{65}
+
+  \indexspace
+
+  \lettergroup{K}
+  \item Kagkelidis, Konstantinos, \hyperpage{65}
+
+  \indexspace
+
+  \lettergroup{L}
+  \item Lambert, Simon, \hyperpage{65}
+  \item Lammey, Rachael, \hyperpage{65}
+
+  \indexspace
+
+  \lettergroup{M}
+  \item Meadows, Alice, \hyperpage{65}
+
+  \indexspace
+
+  \lettergroup{S}
+  \item Sajedi, Ali Reza, \hyperpage{65}
+
+  \indexspace
+
+  \lettergroup{V}
+  \item \MakeCapital {van} Horik, Renevan Horik, René\MakeCapital {van} Horik, René, \hyperpage{65}
+
+  \indexspace
+
+  \lettergroup{Z}
+  \item Zamani, Themis, \hyperpage{65}
+
+\end{theindex}
