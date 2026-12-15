@@ -1,0 +1,54 @@
+
+\gbCapitulo{El DOI y la industria editorial}{El DOI y la industria editorial}{}
+\label{cap-76}
+
+A fines de los años noventa, la industria editorial encontró en el Handle System la base para un identificador propio. El resultado fue el DOI (Digital Object Identifier), que en dos décadas se convirtió en el identificador más visible de la comunicación científica. Este capítulo cuenta su origen, explica cómo funciona y reúne las críticas que lo acompañaron desde el comienzo.
+
+
+\section[Un identificador nacido de la industria]{Un identificador nacido de la industria}
+\label{cap-76.un-identificador-nacido-de-la-industria}
+El DOI fue impulsado por la industria editorial y gestionado desde 1998 por la International DOI Foundation \protect\parencite{idf2000}. Su propósito inicial estaba ligado a la gestión de derechos en el entorno digital: identificar contenidos para poder comerciarlos y controlarlos en la red. Los debates de la época en las listas técnicas de Internet registran el anuncio del sistema desarrollado por la asociación de editores estadounidenses \protect\parencite{mallery1998}.
+
+Técnicamente, un DOI es un handle. Tiene un prefijo, que comienza siempre con \texttt{10.} e identifica al registrante, y un sufijo que el registrante define: \texttt{10.xxxx/xxxxx}. Se resuelve a través de \texttt{doi.org}, que consulta el registro y redirige a la dirección vigente del contenido, según el mecanismo descrito en el capítulo anterior.
+
+Con el tiempo, el sistema se normalizó. La sintaxis y el funcionamiento del DOI son, desde 2012, una norma internacional, la ISO 26324, revisada en 2022 \protect\parencite{iso26324}. La norma le dio al DOI un respaldo formal comparable al del ISBN y el ISSN, aunque su operación sigue en manos de la fundación y de sus agencias.
+
+
+\section[Crossref y las agencias de registro]{Crossref y las agencias de registro}
+\label{cap-76.crossref-y-las-agencias-de-registro}
+El DOI no se obtiene directamente de la fundación, sino a través de agencias de registro. La más importante para la comunicación científica es Crossref, fundada en 2000 por un grupo de editores. Su nombre legal es Publishers International Linking Association (PILA), una entidad con sede en Estados Unidos \protect\parencite{crossref2025}.
+
+Para una editorial, tener DOI significa hacerse miembro de Crossref (directamente o a través de un patrocinador), pagar una cuota anual y una tarifa por cada registro, depositar los metadatos de cada publicación y mantener actualizada la dirección a la que apunta cada DOI. Crossref no es la única agencia. La DOI Foundation reconoce hoy una docena, con bases y especialidades distintas: DataCite, para los datos de investigación, que se trata en el capítulo 5; mEDRA, de origen europeo; la Oficina de Publicaciones de la Unión Europea; JaLC, en Japón; el Korean DOI Center, operado por KISTI, en Corea; Airiti, en Taiwán; CNKI y Chinese DOI, en China; EIDR, para el audiovisual; entre otras \protect\parencite{doifoundation2026b}. La diversidad de agencias importa para el argumento de este libro: el DOI como sistema no depende de un solo país, pero en la comunicación científica internacional el lugar dominante lo ocupa Crossref.
+
+
+\section[El desplazamiento del SICI]{El desplazamiento del SICI}
+\label{cap-76.el-desplazamiento-del-sici}
+El DOI no llegó a un terreno vacío. El Serials Industry Systems Advisory Committee (SISAC) había impulsado el SICI (Serial Item and Contribution Identifier), un código para identificar números y artículos dentro de publicaciones seriadas, normalizado en Estados Unidos como ANSI/NISO Z39.56 en 1991 y revisado en 1996 \protect\parencite{niso1996}. Un SICI tiene la forma \texttt{0363-0277(1995)120:3\textless{}15:AAOOTW\textgreater{}2.0.TX;2} y, a diferencia del DOI, se construye a partir de datos del propio artículo: el ISSN de la revista, el año, el volumen, el número, la página y las iniciales del título.
+
+El SICI era técnicamente funcional y no dependía de un registro central: cualquiera podía calcularlo a partir de la cita. Aun así, el DOI lo desplazó como forma de identificar artículos \protect\parencite{5225-KAREN2006}. No lo desplazó una falla técnica, sino la integración con los sistemas de las grandes editoriales y el respaldo de los principales actores del mercado.
+
+El caso deja una advertencia que vale para todo el libro: un identificador puede estar técnicamente bien resuelto y contar con una norma y, aun así, quedar fuera de uso si otro sistema reúne más poder institucional. La persistencia de un esquema, como la de cada identificador, no está garantizada por su calidad técnica.
+
+
+\section[Las críticas]{Las críticas}
+\label{cap-76.las-criticas}
+Las críticas más citadas vienen de la comunidad técnica de Internet. En 2011, en una discusión de la lista rfc-interest del IETF (Internet Engineering Task Force) sobre cómo citar documentos de forma estable, el ingeniero Joe Touch señaló que los DOI solo son útiles cuando la entidad dueña del documento actualiza el registro al cambiar su ubicación. Agregó que, en muchos casos, son más frágiles que una URL, porque exigen que funcionen a la vez el sistema DOI y la dirección final. Contó, además, que al actualizar su propia lista de publicaciones terminó quitando los DOI siempre que pudo, por su inestabilidad \protect\parencite{touch2011}.
+
+En 2012, en la misma lista, John R. Levine fue más lejos: sostuvo que el ISBN y el DOI no son simples códigos, sino claves de una base de datos \protect\parencite{levine2012}. La distinción importa. Un identificador en sentido estricto nombra un objeto; una clave de base de datos solo tiene sentido dentro del sistema que la administra, y vale mientras ese sistema exista y quiera mantenerla.
+
+Estudios posteriores sobre la persistencia de los identificadores de la web académica confirmaron que el comportamiento de los DOI al resolverse no es tan uniforme como su promesa sugiere \protect\parencite{klein2020,klein2022}.
+
+
+\section[La paradoja del DOI]{La paradoja del DOI}
+\label{cap-76.la-paradoja-del-doi}
+El DOI reúne una paradoja que atraviesa el resto del libro. Es el identificador más utilizado porque es el que la industria editorial controla y promueve. Y es frágil por la misma razón: su persistencia depende de que cada editor mantenga sus registros, y de que la infraestructura que lo sostiene siga existiendo con las mismas reglas.
+
+Para quien trabaja en edición, la consecuencia es práctica. Asignar un DOI no termina en el depósito: es un compromiso de mantenimiento. Cada cambio de plataforma, de dominio o de sistema de gestión de la revista obliga a actualizar los registros. El capítulo 6 muestra que ese compromiso no se presenta igual en una revista que en un libro. Un DOI que apunta a una dirección muerta es, a los ojos del lector, una promesa incumplida de la editorial.
+
+
+\section[Lo que deja esta etapa]{Lo que deja esta etapa}
+\label{cap-76.lo-que-deja-esta-etapa}
+Con el DOI, la identificación persistente dejó de ser un problema técnico de bibliotecarios e ingenieros y pasó a ser parte del negocio editorial. Esa decisión fijó para las décadas siguientes quién controla la infraestructura, cuánto cuesta participar y bajo qué jurisdicción opera el sistema.
+
+No todos aceptaron ese modelo. Al mismo tiempo que el DOI se expandía, bibliotecas y archivos construían alternativas basadas en otra idea: la identificación como servicio público. De ellas trata la parte siguiente.
+

@@ -170,14 +170,12 @@
            given={Christine},
            giveni={C\bibinitperiod},
            givenun=0}}%
-        {{un=0,uniquepart=base,hash=993658580acea2bf515ed4cc2612c04c}{%
-           family={Horik},
-           familyi={H\bibinitperiod},
+        {{un=0,uniquepart=base,hash=ce9930e4f7b56ec745e2c5028b86c066}{%
+           family={{van Horik}},
+           familyi={v\bibinitperiod},
            given={René},
            giveni={R\bibinitperiod},
-           givenun=0,
-           prefix={van},
-           prefixi={v\bibinitperiod}}}%
+           givenun=0}}%
         {{un=0,uniquepart=base,hash=6c21641b49e2dca412fb3de55184f8fd}{%
            family={Lammey},
            familyi={L\bibinitperiod},
@@ -198,11 +196,11 @@
            givenun=0}}%
       }
       \strng{namehash}{d032b67edb59d0622e1ee2cff87b1477}
-      \strng{fullhash}{d7ff6bedb4b556197053167c29013ee5}
-      \strng{bibnamehash}{d7ff6bedb4b556197053167c29013ee5}
-      \strng{authorbibnamehash}{d7ff6bedb4b556197053167c29013ee5}
+      \strng{fullhash}{a0e40a6495c3ca8a4bae5b0fc0fb2e40}
+      \strng{bibnamehash}{a0e40a6495c3ca8a4bae5b0fc0fb2e40}
+      \strng{authorbibnamehash}{a0e40a6495c3ca8a4bae5b0fc0fb2e40}
       \strng{authornamehash}{d032b67edb59d0622e1ee2cff87b1477}
-      \strng{authorfullhash}{d7ff6bedb4b556197053167c29013ee5}
+      \strng{authorfullhash}{a0e40a6495c3ca8a4bae5b0fc0fb2e40}
       \field{sortinit}{C}
       \field{sortinithash}{4d103a86280481745c9c897c925753c0}
       \field{extradatescope}{labelyear}
@@ -262,26 +260,38 @@
   \enddatalist
   \missing{aflia2025}
   \missing{africapidalliance2025}
+  \missing{ardc2024}
   \missing{ardc2025}
   \missing{arkalliance2023}
+  \missing{asist2021}
   \missing{authier2018}
   \missing{authier2023}
   \missing{barcelona2024}
   \missing{bengaluru2026}
   \missing{bermes2006}
   \missing{bernerslee2005}
+  \missing{bilder2020}
   \missing{bnf2025}
   \missing{bnl2020}
   \missing{bnmm2020}
+  \missing{c2pa2025}
   \missing{candolle1867}
   \missing{cenl2023}
+  \missing{crossref2023}
   \missing{crossref2025}
+  \missing{crossref2026a}
   \missing{czidlo2025}
   \missing{datacite2025}
+  \missing{datacite2026}
+  \missing{doab2026}
+  \missing{doifoundation2026a}
+  \missing{doifoundation2026b}
   \missing{dona2025}
   \missing{epic2025}
   \missing{fernandezdezamora1986}
+  \missing{fielding2022}
   \missing{fuentesromero2017}
+  \missing{gaudiosopedraza2026}
   \missing{gleif2025}
   \missing{gonzalez2011}
   \missing{hakala2018}
@@ -293,10 +303,16 @@
   \missing{ifla2021}
   \missing{igsn2025}
   \missing{internetarchive2016}
+  \missing{isbninternational2017}
   \missing{iscc2025}
   \missing{isni2025}
+  \missing{iso18670}
   \missing{iso2108}
+  \missing{iso23527}
+  \missing{iso24138}
+  \missing{iso26324}
   \missing{iso3297}
+  \missing{iso3297b}
   \missing{juty2020}
   \missing{kahn1995}
   \missing{klein2020}
@@ -304,28 +320,39 @@
   \missing{knowledgeexchange2015}
   \missing{kunze2003}
   \missing{kunze2026}
+  \missing{laakso2021}
   \missing{levine2012}
   \missing{libsense2023}
   \missing{line1979}
   \missing{linneo1753}
+  \missing{loc2026}
+  \missing{lockss2026}
   \missing{mallery1998}
   \missing{marques2025}
   \missing{matas2024}
   \missing{meadows2019}
   \missing{mitchell2019}
   \missing{mlcommons2023}
+  \missing{mosterd2021}
   \missing{ndl2025}
   \missing{niso1996}
+  \missing{niso2022}
   \missing{nla2025}
   \missing{nlc2025}
   \missing{nlk2025}
+  \missing{nlm2026}
   \missing{okune2023}
+  \missing{orcid2024}
+  \missing{orcid2026}
   \missing{orera1997}
   \missing{otlet1934}
   \missing{pew2024}
   \missing{pidinst2025}
   \missing{romanosdetiratel2004}
+  \missing{ror2020}
+  \missing{ror2023}
   \missing{ror2025}
+  \missing{ror2025b}
   \missing{sabor1957}
   \missing{sabor1991}
   \missing{sayao2007}
@@ -337,10 +364,12 @@
   \missing{suber2025}
   \missing{sun2003}
   \missing{touch2011}
+  \missing{vidal2026}
   \missing{vihervalli2024}
   \missing{vukolov2021}
   \missing{vukolov2024}
   \missing{w3c2022}
+  \missing{w3c2026}
   \missing{wacren2025}
   \missing{whitehouse2025}
 \endrefsection

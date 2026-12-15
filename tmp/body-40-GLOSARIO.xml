@@ -1,0 +1,223 @@
+<section xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink">
+<para>
+  Términos y siglas que se usan en el libro. Los identificadores particulares tienen su ficha en el anexo 1.
+</para>
+<glossdiv><title>A</title>
+<glossentry xml:id="gl-abn-agencia-bibliografica-nacional">
+<glossterm>ABN (agencia bibliográfica nacional)</glossterm>
+<glossdef><para>
+  Unidad responsable de preparar el registro bibliográfico de cada publicación de un país y de publicarlo en la bibliografía nacional. Suele ser la biblioteca nacional.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-agencia-de-registro">
+<glossterm>Agencia de registro</glossterm>
+<glossdef><para>
+  Organización autorizada a asignar identificadores de un esquema y a mantener sus registros. Crossref y DataCite son agencias de registro del DOI.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>B</title>
+<glossentry xml:id="gl-bibliografia-nacional">
+<glossterm>Bibliografía nacional</glossterm>
+<glossdef><para>
+  Registro de la producción editorial de un país. Es corriente si registra lo que se publica a medida que aparece, y retrospectiva si reconstruye lo publicado en el pasado.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-bits-book-interchange-tag-suite">
+<glossterm>BITS (Book Interchange Tag Suite)</glossterm>
+<glossdef><para>
+  Extensión de JATS para el marcado XML de libros, capítulos y colecciones.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>C</title>
+<glossentry xml:id="gl-cdl-california-digital-library">
+<glossterm>CDL (California Digital Library)</glossterm>
+<glossdef><para>
+  Biblioteca digital de la Universidad de California. Impulsó el ARK durante dos décadas y es una de las tres organizaciones que operan ROR.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-coar-confederation-of-open-access-repositories">
+<glossterm>COAR (Confederation of Open Access Repositories)</glossterm>
+<glossdef><para>
+  Asociación internacional de repositorios de acceso abierto.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-coleccion">
+<glossterm>Colección</glossterm>
+<glossdef><para>
+  Serie de libros publicados bajo un título común. Es una publicación seriada y puede llevar ISSN, además del ISBN de cada volumen.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-contrato-social-del-identificador">
+<glossterm>Contrato social del identificador</glossterm>
+<glossdef><para>
+  Conjunto de compromisos que asume quien ofrece un servicio de identificadores: mantener la resolución, aplicar reglas conocidas y garantizar la continuidad del servicio.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-crossref">
+<glossterm>Crossref</glossterm>
+<glossdef><para>
+  La principal agencia de registro de DOI para la comunicación científica, radicada en Estados Unidos.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>D</title>
+<glossentry xml:id="gl-datacite">
+<glossterm>DataCite</glossterm>
+<glossdef><para>
+  Agencia de registro de DOI especializada en datos de investigación.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-deposito-legal">
+<glossterm>Depósito legal</glossterm>
+<glossdef><para>
+  Obligación legal de entregar ejemplares de lo que se publica a una institución depositaria, por lo general la biblioteca nacional.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-destino">
+<glossterm>Destino</glossterm>
+<glossdef><para>
+  Dirección a la que lleva un identificador persistente en un momento dado. Se registra y se actualiza por separado de los metadatos.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-dona-foundation">
+<glossterm>DONA Foundation</glossterm>
+<glossdef><para>
+  Fundación con sede en Ginebra que administra el registro global del Handle System.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>E</title>
+<glossentry xml:id="gl-enlace-roto">
+<glossterm>Enlace roto</glossterm>
+<glossdef><para>
+  Enlace que ya no lleva al recurso al que apuntaba, porque el recurso cambió de lugar o desapareció.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-eosc-european-open-science-cloud">
+<glossterm>EOSC (European Open Science Cloud)</glossterm>
+<glossdef><para>
+  Iniciativa europea para conectar infraestructuras de investigación abiertas.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>I</title>
+<glossentry xml:id="gl-identificador-persistente-pid">
+<glossterm>Identificador persistente (PID)</glossterm>
+<glossdef><para>
+  Cadena de caracteres que nombra de manera única y duradera un objeto, una persona o una organización, y permite encontrarlo a lo largo del tiempo aunque cambie su ubicación. La sigla, del inglés <emphasis>persistent identifier</emphasis>, es invariable en plural: <quote>los PID</quote>.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-inflacion-de-la-responsabilidad">
+<glossterm>Inflación de la responsabilidad</glossterm>
+<glossdef><para>
+  Expansión progresiva de lo que se considera sensible: de los datos a su existencia, y de ahí a los metadatos vinculados, con la consecuente responsabilidad para quien los conoce o los maneja.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>J</title>
+<glossentry xml:id="gl-jats-journal-article-tag-suite">
+<glossterm>JATS (Journal Article Tag Suite)</glossterm>
+<glossdef><para>
+  Norma de marcado XML para artículos de revistas.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>M</title>
+<glossentry xml:id="gl-metadatos">
+<glossterm>Metadatos</glossterm>
+<glossdef><para>
+  Datos que describen un objeto: título, autores, fecha, tipo, identificadores. Un identificador sin metadatos no dice qué nombra.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-metarresolutor">
+<glossterm>Metarresolutor</glossterm>
+<glossdef><para>
+  Servicio que reconoce el esquema de un identificador y redirige la consulta al resolutor correspondiente.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-migracion-de-identificadores">
+<glossterm>Migración de identificadores</glossterm>
+<glossdef><para>
+  Reemplazo de un esquema de identificadores por otro, o traslado de su registro a otra infraestructura, manteniendo la resolución de los identificadores anteriores.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>N</title>
+<glossentry xml:id="gl-naan-name-assigning-authority-number">
+<glossterm>NAAN (Name Assigning Authority Number)</glossterm>
+<glossdef><para>
+  Número que identifica, dentro de un ARK, a la institución autorizada a asignar nombres.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>P</title>
+<glossentry xml:id="gl-pagina-de-aterrizaje">
+<glossterm>Página de aterrizaje</glossterm>
+<glossdef><para>
+  Página web a la que lleva un identificador y que describe el objeto, desde la cual se accede a él.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-pid-graph">
+<glossterm>PID Graph</glossterm>
+<glossdef><para>
+  Red de relaciones entre identificadores que conecta publicaciones, personas, instituciones, datos, muestras y proyectos.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-posi-principles-of-open-scholarly-infrastructure">
+<glossterm>POSI (Principles of Open Scholarly Infrastructure)</glossterm>
+<glossdef><para>
+  Conjunto de compromisos de gobierno, sostenibilidad y continuidad que adoptaron varias organizaciones de la infraestructura académica, entre ellas Crossref.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-preservacion-digital">
+<glossterm>Preservación digital</glossterm>
+<glossdef><para>
+  Conjunto de acciones para que un objeto digital siga disponible y utilizable a largo plazo. Es distinta de la identificación: un identificador no preserva el objeto que nombra.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>R</title>
+<glossentry xml:id="gl-resolucion-multiple">
+<glossterm>Resolución múltiple</glossterm>
+<glossdef><para>
+  Posibilidad de que un mismo identificador esté asociado con varias direcciones, por ejemplo cuando un contenido está alojado en más de una plataforma.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-resolutor">
+<glossterm>Resolutor</glossterm>
+<glossdef><para>
+  Servicio que recibe un identificador y redirige a la dirección vigente del objeto que nombra.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>S</title>
+<glossentry xml:id="gl-soberania-digital">
+<glossterm>Soberanía digital</glossterm>
+<glossdef><para>
+  Capacidad de una institución, una región o un país de controlar su propia infraestructura de identificación y de datos, sin depender exclusivamente de actores externos.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>U</title>
+<glossentry xml:id="gl-uri-uniform-resource-identifier">
+<glossterm>URI (Uniform Resource Identifier)</glossterm>
+<glossdef><para>
+  Cualquier cadena que identifica un recurso en la web. Las URL y los URN son tipos de URI.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-url-uniform-resource-locator">
+<glossterm>URL (Uniform Resource Locator)</glossterm>
+<glossdef><para>
+  URI que indica dónde está un recurso y cómo llegar a él.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-urn-uniform-resource-name">
+<glossterm>URN (Uniform Resource Name)</glossterm>
+<glossdef><para>
+  URI que nombra un recurso con independencia de su ubicación.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+</section>

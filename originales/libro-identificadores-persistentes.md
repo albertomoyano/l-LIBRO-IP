@@ -2,7 +2,7 @@
 
 Infraestructura, geopolítica y la lucha por el conocimiento abierto
 
-Authier, Carlos Norberto, Santamarina Sergio, Vukolov, Andrey y Alberto Moyano
+Moyano, Alberto; Authier, Carlos Norberto; Santamarina, Sergio y Vukolov, Andrey
 
 
 

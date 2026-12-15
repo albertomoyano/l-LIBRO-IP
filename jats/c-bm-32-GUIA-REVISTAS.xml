@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="back-matter/bm-32-GUIA-REVISTAS.md" sha256="eecb0b337f1e42a6437a0d52ec11546dcac2a60958258409a63a63bd83151fcc"?><appendix xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-121"><info>
+  <title>Guía para revistas</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <bibliomisc role="seccion-libro">bm</bibliomisc>
+  <bibliomisc role="orden-seccion">32</bibliomisc>
+  <bibliomisc role="tipo-capitulo">apendice</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+  <bibliomisc role="paginas">87-88</bibliomisc>
+  <bibliomisc role="numero-paginas">2</bibliomisc>
+</info>
+<para>
+  Esta guía reúne las decisiones de identificación propias de una revista. Se usa junto con la guía común. El capítulo 6 explica las razones de cada punto.
+</para>
+<section xml:id="cap-121.issn">
+  <title>ISSN</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Un ISSN por soporte.</emphasis> Si la revista tiene edición impresa y electrónica, cada una lleva su ISSN; el ISSN-L los agrupa.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">El ISSN es del título.</emphasis> Si la revista cambia de nombre de manera significativa, puede necesitar un ISSN nuevo. Consultar al centro nacional antes de cambiar el título.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Agencia.</emphasis> En la Argentina, el ISSN se tramita ante el CAICYT.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-121.doi-y-otros-identificadores-de-articulo">
+  <title>DOI y otros identificadores de artículo</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Un DOI por artículo.</emphasis> Cada artículo, reseña o editorial que se quiera citar por separado lleva su DOI.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Alternativa pública.</emphasis> En la Argentina, ARK-CAICYT ofrece identificadores persistentes gratuitos para publicaciones científicas.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Sintaxis estable.</emphasis> Definir una regla para construir los sufijos y mantenerla en el tiempo, para que quien herede la revista pueda seguirla.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-121.correcciones-y-retractaciones">
+  <title>Correcciones y retractaciones</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">El artículo es la unidad.</emphasis> Las correcciones, actualizaciones y retractaciones se registran sobre el artículo, con su propio aviso vinculado al DOI original.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Nunca reasignar.</emphasis> El DOI de un artículo retractado no se borra ni se reasigna: sigue llevando al artículo, con la indicación de su estado.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-121.continuidad">
+  <title>Continuidad</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Quién hereda los registros.</emphasis> Dejar documentado quién mantiene los DOI y en qué cuenta, para que un cambio de dirección editorial no deje los registros sin responsable.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Cambio de plataforma o de editorial.</emphasis> Antes de migrar, inventariar todos los identificadores asignados y planificar la actualización de sus destinos. Si la revista pasa a otra editorial, acordar por escrito quién mantiene el archivo histórico.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Preservación.</emphasis> Las revistas pequeñas son las más expuestas a desaparecer. Si la revista usa Open Journal Systems, evaluar la red de preservación de PKP; si no, otro servicio de preservación.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-121.metadatos-y-marcado">
+  <title>Metadatos y marcado</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">JATS.</emphasis> El marcado XML de un artículo sigue JATS. El ISSN de cada soporte va en <literal>&lt;issn&gt;</literal>, con el atributo que indica el soporte, y el ISSN-L en <literal>&lt;issn-l&gt;</literal>.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Indexación.</emphasis> Los metadatos deben cumplir los requisitos de los sistemas donde la revista está indexada o quiere estarlo (DOAJ, Latindex, SciELO, Redalyc, entre otros).
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-121.lista-de-control-para-revistas">
+  <title>Lista de control para revistas</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        La revista tiene un ISSN por soporte y su ISSN-L.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Cada artículo tiene su DOI o identificador persistente, con metadatos completos.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Hay una regla documentada para construir los identificadores.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Las correcciones y retractaciones se registran vinculadas al artículo original.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Está documentado quién mantiene los registros y qué pasa si cambia la dirección o la editorial.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Hay un acuerdo de preservación.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+</appendix>

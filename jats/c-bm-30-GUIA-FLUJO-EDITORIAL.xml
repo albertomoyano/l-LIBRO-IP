@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="back-matter/bm-30-GUIA-FLUJO-EDITORIAL.md" sha256="7e690c83640728fd0c55ee03bc548844c717faa68adb24c658bd3b9d09b314b4"?><appendix xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-84"><info>
+  <title>Guía práctica para el flujo editorial</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <bibliomisc role="seccion-libro">bm</bibliomisc>
+  <bibliomisc role="orden-seccion">30</bibliomisc>
+  <bibliomisc role="tipo-capitulo">apendice</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+  <bibliomisc role="paginas">81-84</bibliomisc>
+  <bibliomisc role="numero-paginas">4</bibliomisc>
+</info>
+<para>
+  Este anexo traduce las ideas del libro a decisiones y controles concretos del trabajo editorial. Reúne lo que vale para cualquier publicación; los dos anexos siguientes tratan lo específico de los libros y de las revistas. Está pensado para consultarse durante la producción. No reemplaza las instrucciones de cada agencia de registro, que cambian con el tiempo y deben consultarse en sus fuentes oficiales.
+</para>
+<section xml:id="cap-84.antes-de-publicar-elegir">
+  <title>Antes de publicar: elegir</title>
+  <para>
+    Elegir un identificador es elegir de quién depender. Conviene responder estas preguntas antes de asignar ninguno:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">¿Qué se va a identificar?</emphasis> La publicación completa, cada parte (artículo, capítulo), los datos asociados, la subvención que la financió.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">¿Quién va a mantener los registros?</emphasis> Todo identificador exige actualizar su destino cuando el contenido cambia de lugar. Hay que saber quién lo hará, y durante cuánto tiempo.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">¿Cuánto cuesta, y durante cuánto tiempo?</emphasis> Las cuotas de membresía y las tarifas por registro son recurrentes.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">¿Bajo qué jurisdicción opera el servicio?</emphasis> Las sanciones y las políticas del país donde está radicado el servicio pueden afectar el acceso.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">¿Hay una alternativa pública disponible?</emphasis> Un servicio nacional, como ARK-CAICYT en la Argentina, o un repositorio institucional con sus propios identificadores.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">¿Qué pasa si hay que salir?</emphasis> Cuánto costaría migrar los identificadores y sus metadatos a otro sistema.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-84.autoria-afiliacion-y-financiamiento">
+  <title>Autoría, afiliación y financiamiento</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">ORCID verificado.</emphasis> Pedir a cada autor su ORCID y comprobar en <literal>orcid.org</literal> que el registro corresponde a esa persona. Un dígito equivocado lleva a otro investigador.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">ROR de las instituciones.</emphasis> Registrar la afiliación con su identificador ROR, además del nombre, para que no dependa de cómo se escribió.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Financiadores con ROR.</emphasis> Para los organismos que financiaron el trabajo, el identificador ROR reemplaza progresivamente al del Open Funder Registry. Si la agencia de registro todavía pide el identificador anterior, consignar los dos.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Subvención con su DOI.</emphasis> Si el financiador registró la subvención en Crossref, incluir su DOI en los metadatos.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Una sola forma por persona.</emphasis> El nombre de cada autor debe escribirse igual en toda la obra y en todos los metadatos.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-84.referencias-bibliograficas">
+  <title>Referencias bibliográficas</title>
+  <para>
+    El aparato de referencias es el lugar donde los identificadores se ponen a prueba. Para el corrector, cada identificador de una referencia es un dato que se verifica, no un adorno:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Forma de enlace.</emphasis> El DOI se escribe como enlace completo: <literal>https://doi.org/10.xxxx/xxxxx</literal>.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Que resuelva.</emphasis> Cada DOI, ARK o handle de la lista de referencias debe llevar a algún lugar.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Que lleve a la obra citada.</emphasis> No basta con que resuelva: tiene que llevar al trabajo que la referencia describe. Un error en un dígito puede llevar a otro artículo.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Que exista.</emphasis> Las referencias generadas o completadas con herramientas automáticas, incluida la inteligencia artificial, pueden contener identificadores inventados con forma correcta. Toda referencia se coteja con su fuente.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Que no esté retractada.</emphasis> Si la obra citada es un artículo, comprobar que no haya sido retractado.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Coherencia con el texto.</emphasis> Cada cita del texto debe tener su referencia, y cada referencia, al menos una cita.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-84.en-el-marcado">
+  <title>En el marcado</title>
+  <para>
+    Si la producción pasa por XML, los identificadores tienen elementos propios. Las revistas se marcan en JATS y los libros en BITS, su extensión para libros; los elementos de identificadores son comunes a los dos:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        El DOI de una publicación o de una referencia va en <literal>&lt;pub-id pub-id-type="doi"&gt;</literal>.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        El ORCID de un autor va en <literal>&lt;contrib-id contrib-id-type="orcid"&gt;</literal>.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        El ROR de una institución va en <literal>&lt;institution-id institution-id-type="ror"&gt;</literal>.
+      </para>
+    </listitem>
+  </itemizedlist>
+  <para>
+    Marcar los identificadores en sus elementos, y no solo como texto, permite que los sistemas de indexación los lean y que el PID Graph conecte la publicación con sus autores, sus instituciones y sus referencias. Los elementos propios de cada tipo de publicación se indican en las guías siguientes.
+  </para>
+</section>
+<section xml:id="cap-84.despues-de-publicar-mantener">
+  <title>Después de publicar: mantener</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Cada mudanza obliga a actualizar.</emphasis> Un cambio de plataforma, de dominio o de sistema de gestión exige actualizar el destino de todos los identificadores asignados. Conviene planificarlo como parte de la migración.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Controles periódicos.</emphasis> Revisar cada tanto que los identificadores propios sigan resolviendo y lleven al contenido correcto.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Metadatos al día.</emphasis> Corregir en el registro, y no solo en la publicación, los errores de título, autoría o afiliación.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Preservar el objeto.</emphasis> Un identificador no preserva nada: si el contenido desaparece, el identificador lleva a un error. La identificación tiene que ir acompañada de un acuerdo de preservación.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-84.lista-de-control-comun">
+  <title>Lista de control común</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        Se decidió qué identificar, con qué esquema y quién mantiene los registros.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Los ORCID de los autores están verificados.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Las afiliaciones y los financiadores llevan su ROR.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Todos los identificadores de las referencias resuelven, llevan a la obra citada y no corresponden a obras retractadas.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Los identificadores están marcados en sus elementos en el XML.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Los metadatos coinciden en todos los registros.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Hay un plan para actualizar los registros si cambia la plataforma.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Hay un acuerdo de preservación.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+</appendix>

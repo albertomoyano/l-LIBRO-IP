@@ -1,0 +1,1004 @@
+<section xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink">
+<para>
+  Este anexo reúne en fichas breves los identificadores que aparecen en el libro, para consultarlos después de la lectura. Están agrupados por lo que identifican. Cada ficha indica qué identifica, qué forma tiene, quién lo administra, si tiene costo, en qué capítulo se trata y su <emphasis role="strong">estado</emphasis>:
+</para>
+<itemizedlist spacing="compact">
+  <listitem>
+    <para>
+      <emphasis role="strong">Consolidado</emphasis>: tiene norma publicada o servicio en producción estable.
+    </para>
+  </listitem>
+  <listitem>
+    <para>
+      <emphasis role="strong">En transición</emphasis>: está cambiando de administración, de infraestructura o de función.
+    </para>
+  </listitem>
+  <listitem>
+    <para>
+      <emphasis role="strong">Emergente</emphasis>: es una propuesta, un borrador o un servicio todavía en desarrollo.
+    </para>
+  </listitem>
+  <listitem>
+    <para>
+      <emphasis role="strong">Retirado</emphasis>: dejó de funcionar o de tener respaldo normativo.
+    </para>
+  </listitem>
+</itemizedlist>
+<para>
+  Los datos corresponden a la fecha de corte del libro, el 16 de noviembre de 2026.
+</para>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="publicaciones">
+  <title>Publicaciones</title>
+  <section xml:id="isbn-international-standard-book-number">
+    <title>ISBN (International Standard Book Number)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> una edición determinada de un libro. Cada formato de la edición (impreso, PDF, EPUB) lleva su propio número.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> 13 dígitos desde 2007; antes, 10.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> agencias nacionales; en la Argentina, la Cámara Argentina del Libro.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Norma:</emphasis> ISO 2108.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 1, 6 y 10.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="isbn-a-actionable-isbn">
+    <title>ISBN-A (actionable ISBN)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> lo mismo que el ISBN, pero como DOI que puede resolverse en línea.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> <literal>10.978.&lt;grupo y editor&gt;/&lt;título y dígito de control&gt;</literal>.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> solo las agencias de registro de DOI que son además agencias del ISBN.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado, de uso poco extendido.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 6.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="issn-international-standard-serial-number">
+    <title>ISSN (International Standard Serial Number)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> el título de una publicación seriada, incluidas las colecciones de libros; no cada número ni cada artículo.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> ocho caracteres en dos grupos de cuatro; el último es un dígito de control y puede ser una X.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> una red de centros nacionales coordinada desde París; en la Argentina, el CAICYT.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Norma:</emphasis> ISO 3297.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 1, 6 y 10.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="issn-l-linking-issn">
+    <title>ISSN-L (Linking ISSN)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> el conjunto de soportes de una misma publicación seriada (impreso, en línea), bajo un solo número.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Introducido:</emphasis> en la revisión de 2007 de la ISO 3297.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 1 y 6.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="doi-digital-object-identifier">
+    <title>DOI (Digital Object Identifier)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> cualquier objeto registrado: artículos, libros, capítulos, datos, software, subvenciones.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> <literal>10.xxxx/xxxxx</literal>; se resuelve en <literal>doi.org</literal>.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> la DOI Foundation, a través de una docena de agencias de registro; en la comunicación científica, sobre todo Crossref y DataCite.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Norma:</emphasis> ISO 26324 (2012, revisada en 2022).
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Costo:</emphasis> cuota de membresía y tarifa por registro.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Base técnica:</emphasis> el Handle System.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 3, 6, 7 y 8.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="istc-international-standard-text-code">
+    <title>ISTC (International Standard Text Code)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identificaba:</emphasis> obras textuales, con independencia de sus ediciones.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Norma:</emphasis> ISO 21047, retirada porque su autoridad de registro dejó de operar.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> retirado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 6 y 9.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="infraestructuras-de-resolución">
+  <title>Infraestructuras de resolución</title>
+  <section xml:id="handle-system">
+    <title>Handle System</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> objetos digitales en general; es la base del DOI.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> <literal>prefijo/sufijo</literal>, por ejemplo <literal>20.500.12345/abcd</literal>.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> cada institución sus propios handles; el registro global de prefijos, la DONA Foundation (Ginebra). Lo desarrolló CNRI.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Uso típico:</emphasis> repositorios construidos con DSpace.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 2 y 8.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="purl-persistent-uniform-resource-locator">
+    <title>PURL (Persistent Uniform Resource Locator)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> recursos web, mediante una URL que redirige a la dirección vigente.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> desde 2015-2016, el Internet Archive; antes, OCLC.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado, tras un cambio de administración.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 2 y 9.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="ark-archival-resource-key">
+    <title>ARK (Archival Resource Key)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> recursos digitales, objetos físicos o entidades abstractas.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> <literal>https://ejemplo.org/ark:/NAAN/nombre</literal>. El NAAN (Name Assigning Authority Number) identifica a la institución que asigna.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> cada institución sus propios ARK; la especificación, la ARK Alliance. Resolutor global optativo: <literal>n2t.net</literal>.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Especificación:</emphasis> borrador del IETF, todavía no publicado como RFC.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Costo:</emphasis> sin tarifas.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 4, 7 y 8.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="urnnbn-uniform-resource-name-national-bibliography-number">
+    <title>URN:NBN (Uniform Resource Name: National Bibliography Number)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> recursos registrados por una bibliografía nacional, incluidos los que no tienen ISBN ni ISSN.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> <literal>urn:nbn:&lt;código de país&gt;-&lt;número&gt;</literal>.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> cada biblioteca nacional su subespacio. Especificación: RFC 3188 (2001) y RFC 8458 (2018).
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Costo:</emphasis> gratuito para las bibliotecas nacionales.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 4 y 10.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="epic-persistent-identifiers-for-eresearch">
+    <title>ePIC (Persistent Identifiers for eResearch)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> objetos de investigación, mediante handles.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> un consorcio europeo fundado en 2009.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 5.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="personas-e-instituciones">
+  <title>Personas e instituciones</title>
+  <section xml:id="orcid-open-researcher-and-contributor-id">
+    <title>ORCID (Open Researcher and Contributor ID)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> a investigadores y autores.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> 16 caracteres; el último es un dígito de control y puede ser una X.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> ORCID, organización sin fines de lucro. Lanzado en 2012.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 5, 6 y 8.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="isni-international-standard-name-identifier">
+    <title>ISNI (International Standard Name Identifier)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> a creadores y entidades: autores, artistas, editores, instituciones.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> 16 caracteres.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Norma:</emphasis> ISO 27729.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 4 y 5.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="ror-research-organization-registry">
+    <title>ROR (Research Organization Registry)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> a organizaciones de investigación, y cada vez más a los financiadores, en reemplazo del Open Funder Registry.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> la California Digital Library, Crossref y DataCite, en conjunto.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Costo:</emphasis> abierto y gratuito.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 5, 8 y 9.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="identificador-de-financiador-open-funder-registry">
+    <title>Identificador de financiador (Open Funder Registry)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> a organismos que financian investigación.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> Crossref.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> en transición hacia ROR desde 2023; sigue aceptándose.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 5 y 9.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="lei-legal-entity-identifier">
+    <title>LEI (Legal Entity Identifier)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> a entidades jurídicas, sobre todo en transacciones financieras.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> 20 caracteres.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Norma:</emphasis> ISO 17442.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 5.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="financiamiento">
+  <title>Financiamiento</title>
+  <section xml:id="crossref-grant-id">
+    <title>Crossref Grant ID</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> subvenciones de investigación, como objetos con metadatos propios vinculables con sus resultados.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> un DOI.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> Crossref, a pedido de los financiadores. Introducido en 2019.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 5.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="datos-muestras-recursos-e-instrumentos">
+  <title>Datos, muestras, recursos e instrumentos</title>
+  <section xml:id="doi-de-datacite">
+    <title>DOI de DataCite</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> conjuntos de datos y otros resultados de investigación.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Metadatos mínimos:</emphasis> identificador, creador, título, editor, año de publicación y tipo de recurso.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Costo:</emphasis> tarifas de registro; existe un programa de acceso para países subrepresentados.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 5 y 7.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="igsn-international-generic-sample-number">
+    <title>IGSN (International Generic Sample Number)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> muestras físicas, sobre todo en geociencias y ciencias ambientales.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> se registra a través de DataCite y funciona como DOI de DataCite.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado, tras una migración de infraestructura.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 5 y 9.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="rrid-research-resource-identifier">
+    <title>RRID (Research Resource Identifier)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> recursos de investigación biomédica: anticuerpos, líneas celulares, organismos modelo.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> <literal>RRID:AB_2783747</literal>.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> SciCrunch.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 5.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="pidinst">
+    <title>PIDINST</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> instrumentos de investigación.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> emergente.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 5.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="proyectos-y-software">
+  <title>Proyectos y software</title>
+  <section xml:id="raid-research-activity-identifier">
+    <title>RAiD (Research Activity Identifier)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> proyectos de investigación y los vincula con sus resultados.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> Australian Research Data Commons.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Norma:</emphasis> ISO 23527 (2022).
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 5.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="swhid-software-hash-identifier">
+    <title>SWHID (SoftWare Hash IDentifier)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> código fuente archivado en Software Heritage.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> <literal>swh:1:cnt:&lt;huella&gt;</literal>; se calcula a partir del contenido.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Norma:</emphasis> ISO/IEC 18670 (2025).
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 5 y 9.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="iscc-international-standard-content-code">
+    <title>ISCC (International Standard Content Code)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> contenidos digitales (texto, imagen, audio, video) a partir del propio contenido.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Norma:</emphasis> ISO 24138 (2024).
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Rasgo distintivo:</emphasis> cualquiera puede generarlo; no tiene registro central.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 5.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="identificadores-descentralizados-regionales-y-nacionales">
+  <title>Identificadores descentralizados, regionales y nacionales</title>
+  <section xml:id="did-decentralized-identifier">
+    <title>DID (Decentralized Identifier)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> cualquier sujeto que su controlador determine.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Rasgo distintivo:</emphasis> no depende de registros centrales; el control se prueba criptográficamente.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Especificación:</emphasis> W3C; versión 1.0, recomendación de 2022; versión 1.1, recomendación candidata desde marzo de 2026.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado en su versión 1.0; emergente en la comunicación científica.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 5, 7 y 8.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="ark-caicyt">
+    <title>ARK-CAICYT</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> publicaciones científicas argentinas.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> el CAICYT (CONICET), desde 2018.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Costo:</emphasis> gratuito.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulos:</emphasis> 6, 7 y 10.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="dark-decentralized-ark">
+    <title>dARK (decentralized ARK)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> objetos digitales, con un registro distribuido basado en <emphasis>blockchain</emphasis>.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> IBICT (Brasil), con apoyo de LA Referencia.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> emergente; en producción desde 2024.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 7.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="pidslink">
+    <title>PIDsLink</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> objetos de las redes nacionales de investigación y educación africanas, mediante ARK.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> WACREN.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> emergente.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 7.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="docid-digital-object-container-identifier">
+    <title>DOCiD (Digital Object Container Identifier)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> la producción académica y el conocimiento indígena africanos.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> la Africa PID Alliance.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> emergente.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 7.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cdoi-chinese-digital-object-identifier">
+    <title>CDOI (Chinese Digital Object Identifier)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> recursos de las bibliotecas públicas de China.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> la Biblioteca Nacional de China; se basa en el Handle System.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 4.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cstr">
+    <title>CSTR</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> recursos científicos en China.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> una plataforma con sede en Pekín. Alianza estratégica con ORCID anunciada en julio de 2026.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado en China; su integración internacional, emergente.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 4.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="identificación-y-procedencia-en-la-inteligencia-artificial">
+  <title>Identificación y procedencia en la inteligencia artificial</title>
+  <section xml:id="aicid-ai-contributor-identifier">
+    <title>AICID (AI Contributor IDentifier)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> agentes de inteligencia artificial que intervienen en una investigación, vinculados con un operador humano con ORCID.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> emergente; propuesta de 2026 con un prototipo.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> epílogo.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="credenciales-de-contenido-c2pa">
+    <title>Credenciales de contenido (C2PA)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> no es un identificador persistente; documenta la procedencia de un contenido digital y sus modificaciones.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> emergente.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> epílogo.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+</section>
+</section>

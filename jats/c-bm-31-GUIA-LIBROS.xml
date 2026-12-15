@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="back-matter/bm-31-GUIA-LIBROS.md" sha256="986aad6feb6560654528c09139b2198eb6816496e91af3690ea8feb9ecc03f36"?><appendix xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-120"><info>
+  <title>Guía para libros</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <bibliomisc role="seccion-libro">bm</bibliomisc>
+  <bibliomisc role="orden-seccion">31</bibliomisc>
+  <bibliomisc role="tipo-capitulo">apendice</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+  <bibliomisc role="paginas">85-86</bibliomisc>
+  <bibliomisc role="numero-paginas">2</bibliomisc>
+</info>
+<para>
+  Esta guía reúne las decisiones de identificación propias de un libro. Se usa junto con la guía común del anexo anterior. El capítulo 6 explica las razones de cada punto.
+</para>
+<section xml:id="cap-120.isbn">
+  <title>ISBN</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Un ISBN por formato.</emphasis> Cada formato de una edición lleva su propio ISBN: el impreso, el PDF y el EPUB. Una nueva edición lleva números nuevos.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Trece dígitos.</emphasis> Desde 2007 el ISBN tiene trece dígitos. Si se reedita una obra que tenía ISBN de diez, la nueva edición lleva uno nuevo de trece.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Agencia.</emphasis> En la Argentina, el ISBN se tramita ante la Cámara Argentina del Libro.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-120.doi">
+  <title>DOI</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Libro y capítulos.</emphasis> Si se usa DOI, puede asignarse al libro completo y a cada capítulo. Los DOI de capítulo permiten citar y medir los capítulos por separado, pero multiplican las tarifas de registro: conviene decidirlo antes de presupuestar.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Un DOI para todos los formatos.</emphasis> A diferencia del ISBN, la práctica recomendada es un solo DOI para el impreso, el PDF y el EPUB, salvo que el formato cambie la manera de citar la obra.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Ediciones.</emphasis> Una nueva edición, o una versión con cambios sustanciales, lleva un DOI nuevo. Una corrección menor no.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">ISBN-A.</emphasis> Si la agencia de registro de DOI es también agencia del ISBN, puede ofrecer un DOI construido a partir del ISBN.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-120.colecciones">
+  <title>Colecciones</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">ISSN de la colección.</emphasis> Una colección de libros puede llevar ISSN. Se tramita ante el centro nacional del ISSN; en la Argentina, el CAICYT.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Los dos números juntos.</emphasis> Cada volumen lleva su ISBN y el ISSN de la colección, cada uno con su prefijo; el ISSN se imprime junto al título de la colección.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-120.autoria-en-obras-colectivas">
+  <title>Autoría en obras colectivas</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">ORCID por capítulo.</emphasis> Cada autor de capítulo necesita su propio ORCID en los metadatos del capítulo.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Roles.</emphasis> Distinguir a quien compila o coordina el volumen de los autores. Para describir contribuciones, puede usarse la taxonomía CRediT.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-120.metadatos-y-marcado">
+  <title>Metadatos y marcado</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">BITS.</emphasis> El marcado XML de un libro sigue BITS. El ISBN de cada formato va en <literal>&lt;isbn&gt;</literal>, con el atributo que indica el formato.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Metadatos abiertos.</emphasis> Para libros de acceso abierto, considerar una infraestructura de metadatos abiertos y el depósito en el Directory of Open Access Books.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Coherencia.</emphasis> Título, autores, fecha y editorial deben coincidir en el registro de la agencia del ISBN, el depósito del DOI, el catálogo y el propio libro.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+<section xml:id="cap-120.lista-de-control-para-libros">
+  <title>Lista de control para libros</title>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        Cada formato tiene su ISBN, y todos figuran en la página de derechos.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Se decidió si se asigna DOI a los capítulos, con el costo calculado.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        El libro tiene un solo DOI para todos sus formatos.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Si el libro integra una colección, lleva el ISSN de la colección junto al ISBN.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Cada capítulo de una obra colectiva tiene los ORCID de sus autores.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Los metadatos coinciden en todos los registros.
+      </para>
+    </listitem>
+  </itemizedlist>
+</section>
+</appendix>

@@ -1,28 +1,6 @@
-jats/c-a-01-antes-de-lo-digital.xml	bien_formado	ok	bien formado
-jats/c-a-01-antes-de-lo-digital.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
-jats/c-a-02-la-web-de-los-noventa.xml	bien_formado	ok	bien formado
-jats/c-a-02-la-web-de-los-noventa.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
-jats/c-a-03-el-doi-y-la-industria-editorial.xml	bien_formado	ok	bien formado
-jats/c-a-03-el-doi-y-la-industria-editorial.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
-jats/c-a-04-alternativas-publicas.xml	bien_formado	ok	bien formado
-jats/c-a-04-alternativas-publicas.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
-jats/c-a-05-ampliacion-del-ecosistema.xml	bien_formado	ok	bien formado
-jats/c-a-05-ampliacion-del-ecosistema.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
-jats/c-a-06-sur-global-y-descentralizacion.xml	bien_formado	ok	bien formado
-jats/c-a-06-sur-global-y-descentralizacion.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
-jats/c-a-07-gobernanza-y-geopolitica.xml	bien_formado	ok	bien formado
-jats/c-a-07-gobernanza-y-geopolitica.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
-jats/c-a-08-el-caso-argentino.xml	bien_formado	ok	bien formado
-jats/c-a-08-el-caso-argentino.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
-jats/c-bm-10-epilogo.xml	bien_formado	ok	bien formado
-jats/c-bm-10-epilogo.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
-jats/c-bm-20-catalogo-de-pid.xml	bien_formado	ok	bien formado
-jats/c-bm-20-catalogo-de-pid.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
-jats/c-bm-30-guia-flujo-editorial.xml	bien_formado	ok	bien formado
-jats/c-bm-30-guia-flujo-editorial.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
-jats/c-bm-40-glosario.xml	bien_formado	ok	bien formado
-jats/c-bm-40-glosario.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
-jats/c-fm-10-introduccion.xml	bien_formado	ok	bien formado
-jats/c-fm-10-introduccion.xml	vigencia	ok	vigente respecto de sus archivos fuente (1 archivo(s) fuente sin cambios)
 jats/c-libro-LIBRO-IP.xml	bien_formado	ok	bien formado
-jats/c-libro-LIBRO-IP.xml	vigencia	ok	vigente respecto de sus archivos fuente (13 archivo(s) fuente sin cambios)
+jats/c-libro-LIBRO-IP.xml	vigencia	ok	vigente respecto de sus archivos fuente (18 archivo(s) fuente sin cambios)
+jats/c-libro-LIBRO-IP.xml	recursos	tenue	sin imágenes
+jats/c-libro-LIBRO-IP.xml	docbook	aviso	144 error(es) contra el RNG:
+jats/c-libro-LIBRO-IP.xml	docbook	ok	cumple las reglas Schematron de DocBook
+jats/c-libro-LIBRO-IP.xml	proyecto	ok	cumple las reglas de gbpublisher

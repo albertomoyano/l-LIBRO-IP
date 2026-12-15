@@ -539,6 +539,22 @@ BoldItalicFont = IBMPlexMono-BoldItalic.otf]
   \vspace{30pt}%
   \begin{center}\normalfont\normalsize #1\end{center}}
 % ------------------------------------------------------------
+% SUBTÍTULO DEL CAPÍTULO
+% ------------------------------------------------------------
+% REDEFINE EL VALOR POR OMISIÓN DEL CONTRATO (\normalsize, QUE
+% CONTRA EL \LARGE DEL TÍTULO DABA 10/17,28 = 0,58). LA PROPORCIÓN
+% ES LA DEL EPUB (.cap-subtitulo 1.15em / .cap-titulo 1.5em = 0,77,
+% DECISIÓN DE ALBERTO 12/12/2026): 0,77 × 17,28 pt = 13,3 pt EN LA
+% CLASE book A 10 pt. EL INTERLINEADO VA CON EL TAMAÑO Y SE CIERRA
+% DENTRO DEL GRUPO, POR LO MISMO QUE EXPLICA EL CONTRATO: EL
+% PÁRRAFO TOMA EL INTERLINEADO VIGENTE AL CERRARSE. LA FAMILIA
+% (SIN SERIFA) LA HEREDA DEL \titleformat DEL CAPÍTULO.
+% EL CONTRATO LO RESUELVE CON \providecommand EN \AtBeginDocument:
+% ESTA DEFINICIÓN, CARGADA ANTES, ES LA QUE QUEDA.
+\newcommand{\gbDisenoSubtituloCapitulo}[1]{%
+  \endgraf\vspace{0.3em}%
+  {\fontsize{13.3pt}{16pt}\selectfont\mdseries\itshape #1\endgraf}}
+% ------------------------------------------------------------
 % ESPACIADO DEL TÍTULO DE CAPÍTULO
 % ------------------------------------------------------------
 % \titlespacing*{\chapter}{izquierda}{antes}{después}
@@ -684,9 +700,19 @@ BoldItalicFont = IBMPlexMono-BoldItalic.otf]
 % ============================================================
 
 % ESTILO plain: ES EL QUE LaTeX APLICA EN LA PRIMERA PÁGINA DE
-% CADA CAPÍTULO. SE VACÍA PARA QUE ESAS PÁGINAS NO LLEVEN FOLIO.
+% CADA CAPÍTULO (Y EN LOS \chapter*: SUMARIO, BIBLIOGRAFÍA, ÍNDICE).
+% FOLIO ABAJO Y CENTRADO, EN REDONDA Y EN LA FUENTE DEL CUERPO
+% (\normalfont), SIN NEGRITA: QUE NO TENGA PESO VISUAL (DECISIÓN DE
+% ALBERTO, 25/11/2026). LAS PÁGINAS ESPECIALES LLEVAN \thispagestyle{empty}
+% Y LAS BLANCAS LAS VACÍA clearempty: SIGUEN SIN FOLIO.
+% footskip=0pt (geometry, ARRIBA): EL PIE ESTÁ PEGADO A LA ÚLTIMA LÍNEA DE
+% LA CAJA, Y UN FOLIO AHÍ SE MONTA SOBRE ELLA. SE BAJA DOS LÍNEAS, AL MARGEN
+% INFERIOR, CON \smash PARA QUE NO OCUPE LUGAR: SUBIR footskip ACHICARÍA LA
+% CAJA DE TODAS LAS PÁGINAS Y CAMBIARÍA LA PAGINACIÓN DEL LIBRO (MEDIDO: CON
+% \smash EL TEXTO DE CADA PÁGINA QUEDA IGUAL). SIN ARGUMENTOS OPCIONALES EN
+% \raisebox: DENTRO DE \setfoot SUS CORCHETES SE IMPRIMEN (MEDIDO)
 \renewpagestyle{plain}[]{%
-  \setfoot{}{}{}}
+  \setfoot{}{\smash{\raisebox{-2\baselineskip}{\normalfont\usepage}}}{}}
 
 % ESTILO GENERAL
 %   par   folio — autoría

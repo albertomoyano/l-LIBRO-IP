@@ -2,7 +2,7 @@
 
 Anotador del proyecto. No interviene en la construcción del libro.
 
-Autores: Alberto Moyano, Carlos Norberto Authier, Sergio Santamarina y Andrey Vukolov.
+Autores: Carlos Norberto Authier, Alberto Moyano, Sergio Santamarina y Andrey Vukolov.
 
 ## Decisiones editoriales
 
@@ -17,35 +17,34 @@ Autores: Alberto Moyano, Carlos Norberto Authier, Sergio Santamarina y Andrey Vu
 
 ## Esqueleto
 
+## Esqueleto
 Preliminares
-
-- fm-10-introduccion.md — Introducción, sin número.
+- fm-10-INTRODUCCION.md — Introducción, sin número.
 
 Parte I. Orígenes
-
 - a-01-antes-de-lo-digital.md
 - a-02-la-web-de-los-noventa.md
 - a-03-el-doi-y-la-industria-editorial.md
 
 Parte II. Expansión y alternativas
-
 - a-04-alternativas-publicas.md
 - a-05-ampliacion-del-ecosistema.md
+- a-06-libros-y-revistas.md — Libros y revistas: dos lógicas de identificación.
 
 Parte III. Disputas del presente
-
-- a-06-sur-global-y-descentralizacion.md
-- a-07-gobernanza-y-geopolitica.md
-- a-08-el-caso-argentino.md
+- a-07-sur-global-y-descentralizacion.md
+- a-08-economia-y-gobierno.md — Economía y gobierno de la infraestructura.
+- a-09-limites-riesgos-y-fracasos.md — Límites, riesgos y fracasos.
+- a-10-el-caso-argentino.md
 
 Posliminares
-
-- bm-10-epilogo.md — Horizontes: metaresolvedores, Bangalore e IA.
-- bm-20-catalogo-de-pid.md — Anexo: fichas por tipo de PID.
-- bm-30-guia-flujo-editorial.md — Anexo: guía práctica para el flujo editorial.
-- bm-40-glosario.md — Glosario.
-
-Las partes no son archivos: se cargan en la base (partes_libro).
+- bm-10-EPILOGO.md — Epílogo: el cambio social, económico y cultural, visto al final del recorrido.
+- bm-15-POSDATA.md — Posdata: la publicación como objeto editorial, bibliográfico e informático.
+- bm-20-CATALOGO-DE-PID.md — Anexo: fichas por tipo de PID, con su estado.
+- bm-30-GUIA-FLUJO-EDITORIAL.md — Anexo: decisiones comunes del flujo editorial.
+- bm-31-GUIA-LIBROS.md — Anexo: guía para libros.
+- bm-32-GUIA-REVISTAS.md — Anexo: guía para revistas.
+- bm-40-GLOSARIO.md — Glosario.
 
 ## Convenciones de escritura
 

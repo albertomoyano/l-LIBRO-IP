@@ -306,8 +306,23 @@
                     id="gbp-ubicacion-info"/>
    <svrl:fired-rule context="db:info[parent::db:chapter or parent::db:preface or parent::db:dedication or parent::db:acknowledgements or parent::db:appendix or parent::db:glossary or parent::db:colophon or parent::db:toc or parent::db:index][not(../parent::*) or ../parent::db:book]"
                     id="gbp-ubicacion-info"/>
+   <svrl:fired-rule context="db:info[parent::db:chapter or parent::db:preface or parent::db:dedication or parent::db:acknowledgements or parent::db:appendix or parent::db:glossary or parent::db:colophon or parent::db:toc or parent::db:index][not(../parent::*) or ../parent::db:book]"
+                    id="gbp-ubicacion-info"/>
+   <svrl:fired-rule context="db:info[parent::db:chapter or parent::db:preface or parent::db:dedication or parent::db:acknowledgements or parent::db:appendix or parent::db:glossary or parent::db:colophon or parent::db:toc or parent::db:index][not(../parent::*) or ../parent::db:book]"
+                    id="gbp-ubicacion-info"/>
+   <svrl:fired-rule context="db:info[parent::db:chapter or parent::db:preface or parent::db:dedication or parent::db:acknowledgements or parent::db:appendix or parent::db:glossary or parent::db:colophon or parent::db:toc or parent::db:index][not(../parent::*) or ../parent::db:book]"
+                    id="gbp-ubicacion-info"/>
+   <svrl:fired-rule context="db:info[parent::db:chapter or parent::db:preface or parent::db:dedication or parent::db:acknowledgements or parent::db:appendix or parent::db:glossary or parent::db:colophon or parent::db:toc or parent::db:index][not(../parent::*) or ../parent::db:book]"
+                    id="gbp-ubicacion-info"/>
+   <svrl:fired-rule context="db:info[parent::db:chapter or parent::db:preface or parent::db:dedication or parent::db:acknowledgements or parent::db:appendix or parent::db:glossary or parent::db:colophon or parent::db:toc or parent::db:index][not(../parent::*) or ../parent::db:book]"
+                    id="gbp-ubicacion-info"/>
    <svrl:active-pattern document="" id="gbp-estilo" name="gbp-estilo"/>
    <svrl:fired-rule context="/db:book/db:info" id="gbp-estilo-libro"/>
+   <svrl:fired-rule context="/db:book/*/db:info" id="gbp-estilo-capitulo"/>
+   <svrl:fired-rule context="/db:book/*/db:info" id="gbp-estilo-capitulo"/>
+   <svrl:fired-rule context="/db:book/*/db:info" id="gbp-estilo-capitulo"/>
+   <svrl:fired-rule context="/db:book/*/db:info" id="gbp-estilo-capitulo"/>
+   <svrl:fired-rule context="/db:book/*/db:info" id="gbp-estilo-capitulo"/>
    <svrl:fired-rule context="/db:book/*/db:info" id="gbp-estilo-capitulo"/>
    <svrl:fired-rule context="/db:book/*/db:info" id="gbp-estilo-capitulo"/>
    <svrl:fired-rule context="/db:book/*/db:info" id="gbp-estilo-capitulo"/>
@@ -424,6 +439,58 @@
    <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
    <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
    <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
+   <svrl:fired-rule context="db:biblioref[@linkend]" id="gbp-cita-destino"/>
    <svrl:active-pattern document="" id="gbp-bib" name="gbp-bib"/>
    <svrl:fired-rule context="/db:book//db:biblioentry[@xml:id]" id="gbp-bib-entrada"/>
    <svrl:fired-rule context="/db:book//db:biblioentry[@xml:id]" id="gbp-bib-entrada"/>
@@ -433,6 +500,16 @@
    <svrl:active-pattern document="" id="gbp-remision" name="gbp-remision"/>
    <svrl:active-pattern document="" id="gbp-alt" name="gbp-alt"/>
    <svrl:active-pattern document="" id="gbp-idioma" name="gbp-idioma"/>
+   <svrl:fired-rule context="/* | /db:book/*[self::db:chapter or self::db:preface or self::db:dedication or self::db:acknowledgements or self::db:appendix or self::db:glossary or self::db:colophon or self::db:toc or self::db:index]"
+                    id="gbp-idioma-pieza"/>
+   <svrl:fired-rule context="/* | /db:book/*[self::db:chapter or self::db:preface or self::db:dedication or self::db:acknowledgements or self::db:appendix or self::db:glossary or self::db:colophon or self::db:toc or self::db:index]"
+                    id="gbp-idioma-pieza"/>
+   <svrl:fired-rule context="/* | /db:book/*[self::db:chapter or self::db:preface or self::db:dedication or self::db:acknowledgements or self::db:appendix or self::db:glossary or self::db:colophon or self::db:toc or self::db:index]"
+                    id="gbp-idioma-pieza"/>
+   <svrl:fired-rule context="/* | /db:book/*[self::db:chapter or self::db:preface or self::db:dedication or self::db:acknowledgements or self::db:appendix or self::db:glossary or self::db:colophon or self::db:toc or self::db:index]"
+                    id="gbp-idioma-pieza"/>
+   <svrl:fired-rule context="/* | /db:book/*[self::db:chapter or self::db:preface or self::db:dedication or self::db:acknowledgements or self::db:appendix or self::db:glossary or self::db:colophon or self::db:toc or self::db:index]"
+                    id="gbp-idioma-pieza"/>
    <svrl:fired-rule context="/* | /db:book/*[self::db:chapter or self::db:preface or self::db:dedication or self::db:acknowledgements or self::db:appendix or self::db:glossary or self::db:colophon or self::db:toc or self::db:index]"
                     id="gbp-idioma-pieza"/>
    <svrl:fired-rule context="/* | /db:book/*[self::db:chapter or self::db:preface or self::db:dedication or self::db:acknowledgements or self::db:appendix or self::db:glossary or self::db:colophon or self::db:toc or self::db:index]"

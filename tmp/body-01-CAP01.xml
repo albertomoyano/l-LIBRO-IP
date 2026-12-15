@@ -1,0 +1,129 @@
+<section xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink">
+<para>
+  La pregunta que responden los identificadores persistentes es anterior a la computación. ¿Cómo se nombra una cosa para que otra persona, en otro lugar y en otro tiempo, pueda encontrarla y saber que es la misma? Mucho antes de que existieran la URL, el DOI o el Handle, distintas comunidades ya habían dado respuestas a esa pregunta.
+</para>
+<para>
+  Este capítulo recorre cuatro de ellas: la nomenclatura botánica, el proyecto documental de Paul Otlet, las bibliografías nacionales y los números normalizados del libro y de las publicaciones seriadas, el ISBN y el ISSN. Las cuatro dejan la misma lección, que el resto del libro retoma una y otra vez: un nombre no persiste por la forma de su código, sino por las reglas, las instituciones y la comunidad que lo sostienen.
+</para>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="la-nomenclatura-botánica-reglas-para-un-nombre-estable">
+  <title>La nomenclatura botánica: reglas para un nombre estable</title>
+  <para>
+    La botánica enfrentó muy temprano el problema de nombrar sin ambigüedad. Una misma planta podía recibir nombres distintos según la región, la lengua o el autor que la describiera, y dos plantas distintas podían compartir un nombre. Sin un acuerdo, ningún botánico podía estar seguro de que hablaba de lo mismo que otro.
+  </para>
+  <para>
+    El punto de partida de la nomenclatura moderna es el <emphasis>Species Plantarum</emphasis> de Carl Linneo, publicado en 1753 <biblioref linkend="bib-linneo1753"/>. Más de un siglo después, en 1867, Alphonse de Candolle codificó las reglas que debían gobernar esos nombres <biblioref linkend="bib-candolle1867"/>. De esa codificación provienen tres principios:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Prioridad.</emphasis> Cuando una planta tiene más de un nombre, vale el primero que se publicó correctamente.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Estabilidad.</emphasis> Los nombres no se cambian sin necesidad, porque cada cambio rompe el vínculo con todo lo que se escribió antes.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">Tipificación.</emphasis> Cada nombre queda anclado a un ejemplar de referencia, el tipo, que permite decidir en caso de duda a qué se refiere.
+      </para>
+    </listitem>
+  </itemizedlist>
+  <para>
+    Los tres principios reaparecen, con otras palabras, en el diseño de los identificadores persistentes. Un identificador asignado no se reasigna a otro objeto; un identificador no cambia aunque cambie el lugar donde está el objeto; y el identificador vale porque está atado a un objeto concreto, descrito en un registro.
+  </para>
+  <para>
+    La lección de fondo es otra. Un código de nomenclatura no es una tecnología: es un conjunto de reglas que una comunidad acepta y aplica. El nombre de una planta persiste porque los botánicos acuerdan respetarlo. <emphasis role="strong">La persistencia es, desde el comienzo, un atributo social.</emphasis>
+  </para>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="paul-otlet-una-infraestructura-de-papel">
+  <title>Paul Otlet: una infraestructura de papel</title>
+  <para>
+    En la transición del siglo XIX al XX, el belga Paul Otlet llevó esa intuición del mundo natural al mundo de los documentos. Junto con Henri La Fontaine impulsó el Repertorio Bibliográfico Universal (RBU), un registro en fichas que aspiraba a reunir todo lo publicado, y la Clasificación Decimal Universal (CDU), un sistema para ordenar esos registros por materia.
+  </para>
+  <para>
+    El conjunto culminó en el Mundaneum, una institución pensada para reunir, describir y poner a disposición el conocimiento del mundo. Era una infraestructura de conocimiento construida antes de que existiera la web, y con medios exclusivamente materiales. En su <emphasis>Traité de documentation</emphasis>, de 1934, Otlet ya imaginaba el uso de la tecnología para difundir la información a distancia <biblioref linkend="bib-otlet1934"/>.
+  </para>
+  <para>
+    Conviene detenerse en una distinción que el proyecto de Otlet permite ver con claridad: <emphasis role="strong">clasificar no es identificar.</emphasis> Una notación de la CDU dice de qué trata un documento y dónde ubicarlo en un orden temático; muchos documentos comparten la misma notación. Un identificador, en cambio, distingue un objeto de todos los demás. El RBU necesitaba las dos cosas: un lugar en el orden y una ficha propia para cada documento.
+  </para>
+  <para>
+    Otlet comprendió algo que la era digital tardaría décadas en reaprender. Un sistema de identificación necesita una institución que lo mantenga, una comunidad que lo reconozca y un procedimiento que lo actualice. Cuando faltan esas condiciones, el sistema se detiene, por más bien diseñado que esté.
+  </para>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="las-bibliotecas-nacionales-y-el-registro-de-lo-publicado">
+  <title>Las bibliotecas nacionales y el registro de lo publicado</title>
+  <para>
+    Mientras Otlet imaginaba un repertorio universal, cada país organizaba el registro de su propia producción. Las bibliotecas nacionales surgieron en Europa entre los siglos XVI y XIX, ligadas a las colecciones reales y a la formación de los Estados modernos. Rosa María Fernández de Zamora las define como las instituciones responsables de organizar, conservar y difundir el patrimonio bibliográfico y documental de una nación <biblioref linkend="bib-fernandezdezamora1986"/>. Maurice Line advirtió que no hay un modelo único: su definición depende del contexto político y cultural de cada país <biblioref linkend="bib-line1979"/>. Luisa Orera Orera resume sus funciones distintivas en tres: ser depositarias del patrimonio bibliográfico, coordinar el sistema bibliotecario y producir la bibliografía nacional <biblioref linkend="bib-orera1997"/>.
+  </para>
+  <para>
+    La bibliografía nacional es el instrumento que registra la producción editorial de un país. Puede ser corriente, si registra lo que se publica a medida que aparece, o retrospectiva, si reconstruye lo publicado en el pasado <biblioref linkend="bib-gonzalez2011"/>. En general rige un criterio territorial: incluye lo publicado en el país, cualquiera sea la nacionalidad de los autores o la lengua. La IFLA la describe como un espejo de la cultura de un país, y aclara que debe incluir todos los tipos de publicaciones, aunque no necesariamente todas las publicaciones <biblioref linkend="bib-ifla2009"/>.
+  </para>
+  <para>
+    La función se ejerce a través de una agencia bibliográfica nacional, que la IFLA define como la unidad responsable de preparar el registro bibliográfico completo y fidedigno de cada nueva publicación del país, según normas internacionales, y de publicarlo con el menor retraso posible <biblioref linkend="bib-ifla1979"/>. En la mayoría de los países, esa agencia es la biblioteca nacional. Su herramienta jurídica es el depósito legal, la obligación de entregar ejemplares de lo que se publica, cuya eficacia depende de que la ley acompañe los cambios del ecosistema editorial <biblioref linkend="bib-fuentesromero2017"/>.
+  </para>
+  <para>
+    Para el tema de este libro, la bibliografía nacional importa por una razón: es el primer sistema que se propone registrar de manera completa y estable todo lo que se publica en un territorio, y le asigna esa responsabilidad a una institución pública con mandato legal. Cuando los documentos pasen a ser digitales, varias bibliotecas nacionales construirán sobre esa base sus propios identificadores persistentes (capítulo 4). El capítulo 10 vuelve sobre esta historia en el caso argentino.
+  </para>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="los-números-del-libro-y-de-la-revista-isbn-e-issn">
+  <title>Los números del libro y de la revista: ISBN e ISSN</title>
+  <para>
+    En la segunda mitad del siglo XX, la lógica de la identificación llegó al mundo editorial por una vía práctica: el comercio y la catalogación. Las librerías, los distribuidores y las bibliotecas necesitaban distinguir sin error un libro de otro y una revista de otra.
+  </para>
+  <section xml:id="el-isbn">
+    <title>El ISBN</title>
+    <para>
+      El ISBN (International Standard Book Number) identifica una edición determinada de un libro. Su origen es el SBN, un número creado en el Reino Unido en 1966; la norma internacional ISO 2108 lo convirtió en ISBN en 1970 <biblioref linkend="bib-iso2108"/>. Durante décadas tuvo diez dígitos; desde el 1 de enero de 2007 tiene trece, compatibles con el código de barras EAN que se usa en el comercio <biblioref linkend="bib-isbninternational2017"/>. Por eso siguen circulando libros con ISBN de diez dígitos, que corresponden a ediciones anteriores a ese cambio. Lo administran agencias nacionales.
+    </para>
+    <para>
+      Para el trabajo editorial importa una consecuencia directa: el ISBN no identifica la obra, sino la edición. Una nueva edición lleva un ISBN nuevo, y también cada formato de una misma edición: el impreso, el PDF y el EPUB tienen números distintos.
+    </para>
+  </section>
+  <section xml:id="el-issn">
+    <title>El ISSN</title>
+    <para>
+      El ISSN (International Standard Serial Number) identifica publicaciones seriadas: revistas, periódicos, anuarios y colecciones. Tiene ocho caracteres, en dos grupos de cuatro separados por un guion; el último es un dígito de control y puede ser una X. Lo regula la norma ISO 3297, de 1975 <biblioref linkend="bib-iso3297"/>, y lo administra una red de centros nacionales coordinada desde París. Como una misma revista puede tener un ISSN para la edición impresa y otro para la electrónica, la revisión de 2007 de la norma agregó el ISSN-L (<emphasis>linking ISSN</emphasis>), un ISSN que agrupa los distintos soportes de una misma publicación <biblioref linkend="bib-iso3297b"/>.
+    </para>
+    <para>
+      El ISSN identifica el título de la publicación, no cada número ni cada artículo. Esa limitación, irrelevante mientras la revista circulaba en papel, se volvió decisiva cuando los artículos empezaron a circular por separado en la red.
+    </para>
+  </section>
+  <section xml:id="identificar-no-es-localizar">
+    <title>Identificar no es localizar</title>
+    <para>
+      El ISBN y el ISSN nombran objetos, pero no dicen dónde están. Su función primaria es el comercio y la catalogación, no la consulta en línea: con un ISBN se puede pedir un libro a un distribuidor o encontrar su registro en un catálogo, pero el número no lleva por sí mismo a ninguna copia.
+    </para>
+    <para>
+      Ambos sistemas sobrevivieron durante décadas sin ninguna infraestructura digital compleja. Su persistencia no viene de un servidor, sino de su institucionalización: normas internacionales, redes de agencias nacionales y, en el caso del ISSN, el respaldo de las bibliotecas nacionales.
+    </para>
+  </section>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="lo-que-deja-esta-etapa">
+  <title>Lo que deja esta etapa</title>
+  <para>
+    Las experiencias de este capítulo dejan tres lecciones que el libro va a poner a prueba en cada etapa siguiente:
+  </para>
+  <orderedlist numeration="arabic" spacing="compact">
+    <listitem>
+      <para>
+        Un nombre persiste porque existen reglas públicas y una comunidad que las aplica.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Esas reglas necesitan una institución que las mantenga en el tiempo.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Identificar un objeto no es lo mismo que saber dónde está.
+      </para>
+    </listitem>
+  </orderedlist>
+  <para>
+    La tercera lección es la que la web volvió urgente. Cuando los documentos pasaron a vivir en servidores, el problema dejó de ser solo qué es un objeto y pasó a ser también dónde encontrarlo hoy, y dónde encontrarlo mañana. De eso trata el capítulo siguiente.
+  </para>
+</section>
+</section>

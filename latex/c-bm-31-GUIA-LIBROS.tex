@@ -1,0 +1,68 @@
+
+\gbCapitulo{Guía para libros}{Guía para libros}{}
+\label{cap-120}
+
+Esta guía reúne las decisiones de identificación propias de un libro. Se usa junto con la guía común del anexo anterior. El capítulo 6 explica las razones de cada punto.
+
+
+\section[ISBN]{ISBN}
+\label{cap-120.isbn}
+
+\begin{itemize}
+  \item \textbf{Un ISBN por formato.} Cada formato de una edición lleva su propio ISBN: el impreso, el PDF y el EPUB. Una nueva edición lleva números nuevos.
+  \item \textbf{Trece dígitos.} Desde 2007 el ISBN tiene trece dígitos. Si se reedita una obra que tenía ISBN de diez, la nueva edición lleva uno nuevo de trece.
+  \item \textbf{Agencia.} En la Argentina, el ISBN se tramita ante la Cámara Argentina del Libro.
+\end{itemize}
+
+
+\section[DOI]{DOI}
+\label{cap-120.doi}
+
+\begin{itemize}
+  \item \textbf{Libro y capítulos.} Si se usa DOI, puede asignarse al libro completo y a cada capítulo. Los DOI de capítulo permiten citar y medir los capítulos por separado, pero multiplican las tarifas de registro: conviene decidirlo antes de presupuestar.
+  \item \textbf{Un DOI para todos los formatos.} A diferencia del ISBN, la práctica recomendada es un solo DOI para el impreso, el PDF y el EPUB, salvo que el formato cambie la manera de citar la obra.
+  \item \textbf{Ediciones.} Una nueva edición, o una versión con cambios sustanciales, lleva un DOI nuevo. Una corrección menor no.
+  \item \textbf{ISBN-A.} Si la agencia de registro de DOI es también agencia del ISBN, puede ofrecer un DOI construido a partir del ISBN.
+\end{itemize}
+
+
+\section[Colecciones]{Colecciones}
+\label{cap-120.colecciones}
+
+\begin{itemize}
+  \item \textbf{ISSN de la colección.} Una colección de libros puede llevar ISSN. Se tramita ante el centro nacional del ISSN; en la Argentina, el CAICYT.
+  \item \textbf{Los dos números juntos.} Cada volumen lleva su ISBN y el ISSN de la colección, cada uno con su prefijo; el ISSN se imprime junto al título de la colección.
+\end{itemize}
+
+
+\section[Autoría en obras colectivas]{Autoría en obras colectivas}
+\label{cap-120.autoria-en-obras-colectivas}
+
+\begin{itemize}
+  \item \textbf{ORCID por capítulo.} Cada autor de capítulo necesita su propio ORCID en los metadatos del capítulo.
+  \item \textbf{Roles.} Distinguir a quien compila o coordina el volumen de los autores. Para describir contribuciones, puede usarse la taxonomía CRediT.
+\end{itemize}
+
+
+\section[Metadatos y marcado]{Metadatos y marcado}
+\label{cap-120.metadatos-y-marcado}
+
+\begin{itemize}
+  \item \textbf{BITS.} El marcado XML de un libro sigue BITS. El ISBN de cada formato va en \texttt{\textless{}isbn\textgreater{}}, con el atributo que indica el formato.
+  \item \textbf{Metadatos abiertos.} Para libros de acceso abierto, considerar una infraestructura de metadatos abiertos y el depósito en el Directory of Open Access Books.
+  \item \textbf{Coherencia.} Título, autores, fecha y editorial deben coincidir en el registro de la agencia del ISBN, el depósito del DOI, el catálogo y el propio libro.
+\end{itemize}
+
+
+\section[Lista de control para libros]{Lista de control para libros}
+\label{cap-120.lista-de-control-para-libros}
+
+\begin{itemize}
+  \item Cada formato tiene su ISBN, y todos figuran en la página de derechos.
+  \item Se decidió si se asigna DOI a los capítulos, con el costo calculado.
+  \item El libro tiene un solo DOI para todos sus formatos.
+  \item Si el libro integra una colección, lleva el ISSN de la colección junto al ISBN.
+  \item Cada capítulo de una obra colectiva tiene los ORCID de sus autores.
+  \item Los metadatos coinciden en todos los registros.
+\end{itemize}
+

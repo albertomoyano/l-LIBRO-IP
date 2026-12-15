@@ -1,0 +1,263 @@
+El libro tiene una arquitectura bastante bien resuelta. No parece un catálogo de identificadores ni un manual de uso de DOI, ORCID o ISBN: tiene una tesis histórica y política detrás, que es bastante interesante.
+
+El recorrido que propone una lógica reconocible:
+1. Orígenes: cómo surge la necesidad de identificar objetos y personas en entornos digitales.
+2. Expansión: cómo se construye un ecosistema de identificadores y quiénes ofrecen alternativas.
+3. Disputas: quién controla la infraestructura, quién puede participar y qué significa depender de determinados sistemas.
+Hay algo que me parece especialmente acertado: reservar el caso argentino para la tercera parte. Así no queda como un apéndice local, sino como un caso concreto desde el cual examinar las tensiones que desarrollaste anteriormente.
+
+Dicho esto, veo cuestiones que podrían estar faltando. No necesariamente capítulos nuevos: algunas podrían resolverse dentro de los existentes.
+
+1. La dimensión técnica: cómo funciona realmente la resolución, es posiblemente el vacío más importante que examinaría.
+
+Un identificador persistente no es simplemente una cadena única. Hay una infraestructura que permite que esa cadena se convierta en una referencia operativa.
+
+Creo que el libro debería explicar con suficiente profundidad:
+- Identificación frente a localización.
+- Identificador frente a resolvedor.
+- Resolución frente a redirección HTTP.
+- Registro de metadatos y actualización del destino.
+- Resolución distribuida y jerarquías de resolución.
+- Persistencia del identificador frente a persistencia del objeto.
+
+No reduciría esto a una explicación del funcionamiento del DOI. Es una cuestión transversal a todo el ecosistema.
+
+Hay una distinción conceptual que considero fundamental:
+
+La persistencia no es una propiedad intrínseca del identificador, sino el resultado de una infraestructura institucional, técnica y económica que se compromete a mantenerlo.
+
+Esa afirmación puede funcionar como uno de los argumentos centrales del libro.
+
+2. La economía de los identificadores
+Tenés un capítulo sobre el DOI y la industria editorial, y otro sobre gobernanza y geopolítica. Pero revisaría si existe suficiente desarrollo de la economía política de los PID.
+
+Algunas cuestiones:
+- Modelos de financiación: membresías, cuotas, tarifas por registro y subsidios.
+- Diferencia entre organizaciones sin fines de lucro y proveedores comerciales.
+- Quién paga por la infraestructura y quién se beneficia de ella.
+- Costos de mantenimiento a largo plazo.
+- Dependencia de proveedores y costos de salida.
+- Concentración de registros y efectos de red.
+Hay una pregunta especialmente interesante: ¿qué ocurre cuando una institución deja de poder pagar por mantener sus identificadores?
+
+No es una cuestión administrativa. Es una vulnerabilidad estructural del sistema.
+
+3. La dimensión institucional y la gobernanza
+El capítulo 7 parece ser el lugar natural para desarrollar esto, pero verificaría que no se limite a la geopolítica.
+
+Me interesaría encontrar:
+- Quién establece los estándares.
+- Quién decide las políticas de registro.
+- Cómo se representan los intereses de las instituciones usuarias.
+- Qué mecanismos de apelación existen.
+- Qué sucede ante cambios de políticas o condiciones de servicio.
+- Qué garantías tiene una institución que ya registró millones de objetos.
+
+También distinguiría tres niveles de gobernanza:
+
+1. Gobernanza del estándar.
+2. Gobernanza de la infraestructura de resolución.
+3. Gobernanza de los registros y sus metadatos.
+Son cosas relacionadas, pero no equivalentes.
+
+4. La interoperabilidad y el ecosistema
+El capítulo 5, «Ampliación del ecosistema», probablemente aborda parte de esto. Sin embargo, comprobaría que tenga un tratamiento específico de las relaciones entre identificadores.
+
+Por ejemplo:
+- DOI ↔ ORCID.
+- DOI ↔ ROR.
+- DOI ↔ ISBN.
+- DOI ↔ identificadores de financiadores.
+- Identificadores de publicaciones ↔ identificadores de conjuntos de datos.
+- Identificadores de personas ↔ identificadores institucionales.
+
+Aquí aparece una cuestión que me parece central: los identificadores no tienen demasiado valor aislados. Su potencia surge de las relaciones que permiten establecer.
+
+Esto lleva naturalmente al PID Graph y a la representación de las relaciones entre entidades.
+
+Una distinción importante: interoperabilidad no significa simplemente que dos sistemas puedan intercambiar registros. También significa que puedan interpretar de manera consistente las entidades y relaciones que esos registros representan.
+
+5. Calidad, mantenimiento y ciclo de vida de los registros
+Hay otra dimensión que merece atención: un identificador puede resolver correctamente y, sin embargo, estar asociado a metadatos incorrectos.
+
+Separaría claramente:
+- Existencia del identificador.
+- Resolución técnica.
+- Exactitud de los metadatos.
+- Correspondencia entre identificador y objeto.
+- Actualización de los registros.
+- Preservación del objeto identificado.
+Esto permitiría introducir una cuestión que afecta directamente al trabajo editorial: la calidad de los metadatos no es un asunto secundario de catalogación, sino una condición para que el ecosistema funcione.
+
+También consideraría el versionado: qué se identifica cuando hay una nueva edición, una corrección, una retractación, una actualización o una nueva versión de un conjunto de datos.
+
+6. Los límites y los fracasos
+El índice tiene una historia de expansión y disputas, pero no veo anunciado un tratamiento explícito de los fracasos.
+
+Me parece importante no construir una historia de progreso tecnológico inevitable.
+
+Buscaría incorporar casos de:
+- Identificadores que dejaron de resolverse.
+- Servicios que desaparecieron o cambiaron de modelo.
+- Infraestructuras que quedaron sin mantenimiento.
+- Registros duplicados o inconsistentes.
+- Migraciones problemáticas.
+- Identificadores formalmente persistentes cuyo objeto ya no está disponible.
+
+Esto tiene un valor argumental importante: permite demostrar por qué la persistencia debe entenderse como una responsabilidad sostenida y no como una propiedad técnica que se adquiere al registrar un código.
+
+7. La relación entre identificadores y preservación digital
+El anexo práctico ya menciona que un identificador no preserva el objeto. Sin embargo, revisaría cuánto espacio ocupa esta cuestión en el desarrollo conceptual.
+
+Hay una diferencia entre:
+- Identificar un objeto.
+- Localizarlo.
+- Garantizar su disponibilidad.
+- Preservarlo a largo plazo.
+Son cuatro problemas diferentes.
+
+Aquí podrían aparecer LOCKSS, CLOCKSS, Portico, repositorios institucionales y otras estrategias de preservación, sin convertir el libro en un manual de preservación digital.
+
+8. La dimensión editorial: ¿qué cambia en la producción científica?
+Este es un punto que considero particularmente importante para el público que elegiste.
+
+Los PID no son solamente una infraestructura de registro. Modifican el trabajo editorial y la forma en que se produce, circula y evalúa el conocimiento.
+
+Yo me aseguraría de que el libro examine:
+- La identificación de libros, capítulos y artículos.
+- La granularidad de los objetos identificados.
+- La relación entre los PID y los sistemas de indexación.
+- La trazabilidad de las referencias bibliográficas.
+- La identificación de autores, instituciones y financiadores.
+- Las consecuencias de los metadatos incompletos o mal estructurados.
+- El papel de XML/JATS en la expresión de esas relaciones.
+
+Hay una idea que podría atravesar varios capítulos:
+
+La infraestructura de identificadores transforma la publicación científica en un conjunto de objetos y relaciones que pueden ser procesados por sistemas externos.
+
+Esto tiene consecuencias editoriales, económicas y políticas.
+
+9. Los preliminares y posliminares
+Aquí sí veo algunas ausencias concretas en el esqueleto.
+Elemento	Mi recomendación
+Bibliografía general	Imprescindible, aunque seguramente ya la tenés prevista.
+Lista de siglas y acrónimos	Muy conveniente por la cantidad de organizaciones y sistemas.
+Índice de conceptos	Muy recomendable para una obra de consulta.
+Índice onomástico	Recomendable por la cantidad de instituciones, personas y organizaciones.
+Índice de autores citados	Especialmente útil para una obra académica.
+
+En particular, no confundiría el glosario con el índice de conceptos. El primero explica términos; el segundo permite localizar dónde se desarrollan los asuntos. Son instrumentos diferentes.
+
+También revisaría si el catálogo de PID debería incluir una clasificación transversal: identificadores de personas, instituciones, publicaciones, objetos digitales, datos, financiación y recursos de investigación.
+
+No hace falta repetir esa clasificación en el cuerpo: puede funcionar como herramienta de consulta.
+
+10. Una cuestión que me genera curiosidad: el epílogo
+«Horizontes: metaresolvedores, Bangalore e IA».
+
+Me parece bien que el libro termine mirando hacia adelante, pero esos tres elementos tienen naturalezas bastante diferentes:
+- Metaresolvedores: evolución de la infraestructura técnica de resolución.
+- Bangalore: necesitaría conocer el argumento concreto que querés desarrollar allí para evaluar su lugar.
+- IA: probablemente uno de los asuntos más interesantes para el futuro de los PID: identificación de objetos generados, trazabilidad, procedencia, autoría y relaciones entre versiones.
+Me cuidaría de que el epílogo no se convierta en una colección de tendencias. Debería cerrar el argumento del libro: qué problemas de identificación, autoridad y persistencia seguirán abiertos.
+
+Mi diagnóstico general
+No creo que necesites agregar muchos capítulos. De hecho, evitaría ampliar demasiado la estructura. El libro tiene ocho capítulos y tres anexos, una extensión estructural razonable.
+
+Lo que haría es utilizar esta matriz como control de cobertura antes de dar por cerrado el manuscrito:
+Los seis ejes que no deberían quedar ausentes
+1. Técnico: identificación, resolución y persistencia.
+2. Económico: financiación, costos y dependencia.
+3. Político: gobernanza, jurisdicción y soberanía.
+4. Semántico: interoperabilidad, relaciones y metadatos.
+5. Documental: preservación, versionado y ciclo de vida.
+6. Editorial: consecuencias concretas para la producción y circulación del conocimiento.
+
+Y agregaría una consideración sobre la tesis general.
+
+Creo que el libro puede tener una contribución especialmente interesante si consigue demostrar que los PID no son una cuestión meramente técnica ni una extensión de la catalogación bibliográfica.
+
+Son infraestructura de conocimiento. Y como toda infraestructura, tienen propietarios, administradores, costos, reglas de acceso, jurisdicciones y relaciones de poder.
+
+Mi recomendación editorial: no convertiría ninguno de estos puntos automáticamente en un capítulo adicional. Primero comprobaría cómo están distribuidos entre los capítulos 3, 5, 6 y 7. Si están bien desarrollados, la arquitectura actual es suficiente.
+
+Por último, mantendría los índices de conceptos, onomástico y autores citados como instrumentos diferenciados de consulta, además del glosario.
+
+Y esto es muy importante: que el libro no sea una defensa de los PID, sino una obra que permita comprenderlos, utilizarlos y, sobre todo, discutir críticamente las infraestructuras de las que dependen.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+interesante tu analisis, lo tendré en cuenta y me hizo pensar que en un epílogo deberia cerrar con la logica con la que abrio en la introduccion, quiero decir, hablar del cambio social, economico y cultural de los nuevos tiempos
+
+
+
+
+
+
+
+
+
+
+
+
+Creo que acabás de encontrar una función mucho más interesante para el epílogo.
+
+Si la introducción plantea el problema de los identificadores persistentes desde una transformación histórica —el cambio en las formas de producir, organizar, comunicar y reconocer el conocimiento—, el epílogo debería regresar a ese mismo problema, pero desde todo lo que el libro permitió comprender.
+
+Es decir, la introducción abre una pregunta histórica y el epílogo la devuelve transformada por el recorrido del libro.
+
+Yo no cerraría hablando de los PID como tecnología, sino de la sociedad que necesita producirlos y utilizarlos.
+Una posible lógica para el epílogo
+Le daría cuatro movimientos:
+
+1. De la información a la infraestructura del conocimiento
+
+La transformación digital no consistió simplemente en trasladar documentos del papel a la pantalla. Cambió la naturaleza de los objetos culturales, su circulación, sus formas de identificación y las relaciones que pueden establecerse entre ellos.
+
+2. De las instituciones nacionales a las infraestructuras globales
+
+El conocimiento se produce localmente, pero circula mediante infraestructuras que frecuentemente responden a organizaciones, jurisdicciones y modelos económicos transnacionales.
+
+Aquí recuperaría la discusión sobre el Sur Global, la descentralización y el caso argentino.
+
+3. De la publicación como objeto a la publicación como sistema de relaciones
+
+Un libro, un artículo o un conjunto de datos ya no son solamente objetos documentales. Forman parte de redes de autores, instituciones, financiadores, versiones, referencias y repositorios.
+
+Los PID son una expresión de esa transformación.
+
+4. El nuevo escenario: inteligencia artificial y reorganización del conocimiento
+
+La IA introduce otra transformación: los sistemas ya no se limitan a localizar y recuperar documentos; pueden interpretar, relacionar, sintetizar y producir contenidos.
+
+En ese escenario, la procedencia, la autoría, la identificación y la trazabilidad adquieren una importancia todavía mayor.
+El cierre que buscaría
+
+Hay una idea que me parece apropiada para terminar el libro:
+
+La persistencia de los identificadores no garantiza la persistencia del conocimiento. Esta última depende de las instituciones, las comunidades y las decisiones sociales que sostienen su producción, circulación y preservación.
+
+Y terminaría con una reflexión que exceda el campo editorial:
+
+Las infraestructuras que construimos para identificar el conocimiento también determinan qué conocimiento puede circular, quién puede participar de esa circulación y bajo qué condiciones.
+
+Me gusta esta dirección porque evita que el libro termine en una predicción tecnológica sobre la IA o los metaresolvedores.
+
+Termina donde debería: en una reflexión sobre el cambio social, económico y cultural que hace necesarias estas infraestructuras y, al mismo tiempo, las convierte en objeto de disputa.
+
+Y hay algo más: ese cierre le daría unidad intelectual a los cuatro autores. No sería simplemente el último capítulo, sino la recuperación de la pregunta que justificó escribir el libro.

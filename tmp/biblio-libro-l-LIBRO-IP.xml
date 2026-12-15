@@ -51,42 +51,50 @@
     <biblioentry xml:id="bib-5224-HELENA2021" pubwork="article">
       <author>
         <personname>
-          <surname>Helena Cousijn</surname>
+          <surname>Cousijn</surname>
+          <firstname>Helena</firstname>
         </personname>
       </author>
       <author>
         <personname>
-          <surname>Ricarda Braukmann</surname>
+          <surname>Braukmann</surname>
+          <firstname>Ricarda</firstname>
         </personname>
       </author>
       <author>
         <personname>
-          <surname>Martin Fenner</surname>
+          <surname>Fenner</surname>
+          <firstname>Martin</firstname>
         </personname>
       </author>
       <author>
         <personname>
-          <surname>Christine Ferguson</surname>
+          <surname>Ferguson</surname>
+          <firstname>Christine</firstname>
         </personname>
       </author>
       <author>
         <personname>
-          <surname>René van Horik</surname>
+          <surname>van Horik</surname>
+          <firstname>René</firstname>
         </personname>
       </author>
       <author>
         <personname>
-          <surname>Rachael Lammey</surname>
+          <surname>Lammey</surname>
+          <firstname>Rachael</firstname>
         </personname>
       </author>
       <author>
         <personname>
-          <surname>Alice Meadows</surname>
+          <surname>Meadows</surname>
+          <firstname>Alice</firstname>
         </personname>
       </author>
       <author>
         <personname>
-          <surname>Simon Lambert</surname>
+          <surname>Lambert</surname>
+          <firstname>Simon</firstname>
         </personname>
       </author>
       <title>Connected Research: The Potential of the PID Graph</title>

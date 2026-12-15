@@ -2,13 +2,6 @@
   <title>El libro blanco de los identificadores persistentes</title>
   <author>
     <personname>
-      <firstname>Alberto Alejandro</firstname>
-      <surname>Moyano</surname>
-    </personname>
-    <uri type="orcid">https://orcid.org/0000-0002-6047-3868</uri>
-  </author>
-  <author>
-    <personname>
       <firstname>Carlos Norberto</firstname>
       <surname>Authier</surname>
     </personname>
@@ -25,14 +18,33 @@
       <surname>Vukolov</surname>
     </personname>
   </author>
+  <author>
+    <personname>
+      <firstname>Alberto Alejandro</firstname>
+      <surname>Moyano</surname>
+    </personname>
+    <uri type="orcid">https://orcid.org/0000-0002-6047-3868</uri>
+    <affiliation>
+      <address>
+        <country>Argentina</country>
+      </address>
+    </affiliation>
+  </author>
   <publisher>
+    <publishername>Estudio 2A</publishername>
     <address>
       <city>Buenos Aires</city>
       <country>Argentina</country>
+      <email>contacto@estudio2a.ar</email>
     </address>
   </publisher>
+  <bibliomisc role="numero-paginas">104</bibliomisc>
   <bibliomisc role="tipo-libro">monografia</bibliomisc>
   <bibliomisc role="estado-publicacion">en_preparacion</bibliomisc>
   <bibliomisc role="tipo-acceso">abierto</bibliomisc>
+  <legalnotice role="licencia">
+    <para>CC BY-NC-ND 4.0</para>
+    <para><link xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">https://creativecommons.org/licenses/by-nc-nd/4.0/</link></para>
+  </legalnotice>
   <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
 </info>

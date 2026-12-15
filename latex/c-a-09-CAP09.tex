@@ -1,0 +1,95 @@
+
+\gbCapitulo{Límites, riesgos y fracasos}{Límites, riesgos y fracasos}{}
+\label{cap-117}
+
+La historia contada hasta aquí podría leerse como una historia de progreso: cada etapa resolvió un problema de la anterior y el ecosistema se volvió cada vez más completo. Este capítulo corrige esa lectura. Reúne los límites técnicos de los identificadores persistentes, los riesgos a los que está expuesta su infraestructura y los fracasos que ya registra su historia. El objetivo no es desacreditar la identificación persistente, sino mostrar por qué la persistencia debe entenderse como una responsabilidad sostenida y no como una propiedad que se adquiere al registrar un código.
+
+
+\section[Lo que un identificador no garantiza]{Lo que un identificador no garantiza}
+\label{cap-117.lo-que-un-identificador-no-garantiza}
+El capítulo 2 distinguió entre la persistencia del identificador y la del objeto. Conviene ahora separar todo lo que suele darse por supuesto cuando un identificador «funciona»:
+
+
+\begin{itemize}
+  \item \textbf{Que exista}: que la cadena haya sido efectivamente registrada.
+  \item \textbf{Que resuelva}: que el resolutor responda y redirija a algún lugar.
+  \item \textbf{Que sus metadatos sean exactos}: que el título, los autores y la fecha correspondan al objeto.
+  \item \textbf{Que lleve al objeto correcto}: que el destino sea el que el identificador nombra.
+  \item \textbf{Que el registro esté al día}: que alguien haya actualizado el destino después de cada mudanza.
+  \item \textbf{Que el objeto siga existiendo}: que alguien lo haya preservado.
+\end{itemize}
+
+Cada una de esas condiciones depende de un trabajo distinto y, muchas veces, de instituciones distintas. Las críticas al DOI que reunió el capítulo 3 apuntaban justamente a esa cadena: el identificador es tan confiable como el eslabón más débil del mantenimiento \protect\parencite{touch2011,klein2020}.
+
+
+\section[Identificar no es preservar]{Identificar no es preservar}
+\label{cap-117.identificar-no-es-preservar}
+La última condición de la lista es la más fácil de olvidar. Identificar un objeto, localizarlo, garantizar su disponibilidad y preservarlo a largo plazo son cuatro problemas diferentes. Un identificador persistente resuelve el primero y ayuda con el segundo; no resuelve los otros dos.
+
+Para la preservación existen servicios propios. LOCKSS nació en 1999 en las bibliotecas de la Universidad de Stanford, impulsado por Victoria Reich y David Rosenthal, con la idea de que las bibliotecas guarden copias distribuidas del contenido que les importa \protect\parencite{lockss2026}. Luego se sumaron CLOCKSS, Portico y, para las revistas que usan el software Open Journal Systems, la red de preservación de PKP. Pero la cobertura es despareja. El estudio de Laakso, Matthias y Jahn, citado en el capítulo 6, encontró que estos servicios se concentran en las editoriales establecidas y que las revistas pequeñas, gestionadas por académicos, son las más expuestas a desaparecer \protect\parencite{laakso2021}.
+
+Un identificador sin un objeto preservado es una promesa vacía. Una preservación sin identificador es un archivo al que nadie puede remitir. La identificación persistente tiene que ir acompañada de una política de preservación, y esa política, como todo en este libro, depende de instituciones que la sostengan.
+
+
+\section[Reproducir o confiar: el problema de la verificación]{Reproducir o confiar: el problema de la verificación}
+\label{cap-117.reproducir-o-confiar-el-problema-de-la-verificacion}
+Hay una forma de mirar la centralización que viene de la relación entre un identificador y los datos que identifica \protect\parencite{vukolov2021}. En el modelo dominante, el identificador surge de una base de datos: el operador lo asigna y es el único responsable de que corresponda al objeto correcto. Ni el resolutor ni el usuario pueden comprobarlo por sí mismos; solo pueden confiar en el operador.
+
+Ese modelo funciona mientras la confianza se apoya en la reputación, como en la comunidad científica. Pero entra en tensión con un principio de la ciencia: la verificación independiente. Un identificador que se calcula a partir del contenido, como los que presentó el capítulo 5, permite que cualquiera compruebe que el objeto recibido es el que el identificador nombra \protect\parencite{vukolov2024}. La pregunta de fondo es si la resolución debe poder reproducirse y verificarse, o si debe quedar delegada en el operador como parte del contrato social. La primera opción distribuye la responsabilidad entre los usuarios; la segunda la concentra en quien controla el registro.
+
+
+\section[Datos sensibles y la inflación de la responsabilidad]{Datos sensibles y la inflación de la responsabilidad}
+\label{cap-117.datos-sensibles-y-la-inflacion-de-la-responsabilidad}
+Un problema relacionado aparece con los llamados datos sensibles: los que una política institucional, un acuerdo de confidencialidad o una restricción gubernamental declaran cerrados. Lo habitual es que los datos queden ocultos y los metadatos sigan siendo visibles. Pero las categorías de lo sensible tienden a expandirse. Primero se protegen los datos; después, el hecho mismo de que existan; después, los metadatos que los describen y todo lo vinculado con ellos.
+
+Ese fenómeno puede llamarse inflación de la responsabilidad. Quien sabe que ciertos datos existen, o que podrían declararse sensibles, puede quedar implícitamente obligado a guardar ese conocimiento, y cualquier operación sobre los metadatos vinculados puede leerse como asumir una responsabilidad legal. Para los identificadores, la consecuencia es concreta: un identificador asociado a metadatos de datos sensibles puede ser aceptable en una jurisdicción e inaceptable en otra al mismo tiempo. El efecto fragmenta el ecosistema y crea zonas privilegiadas a las que solo algunos acceden.
+
+
+\section[La fragilidad física]{La fragilidad física}
+\label{cap-117.la-fragilidad-fisica}
+La persistencia tiene también una dimensión material. Un DOI o un ARK son solo una cadena de caracteres si el resolutor que los procesa no tiene electricidad o si el servidor que guarda los registros quedó dañado. Los centros de datos que sostienen la infraestructura digital están expuestos a eventos climáticos extremos, a fallas de las redes eléctricas y, cada vez más, a conflictos armados que los tratan como infraestructura crítica.
+
+Un sistema que concentra sus resolutores y registros en pocos lugares concentra también su riesgo. La lógica que guió el diseño original de Internet, la distribución de nodos con energía y refrigeración independientes, debería aplicarse a la infraestructura de identificadores: resolutores en varias regiones y copias de los registros en jurisdicciones distintas. En un mundo donde la infraestructura digital es un objetivo, la distribución geográfica y la redundancia dejan de ser una opción de diseño y pasan a ser una condición de continuidad.
+
+
+\section[Unificar la resolución: los metarresolutores]{Unificar la resolución: los metarresolutores}
+\label{cap-117.unificar-la-resolucion-los-metarresolutores}
+Con decenas de esquemas en uso, saber qué resolutor corresponde a cada identificador ya es un problema para una persona, y lo es mucho más para un sistema automatizado que procesa miles de identificadores de tipos distintos. Los metarresolutores son la respuesta a ese problema.
+
+Un metarresolutor es un servicio web que reconoce en un identificador la información suficiente para saber qué sistema debe resolverlo y redirigir la consulta al resolutor correspondiente \protect\parencite{juty2020}. Si recibe un DOI, lo envía a \texttt{doi.org}; si recibe un ARK, al resolutor ARK; si recibe un URN:NBN, al de la biblioteca nacional que lo asignó. Para hacerlo, mantiene un registro de qué autoridades corresponden a cada esquema.
+
+La idea no es nueva. En el dominio biomédico, Identifiers.org y N2T.net redirigen identificadores de cientos de bases de datos a sus fuentes \protect\parencite{juty2020}. El intento más ambicioso es el PID Meta Resolver (PIDMR) de la European Open Science Cloud (EOSC), desarrollado en el proyecto FAIRCORE4EOSC \protect\parencite{5223-SVEN2024}. Recibe un identificador, reconoce a qué sistema corresponde, lo resuelve, valida el proveedor e integra información adicional. Es extensible, para que nuevos proveedores registren sus servicios, y ofrece una interfaz para personas y una API para procesos automatizados.
+
+Los metarresolutores tienen límites claros:
+
+
+\begin{itemize}
+  \item \textbf{Dependen de un registro activo.} Solo resuelven los esquemas que conocen. Un esquema nuevo que no se registra queda afuera, y el metarresolutor reproduce a otra escala el problema que quería resolver.
+  \item \textbf{Trasladan el punto único de falla.} Un metarresolutor centralizado no elimina la dependencia de un servidor: la sube un nivel.
+  \item \textbf{Tienen su propio gobierno.} ¿Quién decide qué esquemas se incluyen y con qué criterios? En el caso del PIDMR, el gobierno está ligado a la EOSC y a las prioridades de la política científica europea, lo que plantea dudas sobre su capacidad para integrar sistemas de otras regiones.
+\end{itemize}
+
+Un metarresolutor puede ocultar la fragmentación del ecosistema, pero no la resuelve. Tampoco garantiza que el objeto identificado siga existiendo ni que sus metadatos sean correctos.
+
+
+\section[Fracasos, rescates y migraciones]{Fracasos, rescates y migraciones}
+\label{cap-117.fracasos-rescates-y-migraciones}
+La historia de los identificadores ya tiene sus casos de fracaso, y conviene reunirlos, porque muestran el argumento del libro con más claridad que cualquier éxito.
+
+
+\begin{itemize}
+  \item \textbf{El SICI} (capítulo 3) tenía una norma y funcionaba técnicamente, y aun así quedó fuera de uso cuando el DOI reunió más poder institucional.
+  \item \textbf{El ISTC} es el caso más elocuente. El International Standard Text Code, pensado para identificar obras textuales con independencia de sus ediciones, llegó a ser una norma internacional, la ISO 21047. La norma se retiró porque su autoridad de registro dejó de operar y no se encontró quien la reemplazara; sin ella, los registros existentes quedaron inaccesibles y no se pueden hacer registros nuevos \protect\parencite{asist2021}. Tenía norma, tenía diseño y tenía usuarios. Le faltó la institución.
+  \item \textbf{Los PURL} (capítulo 2) muestran el caso inverso: un rescate. Siguieron funcionando porque otra institución, el Internet Archive, aceptó hacerse cargo cuando OCLC dejó de administrarlos \protect\parencite{internetarchive2016}.
+  \item \textbf{PersID}, el proyecto que entre 2009 y 2011 buscó conectar los resolutores de varios países mediante un servidor central, no se consolidó como servicio permanente, aunque sentó bases para la cooperación posterior \protect\parencite{knowledgeexchange2015}.
+\end{itemize}
+
+Junto a los fracasos están las migraciones, que no son fracasos, pero exponen la misma fragilidad. Los identificadores de financiadores del Open Funder Registry se están reemplazando por identificadores ROR (capítulo 5) \protect\parencite{ror2023,ror2025b}. Los IGSN pasaron a registrarse a través de DataCite y funcionan hoy como DOI \protect\parencite{datacite2026}. En ambos casos, los identificadores anteriores siguen resolviendo, pero quien edita tiene que decidir qué identificador usar en los metadatos nuevos y si actualiza los anteriores. Cada migración es una prueba del contrato social que describió el capítulo 8.
+
+
+\section[Lo que deja esta etapa]{Lo que deja esta etapa}
+\label{cap-117.lo-que-deja-esta-etapa}
+Los identificadores persistentes no garantizan por sí mismos ni la exactitud de lo que describen, ni la disponibilidad del objeto, ni su propia continuidad. Dependen de un mantenimiento que alguien tiene que hacer, de servidores que alguien tiene que alimentar y de instituciones que pueden desaparecer. Los fracasos de su historia no son accidentes: son la confirmación de que la persistencia es un atributo social.
+
+El capítulo siguiente lleva todas estas preguntas a un caso concreto: la Argentina, su biblioteca nacional y la posibilidad de un identificador persistente propio.
+

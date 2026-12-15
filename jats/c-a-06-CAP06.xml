@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-06-CAP06.md" sha256="9bbbbc2a7ebb64c3c7ab9d37f086a81dd46e2056fe94f44f2719131018f5c95d"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-79"><info>
+  <title>El Sur Global y la descentralización</title>
+  <bibliomisc role="idioma-capitulo">es</bibliomisc>
+  <bibliomisc role="seccion-libro">a</bibliomisc>
+  <bibliomisc role="orden-seccion">06</bibliomisc>
+  <bibliomisc role="tipo-capitulo">capitulo</bibliomisc>
+  <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
+  <bibliomisc role="paginas">33-37</bibliomisc>
+  <bibliomisc role="numero-paginas">5</bibliomisc>
+</info>
+<para>
+  Hasta aquí, el libro habló de <quote>publicaciones</quote> como si fueran todas iguales. No lo son. Una revista y un libro se identifican con herramientas distintas, se registran ante agencias distintas, circulan por circuitos de indexación distintos y plantean a quien los edita decisiones distintas. Este capítulo reúne esas diferencias, primero las operativas y después las de política editorial, porque son las que el editor encuentra todos los días.
+</para>
+<section xml:id="cap-79.que-se-identifica">
+  <title>Qué se identifica</title>
+  <para>
+    En una <emphasis role="strong">revista</emphasis>, la identificación tiene tres niveles. El título de la publicación lleva un ISSN, y si la revista existe en más de un soporte, un ISSN-L que los agrupa (capítulo 1). Cada número se identifica por su volumen, su número y su fecha. Y cada artículo, la unidad que circula, se cita y se mide, lleva su propio DOI. La relación es estable: el ISSN acompaña a la revista durante toda su vida, y cada artículo nuevo suma un DOI bajo ese título.
+  </para>
+  <para>
+    En un <emphasis role="strong">libro</emphasis>, los niveles son otros. La edición y cada uno de sus formatos llevan un ISBN. El libro completo puede llevar un DOI, y cada capítulo puede llevar el suyo <biblioref linkend="bib-crossref2026a"/>. Lo que no tiene hoy un identificador normalizado es la obra, el texto con independencia de sus ediciones. Existió uno, el ISTC (International Standard Text Code), normalizado como ISO 21047, pero la norma se retiró porque su autoridad de registro dejó de operar y no se encontró quien la reemplazara <biblioref linkend="bib-asist2021"/>. El capítulo 9 vuelve sobre ese caso.
+  </para>
+</section>
+<section xml:id="cap-79.formatos-ediciones-y-versiones">
+  <title>Formatos, ediciones y versiones</title>
+  <para>
+    Aquí aparece la diferencia que más confunde en la práctica. El ISBN exige un número distinto para cada formato de una edición: el impreso, el PDF y el EPUB llevan ISBN diferentes <biblioref linkend="bib-isbninternational2017"/>. El DOI sigue otra lógica. Crossref recomienda usar un solo DOI para todos los formatos de un libro, salvo que el formato cambie la manera de citarlo, y asignar un DOI nuevo solo cuando cambia la versión o la edición de manera sustancial <biblioref linkend="bib-crossref2026a"/>.
+  </para>
+  <para>
+    El resultado es que un mismo libro puede tener tres ISBN y un solo DOI. No hay contradicción: el ISBN responde a la lógica del comercio y la catalogación, donde cada formato es un producto distinto; el DOI responde a la lógica de la cita, donde lo que importa es la obra que se referencia. Pero el editor tiene que saberlo, porque los metadatos de cada registro deben ser coherentes entre sí.
+  </para>
+  <para>
+    En las revistas, el problema de las versiones toma otra forma. La unidad que se corrige, se actualiza o se retracta es el artículo. Esa práctica tiene hoy una infraestructura propia: en 2023, Crossref adquirió la base de datos de retractaciones de Retraction Watch y la puso a disposición en forma abierta <biblioref linkend="bib-crossref2023"/>. En el libro, en cambio, la lógica de las versiones es la de la edición y la reimpresión, y una corrección suele esperar a la edición siguiente.
+  </para>
+</section>
+<section xml:id="cap-79.donde-libros-y-revistas-se-cruzan">
+  <title>Donde libros y revistas se cruzan</title>
+  <para>
+    Hay dos puntos en los que los dos mundos se tocan.
+  </para>
+  <para>
+    El primero son las <emphasis role="strong">colecciones</emphasis>. Una colección de libros, una serie monográfica, es una publicación seriada y puede llevar ISSN. Cada volumen conserva su ISBN, y los dos números deben aparecer juntos, cada uno con su prefijo; el ISSN se imprime junto al título de la colección <biblioref linkend="bib-loc2026"/>. Para una editorial universitaria con colecciones, eso significa gestionar a la vez el registro ante la agencia del ISBN y ante el centro del ISSN.
+  </para>
+  <para>
+    El segundo es el <emphasis role="strong">ISBN-A</emphasis> (<emphasis>actionable ISBN</emphasis>), un DOI que se construye a partir de un ISBN de trece dígitos, con la forma <literal>10.978.12345/99990</literal>. No reemplaza al ISBN: le agrega la posibilidad de resolverse en línea. Solo pueden asignarlo las agencias de registro de DOI que son, a la vez, agencias del ISBN <biblioref linkend="bib-doifoundation2026a"/>. Su existencia muestra que la integración entre los dos sistemas es posible, y su escasa difusión, que depende de acuerdos institucionales más que de la técnica.
+  </para>
+</section>
+<section xml:id="cap-79.metadatos-y-marcado">
+  <title>Metadatos y marcado</title>
+  <para>
+    Las revistas tienen un circuito de metadatos relativamente maduro: el depósito en la agencia de registro del DOI, la recolección por OAI-PMH desde los sistemas de gestión de revistas y el marcado en JATS, el formato XML de referencia para artículos.
+  </para>
+  <para>
+    Los libros tienen su propio formato de marcado, BITS (Book Interchange Tag Suite), una extensión de JATS pensada para libros, capítulos y colecciones, cuya versión vigente es la 2.2 <biblioref linkend="bib-nlm2026"/>. Y para los libros de acceso abierto surgieron infraestructuras de metadatos abiertos, como Thoth, desarrollada en el proyecto COPIM para que las editoriales organicen y distribuyan los metadatos de sus libros <biblioref linkend="bib-mosterd2021"/>. La razón es la misma que en el capítulo 5: un identificador sin metadatos completos y abiertos no conecta con nada.
+  </para>
+</section>
+<section xml:id="cap-79.calidad-indexacion-y-evaluacion">
+  <title>Calidad, indexación y evaluación</title>
+  <para>
+    Las revistas se evalúan e indexan en sistemas propios: el Directory of Open Access Journals (DOAJ), y en América Latina, Latindex, SciELO y Redalyc, entre otros. Los libros de acceso abierto tienen el Directory of Open Access Books (DOAB), que con su servicio PRISM informa qué tipo de revisión por pares recibió cada libro <biblioref linkend="bib-doab2026"/>. Los sistemas de evaluación de la investigación pesan de manera muy distinta unos y otros, y eso condiciona qué identificadores y qué metadatos se piden a cada tipo de publicación.
+  </para>
+</section>
+<section xml:id="cap-79.autoria">
+  <title>Autoría</title>
+  <para>
+    En las revistas, el ORCID de cada autor se ha vuelto casi un requisito (capítulo 5). En las obras colectivas, la situación es más compleja: cada autor de capítulo necesita su propio identificador, y quien compila o coordina el volumen cumple un rol distinto del de los autores. Para registrar esos roles de manera normalizada existe la taxonomía CRediT, que describe catorce tipos de contribución a un trabajo de investigación y es una norma ANSI/NISO desde 2022 <biblioref linkend="bib-niso2022"/>.
+  </para>
+</section>
+<section xml:id="cap-79.preservacion">
+  <title>Preservación</title>
+  <para>
+    La diferencia también se ve en lo que se pierde. Un estudio de Mikael Laakso, Lisa Matthias y Najko Jahn identificó 174 revistas de acceso abierto que desaparecieron de la web entre 2000 y 2019, más de la mitad de ciencias sociales y humanidades. Los autores consideran la cifra un piso. Encontraron, además, que solo cuatro de cada diez revistas del DOAJ declaraban algún acuerdo de preservación, y que los servicios de preservación se concentran en las editoriales establecidas, de modo que las revistas pequeñas, gestionadas por académicos, quedan más expuestas <biblioref linkend="bib-laakso2021"/>. El capítulo 9 retoma la relación entre identificación y preservación.
+  </para>
+</section>
+<section xml:id="cap-79.dos-politicas-editoriales">
+  <title>Dos políticas editoriales</title>
+  <para>
+    Las diferencias operativas responden a una diferencia de fondo. Una <emphasis role="strong">revista</emphasis> es una institución que se prolonga en el tiempo: sobrevive a sus editores, cambia de plataforma, a veces cambia de editorial. Su política de identificación es una decisión de largo plazo, porque cada DOI asignado es un compromiso que hereda quien la dirija después. Cuando una revista cambia de manos o de sistema, la pregunta de quién mantiene los identificadores del archivo histórico es una pregunta de política editorial, no un trámite.
+  </para>
+  <para>
+    Un <emphasis role="strong">libro</emphasis> es, en cambio, una decisión que se toma una vez, aunque tenga reediciones. La política de identificación se juega en otras preguntas: si se asigna DOI a cada capítulo o solo al libro, cuántos ISBN hacen falta, si el libro forma parte de una colección. Y en el costo, que pesa distinto: como las agencias cobran una tarifa por registro (capítulo 3), una obra colectiva con muchos capítulos multiplica el gasto de una manera que un número de revista no.
+  </para>
+</section>
+<section xml:id="cap-79.el-caso-argentino-por-anticipado">
+  <title>El caso argentino, por anticipado</title>
+  <para>
+    En la Argentina, la diferencia entre libros y revistas tiene además una dimensión institucional. El ISSN lo administra el CAICYT, un centro del CONICET, es decir, un organismo público; sobre ese registro se apoya ARK-CAICYT, el servicio gratuito de identificadores persistentes para publicaciones científicas que presenta el capítulo 7 <biblioref linkend="bib-authier2018"/>. El ISBN, en cambio, lo administra la Cámara Argentina del Libro, una asociación gremial empresaria <biblioref linkend="bib-5221-CAL2025"/>. De ahí se desprende una asimetría que el capítulo 10 retoma: las revistas científicas argentinas cuentan con una vía pública y gratuita de identificación persistente, y los libros no.
+  </para>
+</section>
+<section xml:id="cap-79.lo-que-deja-esta-etapa">
+  <title>Lo que deja esta etapa</title>
+  <para>
+    Libros y revistas comparten la promesa de la identificación persistente, pero no la cumplen de la misma manera. Cambian la unidad que se identifica, la relación entre formatos y versiones, los formatos de marcado, los circuitos de evaluación y la economía del registro. Para quien edita, eso significa que no hay una sola política de identificadores, sino dos, y que conviene diseñarlas por separado.
+  </para>
+  <para>
+    Con este capítulo termina la expansión del ecosistema. La parte siguiente examina sus disputas: quién queda fuera, quién gobierna, qué falla y qué puede hacer un país como la Argentina.
+  </para>
+</section>
+</chapter>
