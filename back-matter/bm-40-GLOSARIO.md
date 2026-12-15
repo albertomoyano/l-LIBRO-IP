@@ -1,6 +1,9 @@
 
 Términos y siglas que se usan en el libro. Los identificadores particulares tienen su ficha en el anexo 1.
 
+Abes (Agence bibliographique de l'enseignement supérieur)
+:   Agencia pública francesa que administra el catálogo colectivo de las bibliotecas universitarias (Sudoc) y la plataforma de autoridades IdRef.
+
 ABN (agencia bibliográfica nacional)
 :   Unidad responsable de preparar el registro bibliográfico de cada publicación de un país y de publicarlo en la bibliografía nacional. Suele ser la biblioteca nacional.
 
@@ -55,6 +58,9 @@ Inflación de la responsabilidad
 JATS (Journal Article Tag Suite)
 :   Norma de marcado XML para artículos de revistas.
 
+KFiD (Kommission für Forschungsinformationen in Deutschland)
+:   Comisión alemana para la información sobre investigación. Mantiene el estándar de datos KDSF y el registro de premios ORAP.
+
 Metadatos
 :   Datos que describen un objeto: título, autores, fecha, tipo, identificadores. Un identificador sin metadatos no dice qué nombra.
 
@@ -78,6 +84,12 @@ POSI (Principles of Open Scholarly Infrastructure)
 
 Preservación digital
 :   Conjunto de acciones para que un objeto digital siga disponible y utilizable a largo plazo. Es distinta de la identificación: un identificador no preserva el objeto que nombra.
+
+RDA (Research Data Alliance)
+:   Organización internacional que reúne a la comunidad de los datos de investigación en grupos de trabajo; sus resultados se publican como recomendaciones.
+
+Registro de autoridad
+:   Registro de un catálogo que fija la forma normalizada del nombre de una persona, una institución, una materia o un título, y reúne sus variantes. El conjunto de esos registros es el archivo de autoridades.
 
 Resolución múltiple
 :   Posibilidad de que un mismo identificador esté asociado con varias direcciones, por ejemplo cuando un contenido está alojado en más de una plataforma.

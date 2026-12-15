@@ -31,7 +31,7 @@ Los datos corresponden a la fecha de corte del libro, el 16 de noviembre de 2026
 - **Identifica:** el título de una publicación seriada, incluidas las colecciones de libros; no cada número ni cada artículo.
 - **Forma:** ocho caracteres en dos grupos de cuatro; el último es un dígito de control y puede ser una X.
 - **Administra:** una red de centros nacionales coordinada desde París; en la Argentina, el CAICYT.
-- **Norma:** ISO 3297.
+- **Norma:** ISO 3297; la edición vigente es de 2022.
 - **Estado:** consolidado.
 - **Capítulos:** 1, 6 y 10.
 
@@ -41,6 +41,14 @@ Los datos corresponden a la fecha de corte del libro, el 16 de noviembre de 2026
 - **Introducido:** en la revisión de 2007 de la ISO 3297.
 - **Estado:** consolidado.
 - **Capítulos:** 1 y 6.
+
+### ISSN-H
+
+- **Identifica:** la historia de una publicación seriada que cambió de título y recibió por eso varios ISSN; los reúne bajo un solo identificador.
+- **Norma:** ISO 3297:2022.
+- **Administra:** la red del ISSN; lo presentó el ISSN International Centre en PIDfest 2026.
+- **Estado:** emergente.
+- **Capítulo:** 6.
 
 ### DOI (Digital Object Identifier)
 
@@ -122,6 +130,15 @@ Los datos corresponden a la fecha de corte del libro, el 16 de noviembre de 2026
 - **Estado:** consolidado.
 - **Capítulos:** 4 y 5.
 
+### IdRef
+
+- **Identifica:** a personas, instituciones y congresos, y también materias, lugares y títulos, mediante los registros de autoridad del catálogo colectivo universitario francés (Sudoc).
+- **Forma:** un identificador construido sobre el número del registro en el Sudoc, que se consulta en `idref.fr`.
+- **Administra:** la Abes (Agence bibliographique de l'enseignement supérieur), Francia.
+- **Vínculos:** ORCID, ISNI, VIAF, Wikidata y los ARK de la BnF.
+- **Estado:** consolidado.
+- **Capítulo:** 4.
+
 ### ROR (Research Organization Registry)
 
 - **Identifica:** a organizaciones de investigación, y cada vez más a los financiadores, en reemplazo del Open Funder Registry.
@@ -155,6 +172,17 @@ Los datos corresponden a la fecha de corte del libro, el 16 de noviembre de 2026
 - **Estado:** consolidado.
 - **Capítulo:** 5.
 
+## Premios y distinciones
+
+### ORAP-PRIZE-ID
+
+- **Identifica:** premios y distinciones científicas registrados en el Open Registry for Awards and Prizes (ORAP).
+- **Administra:** la KFiD (Kommission für Forschungsinformationen in Deutschland). Lanzado en febrero de 2026.
+- **Alcance:** premios que reciben quienes investigan en Alemania; vinculados con Wikidata cuando es posible.
+- **Costo:** registro abierto.
+- **Estado:** emergente.
+- **Capítulo:** 5.
+
 ## Datos, muestras, recursos e instrumentos
 
 ### DOI de DataCite
@@ -182,7 +210,9 @@ Los datos corresponden a la fecha de corte del libro, el 16 de noviembre de 2026
 
 ### PIDINST
 
-- **Identifica:** instrumentos de investigación.
+- **Identifica:** instrumentos de investigación. No es un identificador propio, sino un esquema de metadatos para los instrumentos que se registran con identificadores existentes.
+- **Administra:** un grupo de trabajo de la Research Data Alliance (RDA).
+- **Versiones:** 1.0, recomendación de la RDA de 2022; 1.1, presentada en PIDfest 2026 como versión próxima.
 - **Estado:** emergente.
 - **Capítulo:** 5.
 
@@ -191,9 +221,9 @@ Los datos corresponden a la fecha de corte del libro, el 16 de noviembre de 2026
 ### RAiD (Research Activity Identifier)
 
 - **Identifica:** proyectos de investigación y los vincula con sus resultados.
-- **Administra:** Australian Research Data Commons.
+- **Administra:** Australian Research Data Commons, con servicios nacionales en otros países.
 - **Norma:** ISO 23527 (2022).
-- **Estado:** consolidado.
+- **Estado:** consolidado en Australia; en expansión, con pilotos en Canadá y Estados Unidos.
 - **Capítulo:** 5.
 
 ### SWHID (SoftWare Hash IDentifier)

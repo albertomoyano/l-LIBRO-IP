@@ -114,7 +114,7 @@
       </listitem>
       <listitem>
         <para>
-          <emphasis role="strong">Norma:</emphasis> ISO 3297.
+          <emphasis role="strong">Norma:</emphasis> ISO 3297; la edición vigente es de 2022.
         </para>
       </listitem>
       <listitem>
@@ -150,6 +150,36 @@
       <listitem>
         <para>
           <emphasis role="strong">Capítulos:</emphasis> 1 y 6.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="issn-h">
+    <title>ISSN-H</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> la historia de una publicación seriada que cambió de título y recibió por eso varios ISSN; los reúne bajo un solo identificador.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Norma:</emphasis> ISO 3297:2022.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> la red del ISSN; lo presentó el ISSN International Centre en PIDfest 2026.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> emergente.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 6.
         </para>
       </listitem>
     </itemizedlist>
@@ -450,6 +480,41 @@
       </listitem>
     </itemizedlist>
   </section>
+  <section xml:id="idref">
+    <title>IdRef</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> a personas, instituciones y congresos, y también materias, lugares y títulos, mediante los registros de autoridad del catálogo colectivo universitario francés (Sudoc).
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> un identificador construido sobre el número del registro en el Sudoc, que se consulta en <literal>idref.fr</literal>.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> la Abes (Agence bibliographique de l’enseignement supérieur), Francia.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Vínculos:</emphasis> ORCID, ISNI, VIAF, Wikidata y los ARK de la BnF.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 4.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
   <section xml:id="ror-research-organization-registry">
     <title>ROR (Research Organization Registry)</title>
     <itemizedlist spacing="compact">
@@ -569,6 +634,44 @@
     </itemizedlist>
   </section>
 </section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="premios-y-distinciones">
+  <title>Premios y distinciones</title>
+  <section xml:id="orap-prize-id">
+    <title>ORAP-PRIZE-ID</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> premios y distinciones científicas registrados en el Open Registry for Awards and Prizes (ORAP).
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> la KFiD (Kommission für Forschungsinformationen in Deutschland). Lanzado en febrero de 2026.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Alcance:</emphasis> premios que reciben quienes investigan en Alemania; vinculados con Wikidata cuando es posible.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Costo:</emphasis> registro abierto.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> emergente.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 5.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+</section>
 <section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="datos-muestras-recursos-e-instrumentos">
   <title>Datos, muestras, recursos e instrumentos</title>
   <section xml:id="doi-de-datacite">
@@ -661,7 +764,17 @@
     <itemizedlist spacing="compact">
       <listitem>
         <para>
-          <emphasis role="strong">Identifica:</emphasis> instrumentos de investigación.
+          <emphasis role="strong">Identifica:</emphasis> instrumentos de investigación. No es un identificador propio, sino un esquema de metadatos para los instrumentos que se registran con identificadores existentes.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> un grupo de trabajo de la Research Data Alliance (RDA).
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Versiones:</emphasis> 1.0, recomendación de la RDA de 2022; 1.1, presentada en PIDfest 2026 como versión próxima.
         </para>
       </listitem>
       <listitem>
@@ -689,7 +802,7 @@
       </listitem>
       <listitem>
         <para>
-          <emphasis role="strong">Administra:</emphasis> Australian Research Data Commons.
+          <emphasis role="strong">Administra:</emphasis> Australian Research Data Commons, con servicios nacionales en otros países.
         </para>
       </listitem>
       <listitem>
@@ -699,7 +812,7 @@
       </listitem>
       <listitem>
         <para>
-          <emphasis role="strong">Estado:</emphasis> consolidado.
+          <emphasis role="strong">Estado:</emphasis> consolidado en Australia; en expansión, con pilotos en Canadá y Estados Unidos.
         </para>
       </listitem>
       <listitem>

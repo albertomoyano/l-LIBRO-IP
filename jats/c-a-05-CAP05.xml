@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-05-CAP05.md" sha256="9a4cfc1d93ababfec20e59f301efc406dfc3f6741fdb756403229d634a40433f"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-78"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-05-CAP05.md" sha256="07bc22d056642add1f8daa6a7f4bac94ce8363583b2a222b433b07ddc44a6946"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-78"><info>
   <title>La ampliación del ecosistema: de los documentos a todo lo demás</title>
   <bibliomisc role="idioma-capitulo">es</bibliomisc>
   <bibliomisc role="seccion-libro">a</bibliomisc>
@@ -55,6 +55,9 @@
   <para>
     Las subvenciones, por su parte, empezaron a recibir sus propios DOI. Crossref introdujo en 2019 un sistema para que los financiadores registren cada subvención como un objeto con identificador y metadatos propios, que luego puede vincularse con los artículos, los datos y los demás resultados que produjo; a mediados de 2026, los financiadores habían registrado más de doscientas mil <biblioref linkend="bib-gaudiosopedraza2026"/>.
   </para>
+  <para>
+    Los premios y distinciones, que forman parte del sistema de reconocimiento de la ciencia, siguieron el mismo camino. En febrero de 2026, la Kommission für Forschungsinformationen in Deutschland (KFiD) lanzó el Open Registry for Awards and Prizes (ORAP), un registro abierto y curado de los premios que reciben quienes investigan en Alemania <biblioref linkend="bib-biesenbender2026"/>, <biblioref linkend="bib-kfid2026"/>. Empezó con más de mil novecientos premios descritos con un modelo de veintidós campos; cada uno recibe un identificador propio, el ORAP-PRIZE-ID, que le da una identidad estable y citable, y se vincula, cuando es posible, con Wikidata; la vinculación de las organizaciones que otorgan los premios con su ROR está prevista <biblioref linkend="bib-both2026"/>. Es, por ahora, un identificador de alcance nacional dentro de un registro, más que un esquema con resolución propia, pero muestra hasta dónde llega la lógica de identificar todo lo que interviene en la investigación.
+  </para>
 </section>
 <section xml:id="cap-78.muestras-recursos-e-instrumentos">
   <title>Muestras, recursos e instrumentos</title>
@@ -74,7 +77,7 @@
     </listitem>
     <listitem>
       <para>
-        <emphasis role="strong">PIDINST</emphasis> propone identificadores para instrumentos de investigación, desde un microscopio hasta un telescopio, con el fin de atribuir correctamente los datos que producen <biblioref linkend="bib-pidinst2025"/>.
+        <emphasis role="strong">PIDINST</emphasis> propone identificadores para instrumentos de investigación, desde un microscopio hasta un telescopio, con el fin de atribuir correctamente los datos que producen <biblioref linkend="bib-pidinst2025"/>. No es un esquema nuevo de identificadores, sino un esquema de metadatos para describir los instrumentos que se registran con identificadores existentes. Lo elaboró un grupo de trabajo de la Research Data Alliance (RDA), que publicó la versión 1.0 como recomendación en 2022 <biblioref linkend="bib-krahl2022"/>; la versión 1.1 se presentó en PIDfest 2026, en Leiden, todavía como versión próxima <biblioref linkend="bib-krahl2026"/>.
       </para>
     </listitem>
   </itemizedlist>
@@ -82,7 +85,7 @@
 <section xml:id="cap-78.proyectos-y-software">
   <title>Proyectos y software</title>
   <para>
-    <emphasis role="strong">RAiD</emphasis> (Research Activity Identifier), desarrollado por el Australian Research Data Commons, identifica proyectos de investigación y vincula bajo un mismo identificador todo lo que producen: artículos, datos, software, muestras e informes <biblioref linkend="bib-ardc2025"/>. A diferencia de los demás, identifica una actividad que transcurre en el tiempo. Desde 2022 es una norma internacional, la ISO 23527 <biblioref linkend="bib-iso23527"/>.
+    <emphasis role="strong">RAiD</emphasis> (Research Activity Identifier), desarrollado por el Australian Research Data Commons, identifica proyectos de investigación y vincula bajo un mismo identificador todo lo que producen: artículos, datos, software, muestras e informes <biblioref linkend="bib-ardc2025"/>. A diferencia de los demás, identifica una actividad que transcurre en el tiempo. Desde 2022 es una norma internacional, la ISO 23527 <biblioref linkend="bib-iso23527"/>. Funciona a escala en Australia, y hay servicios en Nueva Zelanda y el Reino Unido; en 2025 y 2026 comenzó a extenderse a otros países, con proveedores asociados en los Países Bajos, Alemania y Finlandia, un piloto en Canadá y otro en Estados Unidos, donde el San Diego Supercomputer Center es la primera autoridad de registro <biblioref linkend="bib-lyrasis2025"/>, <biblioref linkend="bib-nievescastro2026"/>.
   </para>
   <para>
     Para el software, los <emphasis role="strong">SWHID</emphasis> (SoftWare Hash IDentifiers) identifican el código fuente archivado por Software Heritage <biblioref linkend="bib-softwareheritage2025"/>. Se calculan a partir del propio contenido, mediante una función de hash, y tienen la forma <literal>swh:1:cnt:94a9ed024d3859793618152ea559a168bbcbb5e2</literal>: versión del esquema, tipo de objeto y huella del contenido. En abril de 2025, el SWHID se publicó como norma internacional, la ISO/IEC 18670 <biblioref linkend="bib-iso18670"/>.

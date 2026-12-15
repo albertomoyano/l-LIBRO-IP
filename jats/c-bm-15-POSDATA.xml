@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="back-matter/bm-15-POSDATA.md" sha256="bf03f3408fa369f314f46631faf5baceab1ab353fd7cff3b44674d7736630475"?><preface xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-119" role="posfacio"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="back-matter/bm-15-POSDATA.md" sha256="ddf1d6c2716bfb25409981ded6d9389289fcdfc81db0ea81235542746ae8a453"?><preface xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-119" role="posfacio"><info>
   <title>Posdata: la publicación como objeto editorial, bibliográfico e informático</title>
   <bibliomisc role="idioma-capitulo">es</bibliomisc>
   <bibliomisc role="seccion-libro">bm</bibliomisc>
@@ -29,13 +29,13 @@
     La cuestión no es que los editores tengan que convertirse en bibliotecarios o en programadores. Es que la edición necesita recuperar una comprensión integral de la publicación como objeto de conocimiento. Esa comprensión no es nueva: Paul Otlet, a quien este libro encontró en su primer capítulo, ya pensaba el libro y el documento como objetos que había que producir, describir y organizar a la vez <biblioref linkend="bib-otlet1934"/>.
   </para>
   <para>
-    Una consecuencia se desprende con naturalidad: quizás la formación en edición debería incorporar contenidos de bibliotecología con la misma naturalidad con que incorpora la corrección, el diseño o la producción editorial.
+    Una consecuencia se desprende con naturalidad: los contenidos de bibliotecología, que en algunas carreras ya tienen una materia propia, deberían atravesar la formación en edición con la misma naturalidad con que la atraviesan la corrección, el diseño o la producción editorial.
   </para>
   <para>
-    Y queda una pregunta, que estas páginas no pretenden cerrar: ¿no será que la formación tradicional del editor quedó demasiado ligada a la producción del libro y todavía no terminó de incorporar la gestión de la publicación como unidad de información?
+    Y queda una pregunta, que estas páginas no pretenden cerrar: ¿no será que la formación tradicional del editor quedó demasiado ligada a la producción del libro y todavía no terminó de integrar en ella la gestión de la publicación como unidad de información?
   </para>
   <para>
-    Uno de los autores, Alberto Moyano, desarrolla esta reflexión en un artículo aparte.
+    Uno de los autores, Alberto Moyano, desarrolla esta reflexión en un artículo aparte <biblioref linkend="bib-moyano2026"/>.
   </para>
 </section>
 </preface>

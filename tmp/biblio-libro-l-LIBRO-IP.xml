@@ -3,8 +3,34 @@
   <!-- ADVERTENCIA: citekey 'linneo1753' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'candolle1867' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'otlet1934' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'fernandezdezamora1986' no encontrado en el .bib -->
+    <biblioentry xml:id="bib-5246-MAURICE1979" pubwork="book">
+      <editor>
+        <personname>
+          <surname>Maurice Line</surname>
+        </personname>
+      </editor>
+      <editor>
+        <personname>
+          <surname>Joyce Line</surname>
+        </personname>
+      </editor>
+      <citetitle pubwork="book">National libraries</citetitle>
+      <publisher>
+        <publishername>Aslib</publishername>
+        <address><city>Londres</city></address>
+      </publisher>
+      <pubdate>1979</pubdate>
+    </biblioentry>
+  <!-- ADVERTENCIA: citekey 'orera1997' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'gonzalez2011' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'ifla2009' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'ifla1979' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'fuentesromero2017' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'iso2108' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'isbninternational2017' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'iso3297' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'iso3297b' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'pew2024' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'bernerslee2005' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'kahn1995' no encontrado en el .bib -->
@@ -146,14 +172,8 @@
   <!-- ADVERTENCIA: citekey 'barcelona2024' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'vukolov2021' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'vukolov2024' no encontrado en el .bib -->
-  <!-- ADVERTENCIA: citekey 'fernandezdezamora1986' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'line1979' no encontrado en el .bib -->
-  <!-- ADVERTENCIA: citekey 'orera1997' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'soriano2004' no encontrado en el .bib -->
-  <!-- ADVERTENCIA: citekey 'gonzalez2011' no encontrado en el .bib -->
-  <!-- ADVERTENCIA: citekey 'ifla2009' no encontrado en el .bib -->
-  <!-- ADVERTENCIA: citekey 'ifla1979' no encontrado en el .bib -->
-  <!-- ADVERTENCIA: citekey 'fuentesromero2017' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'ifla1998' no encontrado en el .bib -->
     <biblioentry xml:id="bib-5221-CAL2025" pubwork="webpage">
       <author>

@@ -3,6 +3,12 @@
   Términos y siglas que se usan en el libro. Los identificadores particulares tienen su ficha en el anexo 1.
 </para>
 <glossdiv><title>A</title>
+<glossentry xml:id="gl-abes-agence-bibliographique-de-l-enseignement-superieur">
+<glossterm>Abes (Agence bibliographique de l’enseignement supérieur)</glossterm>
+<glossdef><para>
+  Agencia pública francesa que administra el catálogo colectivo de las bibliotecas universitarias (Sudoc) y la plataforma de autoridades IdRef.
+</para></glossdef>
+</glossentry>
 <glossentry xml:id="gl-abn-agencia-bibliografica-nacional">
 <glossterm>ABN (agencia bibliográfica nacional)</glossterm>
 <glossdef><para>
@@ -124,6 +130,14 @@
 </para></glossdef>
 </glossentry>
 </glossdiv>
+<glossdiv><title>K</title>
+<glossentry xml:id="gl-kfid-kommission-fur-forschungsinformationen-in-deutschland">
+<glossterm>KFiD (Kommission für Forschungsinformationen in Deutschland)</glossterm>
+<glossdef><para>
+  Comisión alemana para la información sobre investigación. Mantiene el estándar de datos KDSF y el registro de premios ORAP.
+</para></glossdef>
+</glossentry>
+</glossdiv>
 <glossdiv><title>M</title>
 <glossentry xml:id="gl-metadatos">
 <glossterm>Metadatos</glossterm>
@@ -179,6 +193,18 @@
 </glossentry>
 </glossdiv>
 <glossdiv><title>R</title>
+<glossentry xml:id="gl-rda-research-data-alliance">
+<glossterm>RDA (Research Data Alliance)</glossterm>
+<glossdef><para>
+  Organización internacional que reúne a la comunidad de los datos de investigación en grupos de trabajo; sus resultados se publican como recomendaciones.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="gl-registro-de-autoridad">
+<glossterm>Registro de autoridad</glossterm>
+<glossdef><para>
+  Registro de un catálogo que fija la forma normalizada del nombre de una persona, una institución, una materia o un título, y reúne sus variantes. El conjunto de esos registros es el archivo de autoridades.
+</para></glossdef>
+</glossentry>
 <glossentry xml:id="gl-resolucion-multiple">
 <glossterm>Resolución múltiple</glossterm>
 <glossdef><para>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-06-CAP06.md" sha256="9bbbbc2a7ebb64c3c7ab9d37f086a81dd46e2056fe94f44f2719131018f5c95d"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-79"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-06-CAP06.md" sha256="9dfa8471ba7bc8d2a7fdc79370850797dc0b0c7897c3ec3af1bdbad78468a36f"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-79"><info>
   <title>El Sur Global y la descentralización</title>
   <bibliomisc role="idioma-capitulo">es</bibliomisc>
   <bibliomisc role="seccion-libro">a</bibliomisc>
@@ -14,7 +14,7 @@
 <section xml:id="cap-79.que-se-identifica">
   <title>Qué se identifica</title>
   <para>
-    En una <emphasis role="strong">revista</emphasis>, la identificación tiene tres niveles. El título de la publicación lleva un ISSN, y si la revista existe en más de un soporte, un ISSN-L que los agrupa (capítulo 1). Cada número se identifica por su volumen, su número y su fecha. Y cada artículo, la unidad que circula, se cita y se mide, lleva su propio DOI. La relación es estable: el ISSN acompaña a la revista durante toda su vida, y cada artículo nuevo suma un DOI bajo ese título.
+    En una <emphasis role="strong">revista</emphasis>, la identificación tiene tres niveles. El título de la publicación lleva un ISSN, y si la revista existe en más de un soporte, un ISSN-L que los agrupa (capítulo 1). Si la revista cambió de título y por eso recibió más de un ISSN a lo largo de su vida, la revisión de 2022 de la ISO 3297 prevé además el ISSN-H, que reúne esos títulos sucesivos bajo un solo identificador; el ISSN International Centre lo presentó en PIDfest 2026 <biblioref linkend="bib-iso3297c"/>, <biblioref linkend="bib-issn2026"/>. Cada número se identifica por su volumen, su número y su fecha. Y cada artículo, la unidad que circula, se cita y se mide, lleva su propio DOI. La relación es estable: el ISSN acompaña a la revista durante toda su vida, y cada artículo nuevo suma un DOI bajo ese título.
   </para>
   <para>
     En un <emphasis role="strong">libro</emphasis>, los niveles son otros. La edición y cada uno de sus formatos llevan un ISBN. El libro completo puede llevar un DOI, y cada capítulo puede llevar el suyo <biblioref linkend="bib-crossref2026a"/>. Lo que no tiene hoy un identificador normalizado es la obra, el texto con independencia de sus ediciones. Existió uno, el ISTC (International Standard Text Code), normalizado como ISO 21047, pero la norma se retiró porque su autoridad de registro dejó de operar y no se encontró quien la reemplazara <biblioref linkend="bib-asist2021"/>. El capítulo 9 vuelve sobre ese caso.

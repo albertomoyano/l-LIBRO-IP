@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="front-matter/fm-10-INTRODUCCION.md" sha256="f04811592a0f103edf7c6f01c2dc8220cd4e97f306182233066c1c2440a29826"?><?gb-fuente archivo="articulos/a-01-CAP01.md" sha256="d05b98d3783fc570b182866fc834803725b354750e4d81f1fa712c37ee9d8569"?><?gb-fuente archivo="articulos/a-02-CAP02.md" sha256="5fc2a481550b105175f4b0c3c20d3a3d05765b460cb6c9ac2fcd0850a42578c2"?><?gb-fuente archivo="articulos/a-03-CAP03.md" sha256="a77ff474697119395ecf4a4c112b834b432beb3e87ee4dd1ff4969ac8ea00814"?><?gb-fuente archivo="articulos/a-04-CAP04.md" sha256="c6f7e07ad3e923f6ced8270f6beea820b1ba2a109bfc35d1c0c83456c6b21b40"?><?gb-fuente archivo="articulos/a-05-CAP05.md" sha256="9a4cfc1d93ababfec20e59f301efc406dfc3f6741fdb756403229d634a40433f"?><?gb-fuente archivo="articulos/a-06-CAP06.md" sha256="9bbbbc2a7ebb64c3c7ab9d37f086a81dd46e2056fe94f44f2719131018f5c95d"?><?gb-fuente archivo="articulos/a-07-CAP07.md" sha256="a9c1ea2bcd22876e6b4a18f9c737b56f4be4e2a95803bbd7bc4c05f5afb61ad9"?><?gb-fuente archivo="articulos/a-08-CAP08.md" sha256="b22134b590a9a46045b9ad9921eae970ec0507c1295234548a29f53b16e86080"?><?gb-fuente archivo="articulos/a-09-CAP09.md" sha256="738abf1df54fa8bdb328a904702d476ce3fcd78faee0bf58b141598ba5a07353"?><?gb-fuente archivo="articulos/a-10-CAP10.md" sha256="768a26f0db8517d29852935a705849e3fcee979376a4457a5ff08cadc42b4e7b"?><?gb-fuente archivo="back-matter/bm-10-EPILOGO.md" sha256="b9ea0737afed61342357eca8500f6c82a79b918fededbfbc5b7edbc70c83bebf"?><?gb-fuente archivo="back-matter/bm-15-POSDATA.md" sha256="bf03f3408fa369f314f46631faf5baceab1ab353fd7cff3b44674d7736630475"?><?gb-fuente archivo="back-matter/bm-20-CATALOGO-DE-PID.md" sha256="cb90baa240820f06993d5c949894fa785719097178696d8a06de2285c2bae3ba"?><?gb-fuente archivo="back-matter/bm-30-GUIA-FLUJO-EDITORIAL.md" sha256="7e690c83640728fd0c55ee03bc548844c717faa68adb24c658bd3b9d09b314b4"?><?gb-fuente archivo="back-matter/bm-31-GUIA-LIBROS.md" sha256="986aad6feb6560654528c09139b2198eb6816496e91af3690ea8feb9ecc03f36"?><?gb-fuente archivo="back-matter/bm-32-GUIA-REVISTAS.md" sha256="eecb0b337f1e42a6437a0d52ec11546dcac2a60958258409a63a63bd83151fcc"?><?gb-fuente archivo="back-matter/bm-40-GLOSARIO.md" sha256="60c08c3e4a0ce67605f60b6759f559af9364bf93bd30457068103e3daa2a0d18"?><book xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="front-matter/fm-10-INTRODUCCION.md" sha256="f04811592a0f103edf7c6f01c2dc8220cd4e97f306182233066c1c2440a29826"?><?gb-fuente archivo="articulos/a-01-CAP01.md" sha256="6db38c6eeb6c43025a19318a73bde898ffcffa9e48f648fd16902f853dcb4a94"?><?gb-fuente archivo="articulos/a-02-CAP02.md" sha256="5fc2a481550b105175f4b0c3c20d3a3d05765b460cb6c9ac2fcd0850a42578c2"?><?gb-fuente archivo="articulos/a-03-CAP03.md" sha256="a77ff474697119395ecf4a4c112b834b432beb3e87ee4dd1ff4969ac8ea00814"?><?gb-fuente archivo="articulos/a-04-CAP04.md" sha256="0a4c43a0c87586f084f6f007d0413cfe795de0677dee3a97b34a8ae4f3d5e787"?><?gb-fuente archivo="articulos/a-05-CAP05.md" sha256="07bc22d056642add1f8daa6a7f4bac94ce8363583b2a222b433b07ddc44a6946"?><?gb-fuente archivo="articulos/a-06-CAP06.md" sha256="9dfa8471ba7bc8d2a7fdc79370850797dc0b0c7897c3ec3af1bdbad78468a36f"?><?gb-fuente archivo="articulos/a-07-CAP07.md" sha256="a9c1ea2bcd22876e6b4a18f9c737b56f4be4e2a95803bbd7bc4c05f5afb61ad9"?><?gb-fuente archivo="articulos/a-08-CAP08.md" sha256="b22134b590a9a46045b9ad9921eae970ec0507c1295234548a29f53b16e86080"?><?gb-fuente archivo="articulos/a-09-CAP09.md" sha256="738abf1df54fa8bdb328a904702d476ce3fcd78faee0bf58b141598ba5a07353"?><?gb-fuente archivo="articulos/a-10-CAP10.md" sha256="768a26f0db8517d29852935a705849e3fcee979376a4457a5ff08cadc42b4e7b"?><?gb-fuente archivo="back-matter/bm-10-EPILOGO.md" sha256="b9ea0737afed61342357eca8500f6c82a79b918fededbfbc5b7edbc70c83bebf"?><?gb-fuente archivo="back-matter/bm-15-POSDATA.md" sha256="ddf1d6c2716bfb25409981ded6d9389289fcdfc81db0ea81235542746ae8a453"?><?gb-fuente archivo="back-matter/bm-20-CATALOGO-DE-PID.md" sha256="b732ff7dd2f652f52bb556fb8dd11a41c335b120a0e30a51bb99e1cf9bea2433"?><?gb-fuente archivo="back-matter/bm-30-GUIA-FLUJO-EDITORIAL.md" sha256="7e690c83640728fd0c55ee03bc548844c717faa68adb24c658bd3b9d09b314b4"?><?gb-fuente archivo="back-matter/bm-31-GUIA-LIBROS.md" sha256="986aad6feb6560654528c09139b2198eb6816496e91af3690ea8feb9ecc03f36"?><?gb-fuente archivo="back-matter/bm-32-GUIA-REVISTAS.md" sha256="eecb0b337f1e42a6437a0d52ec11546dcac2a60958258409a63a63bd83151fcc"?><?gb-fuente archivo="back-matter/bm-40-GLOSARIO.md" sha256="2794774715a309953ef55816cc1981d47c187c1d60b3790aaba588446e9659de"?><book xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es"><info>
   <title>El libro blanco de los identificadores persistentes</title>
   <author>
     <personname>
@@ -38,7 +38,7 @@
       <email>contacto@estudio2a.ar</email>
     </address>
   </publisher>
-  <bibliomisc role="numero-paginas">104</bibliomisc>
+  <bibliomisc role="numero-paginas">106</bibliomisc>
   <bibliomisc role="tipo-libro">monografia</bibliomisc>
   <bibliomisc role="estado-publicacion">en_preparacion</bibliomisc>
   <bibliomisc role="tipo-acceso">abierto</bibliomisc>
@@ -195,7 +195,7 @@
 <section xml:id="cap-74.las-bibliotecas-nacionales-y-el-registro-de-lo-publicado">
   <title>Las bibliotecas nacionales y el registro de lo publicado</title>
   <para>
-    Mientras Otlet imaginaba un repertorio universal, cada país organizaba el registro de su propia producción. Las bibliotecas nacionales surgieron en Europa entre los siglos XVI y XIX, ligadas a las colecciones reales y a la formación de los Estados modernos. Rosa María Fernández de Zamora las define como las instituciones responsables de organizar, conservar y difundir el patrimonio bibliográfico y documental de una nación <biblioref linkend="bib-fernandezdezamora1986"/>. Maurice Line advirtió que no hay un modelo único: su definición depende del contexto político y cultural de cada país <biblioref linkend="bib-line1979"/>. Luisa Orera Orera resume sus funciones distintivas en tres: ser depositarias del patrimonio bibliográfico, coordinar el sistema bibliotecario y producir la bibliografía nacional <biblioref linkend="bib-orera1997"/>.
+    Mientras Otlet imaginaba un repertorio universal, cada país organizaba el registro de su propia producción. Las bibliotecas nacionales surgieron en Europa entre los siglos XVI y XIX, ligadas a las colecciones reales y a la formación de los Estados modernos. Rosa María Fernández de Zamora las define como las instituciones responsables de organizar, conservar y difundir el patrimonio bibliográfico y documental de una nación <biblioref linkend="bib-fernandezdezamora1986"/>. Maurice Line advirtió que no hay un modelo único: su definición depende del contexto político y cultural de cada país <biblioref linkend="bib-5246-MAURICE1979"/>. Luisa Orera Orera resume sus funciones distintivas en tres: ser depositarias del patrimonio bibliográfico, coordinar el sistema bibliotecario y producir la bibliografía nacional <biblioref linkend="bib-orera1997"/>.
   </para>
   <para>
     La bibliografía nacional es el instrumento que registra la producción editorial de un país. Puede ser corriente, si registra lo que se publica a medida que aparece, o retrospectiva, si reconstruye lo publicado en el pasado <biblioref linkend="bib-gonzalez2011"/>. En general rige un criterio territorial: incluye lo publicado en el país, cualquiera sea la nacionalidad de los autores o la lengua. La IFLA la describe como un espejo de la cultura de un país, y aclara que debe incluir todos los tipos de publicaciones, aunque no necesariamente todas las publicaciones <biblioref linkend="bib-ifla2009"/>.
@@ -547,6 +547,9 @@
   <para>
     La BnF eligió ARK. La razón técnica es elocuente: un ARK puede resolverse en el propio servidor de la biblioteca, sin pasar por <literal>doi.org</literal> o <literal>handle.net</literal>. La BnF observó que esos puntos de resolución son tan frágiles como cualquier nombre de dominio, y que ninguno había demostrado ser tan duradero como <literal>bnf.fr</literal> <biblioref linkend="bib-bermes2006"/>. Hoy los ARK identifican los registros del Catálogo General y los documentos digitales de Gallica <biblioref linkend="bib-bnf2025"/>.
   </para>
+  <para>
+    Francia ofrece también un ejemplo de cómo un archivo de autoridades bibliotecario puede convertirse en identificador persistente. La Agence bibliographique de l’enseignement supérieur (Abes), que administra el catálogo colectivo de las bibliotecas universitarias francesas, el Sudoc, mantiene IdRef, una plataforma de registros de autoridad para personas, instituciones, congresos, materias, lugares y títulos. Cada registro tiene un identificador estable construido sobre el número de su registro en el Sudoc, y está vinculado con ORCID, ISNI, VIAF y Wikidata y, en el plano nacional, con los ARK de la BnF <biblioref linkend="bib-abes2025"/>. En 2024, la propia Abes presentó IdRef como el caso de un archivo de autoridades que llegó a ser un identificador persistente de confianza, en Francia y fuera de ella, gracias a una red amplia de instituciones que contribuyen con registros y a un trabajo sostenido de curación de los datos <biblioref linkend="bib-abes2024"/>. La lección se suma a la del ARK: la persistencia no la da el formato del identificador, sino la institución y la comunidad que cuidan el registro.
+  </para>
 </section>
 <section xml:id="cap-77.luxemburgo-persist.lu">
   <title>Luxemburgo: persist.lu</title>
@@ -646,6 +649,9 @@
   <para>
     Las subvenciones, por su parte, empezaron a recibir sus propios DOI. Crossref introdujo en 2019 un sistema para que los financiadores registren cada subvención como un objeto con identificador y metadatos propios, que luego puede vincularse con los artículos, los datos y los demás resultados que produjo; a mediados de 2026, los financiadores habían registrado más de doscientas mil <biblioref linkend="bib-gaudiosopedraza2026"/>.
   </para>
+  <para>
+    Los premios y distinciones, que forman parte del sistema de reconocimiento de la ciencia, siguieron el mismo camino. En febrero de 2026, la Kommission für Forschungsinformationen in Deutschland (KFiD) lanzó el Open Registry for Awards and Prizes (ORAP), un registro abierto y curado de los premios que reciben quienes investigan en Alemania <biblioref linkend="bib-biesenbender2026"/>, <biblioref linkend="bib-kfid2026"/>. Empezó con más de mil novecientos premios descritos con un modelo de veintidós campos; cada uno recibe un identificador propio, el ORAP-PRIZE-ID, que le da una identidad estable y citable, y se vincula, cuando es posible, con Wikidata; la vinculación de las organizaciones que otorgan los premios con su ROR está prevista <biblioref linkend="bib-both2026"/>. Es, por ahora, un identificador de alcance nacional dentro de un registro, más que un esquema con resolución propia, pero muestra hasta dónde llega la lógica de identificar todo lo que interviene en la investigación.
+  </para>
 </section>
 <section xml:id="cap-78.muestras-recursos-e-instrumentos">
   <title>Muestras, recursos e instrumentos</title>
@@ -665,7 +671,7 @@
     </listitem>
     <listitem>
       <para>
-        <emphasis role="strong">PIDINST</emphasis> propone identificadores para instrumentos de investigación, desde un microscopio hasta un telescopio, con el fin de atribuir correctamente los datos que producen <biblioref linkend="bib-pidinst2025"/>.
+        <emphasis role="strong">PIDINST</emphasis> propone identificadores para instrumentos de investigación, desde un microscopio hasta un telescopio, con el fin de atribuir correctamente los datos que producen <biblioref linkend="bib-pidinst2025"/>. No es un esquema nuevo de identificadores, sino un esquema de metadatos para describir los instrumentos que se registran con identificadores existentes. Lo elaboró un grupo de trabajo de la Research Data Alliance (RDA), que publicó la versión 1.0 como recomendación en 2022 <biblioref linkend="bib-krahl2022"/>; la versión 1.1 se presentó en PIDfest 2026, en Leiden, todavía como versión próxima <biblioref linkend="bib-krahl2026"/>.
       </para>
     </listitem>
   </itemizedlist>
@@ -673,7 +679,7 @@
 <section xml:id="cap-78.proyectos-y-software">
   <title>Proyectos y software</title>
   <para>
-    <emphasis role="strong">RAiD</emphasis> (Research Activity Identifier), desarrollado por el Australian Research Data Commons, identifica proyectos de investigación y vincula bajo un mismo identificador todo lo que producen: artículos, datos, software, muestras e informes <biblioref linkend="bib-ardc2025"/>. A diferencia de los demás, identifica una actividad que transcurre en el tiempo. Desde 2022 es una norma internacional, la ISO 23527 <biblioref linkend="bib-iso23527"/>.
+    <emphasis role="strong">RAiD</emphasis> (Research Activity Identifier), desarrollado por el Australian Research Data Commons, identifica proyectos de investigación y vincula bajo un mismo identificador todo lo que producen: artículos, datos, software, muestras e informes <biblioref linkend="bib-ardc2025"/>. A diferencia de los demás, identifica una actividad que transcurre en el tiempo. Desde 2022 es una norma internacional, la ISO 23527 <biblioref linkend="bib-iso23527"/>. Funciona a escala en Australia, y hay servicios en Nueva Zelanda y el Reino Unido; en 2025 y 2026 comenzó a extenderse a otros países, con proveedores asociados en los Países Bajos, Alemania y Finlandia, un piloto en Canadá y otro en Estados Unidos, donde el San Diego Supercomputer Center es la primera autoridad de registro <biblioref linkend="bib-lyrasis2025"/>, <biblioref linkend="bib-nievescastro2026"/>.
   </para>
   <para>
     Para el software, los <emphasis role="strong">SWHID</emphasis> (SoftWare Hash IDentifiers) identifican el código fuente archivado por Software Heritage <biblioref linkend="bib-softwareheritage2025"/>. Se calculan a partir del propio contenido, mediante una función de hash, y tienen la forma <literal>swh:1:cnt:94a9ed024d3859793618152ea559a168bbcbb5e2</literal>: versión del esquema, tipo de objeto y huella del contenido. En abril de 2025, el SWHID se publicó como norma internacional, la ISO/IEC 18670 <biblioref linkend="bib-iso18670"/>.
@@ -728,7 +734,7 @@
 <section xml:id="cap-79.que-se-identifica">
   <title>Qué se identifica</title>
   <para>
-    En una <emphasis role="strong">revista</emphasis>, la identificación tiene tres niveles. El título de la publicación lleva un ISSN, y si la revista existe en más de un soporte, un ISSN-L que los agrupa (capítulo 1). Cada número se identifica por su volumen, su número y su fecha. Y cada artículo, la unidad que circula, se cita y se mide, lleva su propio DOI. La relación es estable: el ISSN acompaña a la revista durante toda su vida, y cada artículo nuevo suma un DOI bajo ese título.
+    En una <emphasis role="strong">revista</emphasis>, la identificación tiene tres niveles. El título de la publicación lleva un ISSN, y si la revista existe en más de un soporte, un ISSN-L que los agrupa (capítulo 1). Si la revista cambió de título y por eso recibió más de un ISSN a lo largo de su vida, la revisión de 2022 de la ISO 3297 prevé además el ISSN-H, que reúne esos títulos sucesivos bajo un solo identificador; el ISSN International Centre lo presentó en PIDfest 2026 <biblioref linkend="bib-iso3297c"/>, <biblioref linkend="bib-issn2026"/>. Cada número se identifica por su volumen, su número y su fecha. Y cada artículo, la unidad que circula, se cita y se mide, lleva su propio DOI. La relación es estable: el ISSN acompaña a la revista durante toda su vida, y cada artículo nuevo suma un DOI bajo ese título.
   </para>
   <para>
     En un <emphasis role="strong">libro</emphasis>, los niveles son otros. La edición y cada uno de sus formatos llevan un ISBN. El libro completo puede llevar un DOI, y cada capítulo puede llevar el suyo <biblioref linkend="bib-crossref2026a"/>. Lo que no tiene hoy un identificador normalizado es la obra, el texto con independencia de sus ediciones. Existió uno, el ISTC (International Standard Text Code), normalizado como ISO 21047, pero la norma se retiró porque su autoridad de registro dejó de operar y no se encontró quien la reemplazara <biblioref linkend="bib-asist2021"/>. El capítulo 9 vuelve sobre ese caso.
@@ -1534,13 +1540,13 @@
     La cuestión no es que los editores tengan que convertirse en bibliotecarios o en programadores. Es que la edición necesita recuperar una comprensión integral de la publicación como objeto de conocimiento. Esa comprensión no es nueva: Paul Otlet, a quien este libro encontró en su primer capítulo, ya pensaba el libro y el documento como objetos que había que producir, describir y organizar a la vez <biblioref linkend="bib-otlet1934"/>.
   </para>
   <para>
-    Una consecuencia se desprende con naturalidad: quizás la formación en edición debería incorporar contenidos de bibliotecología con la misma naturalidad con que incorpora la corrección, el diseño o la producción editorial.
+    Una consecuencia se desprende con naturalidad: los contenidos de bibliotecología, que en algunas carreras ya tienen una materia propia, deberían atravesar la formación en edición con la misma naturalidad con que la atraviesan la corrección, el diseño o la producción editorial.
   </para>
   <para>
-    Y queda una pregunta, que estas páginas no pretenden cerrar: ¿no será que la formación tradicional del editor quedó demasiado ligada a la producción del libro y todavía no terminó de incorporar la gestión de la publicación como unidad de información?
+    Y queda una pregunta, que estas páginas no pretenden cerrar: ¿no será que la formación tradicional del editor quedó demasiado ligada a la producción del libro y todavía no terminó de integrar en ella la gestión de la publicación como unidad de información?
   </para>
   <para>
-    Uno de los autores, Alberto Moyano, desarrolla esta reflexión en un artículo aparte.
+    Uno de los autores, Alberto Moyano, desarrolla esta reflexión en un artículo aparte <biblioref linkend="bib-moyano2026"/>.
   </para>
 </section>
 </preface><appendix xml:lang="es" xml:id="cap-83"><info>
@@ -1550,8 +1556,8 @@
   
   
   
-  <bibliomisc role="paginas">71-80</bibliomisc>
-  <bibliomisc role="numero-paginas">10</bibliomisc>
+  <bibliomisc role="paginas">71-81</bibliomisc>
+  <bibliomisc role="numero-paginas">11</bibliomisc>
 <bibliomisc role="seccion-libro">bm</bibliomisc><bibliomisc role="orden-seccion">20</bibliomisc><bibliomisc role="tipo-capitulo">apendice</bibliomisc></info>
 <para>
   Este anexo reúne en fichas breves los identificadores que aparecen en el libro, para consultarlos después de la lectura. Están agrupados por lo que identifican. Cada ficha indica qué identifica, qué forma tiene, quién lo administra, si tiene costo, en qué capítulo se trata y su <emphasis role="strong">estado</emphasis>:
@@ -1668,7 +1674,7 @@
       </listitem>
       <listitem>
         <para>
-          <emphasis role="strong">Norma:</emphasis> ISO 3297.
+          <emphasis role="strong">Norma:</emphasis> ISO 3297; la edición vigente es de 2022.
         </para>
       </listitem>
       <listitem>
@@ -1704,6 +1710,36 @@
       <listitem>
         <para>
           <emphasis role="strong">Capítulos:</emphasis> 1 y 6.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.issn-h">
+    <title>ISSN-H</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> la historia de una publicación seriada que cambió de título y recibió por eso varios ISSN; los reúne bajo un solo identificador.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Norma:</emphasis> ISO 3297:2022.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> la red del ISSN; lo presentó el ISSN International Centre en PIDfest 2026.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> emergente.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 6.
         </para>
       </listitem>
     </itemizedlist>
@@ -2004,6 +2040,41 @@
       </listitem>
     </itemizedlist>
   </section>
+  <section xml:id="cap-83.idref">
+    <title>IdRef</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> a personas, instituciones y congresos, y también materias, lugares y títulos, mediante los registros de autoridad del catálogo colectivo universitario francés (Sudoc).
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Forma:</emphasis> un identificador construido sobre el número del registro en el Sudoc, que se consulta en <literal>idref.fr</literal>.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> la Abes (Agence bibliographique de l’enseignement supérieur), Francia.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Vínculos:</emphasis> ORCID, ISNI, VIAF, Wikidata y los ARK de la BnF.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> consolidado.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 4.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
   <section xml:id="cap-83.ror-research-organization-registry">
     <title>ROR (Research Organization Registry)</title>
     <itemizedlist spacing="compact">
@@ -2123,6 +2194,44 @@
     </itemizedlist>
   </section>
 </section>
+<section xml:id="cap-83.premios-y-distinciones">
+  <title>Premios y distinciones</title>
+  <section xml:id="cap-83.orap-prize-id">
+    <title>ORAP-PRIZE-ID</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> premios y distinciones científicas registrados en el Open Registry for Awards and Prizes (ORAP).
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> la KFiD (Kommission für Forschungsinformationen in Deutschland). Lanzado en febrero de 2026.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Alcance:</emphasis> premios que reciben quienes investigan en Alemania; vinculados con Wikidata cuando es posible.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Costo:</emphasis> registro abierto.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> emergente.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 5.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+</section>
 <section xml:id="cap-83.datos-muestras-recursos-e-instrumentos">
   <title>Datos, muestras, recursos e instrumentos</title>
   <section xml:id="cap-83.doi-de-datacite">
@@ -2215,7 +2324,17 @@
     <itemizedlist spacing="compact">
       <listitem>
         <para>
-          <emphasis role="strong">Identifica:</emphasis> instrumentos de investigación.
+          <emphasis role="strong">Identifica:</emphasis> instrumentos de investigación. No es un identificador propio, sino un esquema de metadatos para los instrumentos que se registran con identificadores existentes.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> un grupo de trabajo de la Research Data Alliance (RDA).
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Versiones:</emphasis> 1.0, recomendación de la RDA de 2022; 1.1, presentada en PIDfest 2026 como versión próxima.
         </para>
       </listitem>
       <listitem>
@@ -2243,7 +2362,7 @@
       </listitem>
       <listitem>
         <para>
-          <emphasis role="strong">Administra:</emphasis> Australian Research Data Commons.
+          <emphasis role="strong">Administra:</emphasis> Australian Research Data Commons, con servicios nacionales en otros países.
         </para>
       </listitem>
       <listitem>
@@ -2253,7 +2372,7 @@
       </listitem>
       <listitem>
         <para>
-          <emphasis role="strong">Estado:</emphasis> consolidado.
+          <emphasis role="strong">Estado:</emphasis> consolidado en Australia; en expansión, con pilotos en Canadá y Estados Unidos.
         </para>
       </listitem>
       <listitem>
@@ -2562,7 +2681,7 @@
   
   
   
-  <bibliomisc role="paginas">81-84</bibliomisc>
+  <bibliomisc role="paginas">83-86</bibliomisc>
   <bibliomisc role="numero-paginas">4</bibliomisc>
 <bibliomisc role="seccion-libro">bm</bibliomisc><bibliomisc role="orden-seccion">30</bibliomisc><bibliomisc role="tipo-capitulo">apendice</bibliomisc></info>
 <para>
@@ -2777,7 +2896,7 @@
   
   
   
-  <bibliomisc role="paginas">85-86</bibliomisc>
+  <bibliomisc role="paginas">87-88</bibliomisc>
   <bibliomisc role="numero-paginas">2</bibliomisc>
 <bibliomisc role="seccion-libro">bm</bibliomisc><bibliomisc role="orden-seccion">31</bibliomisc><bibliomisc role="tipo-capitulo">apendice</bibliomisc></info>
 <para>
@@ -2920,7 +3039,7 @@
   
   
   
-  <bibliomisc role="paginas">87-88</bibliomisc>
+  <bibliomisc role="paginas">89-90</bibliomisc>
   <bibliomisc role="numero-paginas">2</bibliomisc>
 <bibliomisc role="seccion-libro">bm</bibliomisc><bibliomisc role="orden-seccion">32</bibliomisc><bibliomisc role="tipo-capitulo">apendice</bibliomisc></info>
 <para>
@@ -3058,13 +3177,19 @@
   
   
   
-  <bibliomisc role="paginas">89-92</bibliomisc>
+  <bibliomisc role="paginas">91-94</bibliomisc>
   <bibliomisc role="numero-paginas">4</bibliomisc>
 <bibliomisc role="seccion-libro">bm</bibliomisc><bibliomisc role="orden-seccion">40</bibliomisc><bibliomisc role="tipo-capitulo">glosario</bibliomisc></info>
 <para>
   Términos y siglas que se usan en el libro. Los identificadores particulares tienen su ficha en el anexo 1.
 </para>
 <glossdiv><title>A</title>
+<glossentry xml:id="cap-85.gl-abes-agence-bibliographique-de-l-enseignement-superieur">
+<glossterm>Abes (Agence bibliographique de l’enseignement supérieur)</glossterm>
+<glossdef><para>
+  Agencia pública francesa que administra el catálogo colectivo de las bibliotecas universitarias (Sudoc) y la plataforma de autoridades IdRef.
+</para></glossdef>
+</glossentry>
 <glossentry xml:id="cap-85.gl-abn-agencia-bibliografica-nacional">
 <glossterm>ABN (agencia bibliográfica nacional)</glossterm>
 <glossdef><para>
@@ -3186,6 +3311,14 @@
 </para></glossdef>
 </glossentry>
 </glossdiv>
+<glossdiv><title>K</title>
+<glossentry xml:id="cap-85.gl-kfid-kommission-fur-forschungsinformationen-in-deutschland">
+<glossterm>KFiD (Kommission für Forschungsinformationen in Deutschland)</glossterm>
+<glossdef><para>
+  Comisión alemana para la información sobre investigación. Mantiene el estándar de datos KDSF y el registro de premios ORAP.
+</para></glossdef>
+</glossentry>
+</glossdiv>
 <glossdiv><title>M</title>
 <glossentry xml:id="cap-85.gl-metadatos">
 <glossterm>Metadatos</glossterm>
@@ -3241,6 +3374,18 @@
 </glossentry>
 </glossdiv>
 <glossdiv><title>R</title>
+<glossentry xml:id="cap-85.gl-rda-research-data-alliance">
+<glossterm>RDA (Research Data Alliance)</glossterm>
+<glossdef><para>
+  Organización internacional que reúne a la comunidad de los datos de investigación en grupos de trabajo; sus resultados se publican como recomendaciones.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="cap-85.gl-registro-de-autoridad">
+<glossterm>Registro de autoridad</glossterm>
+<glossdef><para>
+  Registro de un catálogo que fija la forma normalizada del nombre de una persona, una institución, una materia o un título, y reúne sus variantes. El conjunto de esos registros es el archivo de autoridades.
+</para></glossdef>
+</glossentry>
 <glossentry xml:id="cap-85.gl-resolucion-multiple">
 <glossterm>Resolución múltiple</glossterm>
 <glossdef><para>
@@ -3287,8 +3432,34 @@
   <!-- ADVERTENCIA: citekey 'linneo1753' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'candolle1867' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'otlet1934' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'fernandezdezamora1986' no encontrado en el .bib -->
+    <biblioentry xml:id="bib-5246-MAURICE1979" pubwork="book">
+      <editor>
+        <personname>
+          <surname>Maurice Line</surname>
+        </personname>
+      </editor>
+      <editor>
+        <personname>
+          <surname>Joyce Line</surname>
+        </personname>
+      </editor>
+      <citetitle pubwork="book">National libraries</citetitle>
+      <publisher>
+        <publishername>Aslib</publishername>
+        <address><city>Londres</city></address>
+      </publisher>
+      <pubdate>1979</pubdate>
+    </biblioentry>
+  <!-- ADVERTENCIA: citekey 'orera1997' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'gonzalez2011' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'ifla2009' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'ifla1979' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'fuentesromero2017' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'iso2108' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'isbninternational2017' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'iso3297' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'iso3297b' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'pew2024' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'bernerslee2005' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'kahn1995' no encontrado en el .bib -->
@@ -3430,14 +3601,8 @@
   <!-- ADVERTENCIA: citekey 'barcelona2024' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'vukolov2021' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'vukolov2024' no encontrado en el .bib -->
-  <!-- ADVERTENCIA: citekey 'fernandezdezamora1986' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'line1979' no encontrado en el .bib -->
-  <!-- ADVERTENCIA: citekey 'orera1997' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'soriano2004' no encontrado en el .bib -->
-  <!-- ADVERTENCIA: citekey 'gonzalez2011' no encontrado en el .bib -->
-  <!-- ADVERTENCIA: citekey 'ifla2009' no encontrado en el .bib -->
-  <!-- ADVERTENCIA: citekey 'ifla1979' no encontrado en el .bib -->
-  <!-- ADVERTENCIA: citekey 'fuentesromero2017' no encontrado en el .bib -->
   <!-- ADVERTENCIA: citekey 'ifla1998' no encontrado en el .bib -->
     <biblioentry xml:id="bib-5221-CAL2025" pubwork="webpage">
       <author>

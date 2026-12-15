@@ -1,17 +1,23 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="back-matter/bm-40-GLOSARIO.md" sha256="60c08c3e4a0ce67605f60b6759f559af9364bf93bd30457068103e3daa2a0d18"?><glossary xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-85"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="back-matter/bm-40-GLOSARIO.md" sha256="2794774715a309953ef55816cc1981d47c187c1d60b3790aaba588446e9659de"?><glossary xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-85"><info>
   <title>Glosario</title>
   <bibliomisc role="idioma-capitulo">es</bibliomisc>
   <bibliomisc role="seccion-libro">bm</bibliomisc>
   <bibliomisc role="orden-seccion">40</bibliomisc>
   <bibliomisc role="tipo-capitulo">glosario</bibliomisc>
   <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
-  <bibliomisc role="paginas">89-92</bibliomisc>
+  <bibliomisc role="paginas">91-94</bibliomisc>
   <bibliomisc role="numero-paginas">4</bibliomisc>
 </info>
 <para>
   Términos y siglas que se usan en el libro. Los identificadores particulares tienen su ficha en el anexo 1.
 </para>
 <glossdiv><title>A</title>
+<glossentry xml:id="cap-85.gl-abes-agence-bibliographique-de-l-enseignement-superieur">
+<glossterm>Abes (Agence bibliographique de l’enseignement supérieur)</glossterm>
+<glossdef><para>
+  Agencia pública francesa que administra el catálogo colectivo de las bibliotecas universitarias (Sudoc) y la plataforma de autoridades IdRef.
+</para></glossdef>
+</glossentry>
 <glossentry xml:id="cap-85.gl-abn-agencia-bibliografica-nacional">
 <glossterm>ABN (agencia bibliográfica nacional)</glossterm>
 <glossdef><para>
@@ -133,6 +139,14 @@
 </para></glossdef>
 </glossentry>
 </glossdiv>
+<glossdiv><title>K</title>
+<glossentry xml:id="cap-85.gl-kfid-kommission-fur-forschungsinformationen-in-deutschland">
+<glossterm>KFiD (Kommission für Forschungsinformationen in Deutschland)</glossterm>
+<glossdef><para>
+  Comisión alemana para la información sobre investigación. Mantiene el estándar de datos KDSF y el registro de premios ORAP.
+</para></glossdef>
+</glossentry>
+</glossdiv>
 <glossdiv><title>M</title>
 <glossentry xml:id="cap-85.gl-metadatos">
 <glossterm>Metadatos</glossterm>
@@ -188,6 +202,18 @@
 </glossentry>
 </glossdiv>
 <glossdiv><title>R</title>
+<glossentry xml:id="cap-85.gl-rda-research-data-alliance">
+<glossterm>RDA (Research Data Alliance)</glossterm>
+<glossdef><para>
+  Organización internacional que reúne a la comunidad de los datos de investigación en grupos de trabajo; sus resultados se publican como recomendaciones.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="cap-85.gl-registro-de-autoridad">
+<glossterm>Registro de autoridad</glossterm>
+<glossdef><para>
+  Registro de un catálogo que fija la forma normalizada del nombre de una persona, una institución, una materia o un título, y reúne sus variantes. El conjunto de esos registros es el archivo de autoridades.
+</para></glossdef>
+</glossentry>
 <glossentry xml:id="cap-85.gl-resolucion-multiple">
 <glossterm>Resolución múltiple</glossterm>
 <glossdef><para>

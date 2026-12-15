@@ -16,8 +16,6 @@ Autores: Carlos Norberto Authier, Alberto Moyano, Sergio Santamarina y Andrey Vu
 - Acceso abierto. Sin límite de extensión.
 
 ## Esqueleto
-
-## Esqueleto
 Preliminares
 - fm-10-INTRODUCCION.md — Introducción, sin número.
 

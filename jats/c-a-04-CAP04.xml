@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-04-CAP04.md" sha256="c6f7e07ad3e923f6ced8270f6beea820b1ba2a109bfc35d1c0c83456c6b21b40"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-77"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-04-CAP04.md" sha256="0a4c43a0c87586f084f6f007d0413cfe795de0677dee3a97b34a8ae4f3d5e787"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-77"><info>
   <title>Las alternativas públicas: ARK, URN:NBN y las bibliotecas nacionales</title>
   <bibliomisc role="idioma-capitulo">es</bibliomisc>
   <bibliomisc role="seccion-libro">a</bibliomisc>
@@ -111,6 +111,9 @@
   </itemizedlist>
   <para>
     La BnF eligió ARK. La razón técnica es elocuente: un ARK puede resolverse en el propio servidor de la biblioteca, sin pasar por <literal>doi.org</literal> o <literal>handle.net</literal>. La BnF observó que esos puntos de resolución son tan frágiles como cualquier nombre de dominio, y que ninguno había demostrado ser tan duradero como <literal>bnf.fr</literal> <biblioref linkend="bib-bermes2006"/>. Hoy los ARK identifican los registros del Catálogo General y los documentos digitales de Gallica <biblioref linkend="bib-bnf2025"/>.
+  </para>
+  <para>
+    Francia ofrece también un ejemplo de cómo un archivo de autoridades bibliotecario puede convertirse en identificador persistente. La Agence bibliographique de l’enseignement supérieur (Abes), que administra el catálogo colectivo de las bibliotecas universitarias francesas, el Sudoc, mantiene IdRef, una plataforma de registros de autoridad para personas, instituciones, congresos, materias, lugares y títulos. Cada registro tiene un identificador estable construido sobre el número de su registro en el Sudoc, y está vinculado con ORCID, ISNI, VIAF y Wikidata y, en el plano nacional, con los ARK de la BnF <biblioref linkend="bib-abes2025"/>. En 2024, la propia Abes presentó IdRef como el caso de un archivo de autoridades que llegó a ser un identificador persistente de confianza, en Francia y fuera de ella, gracias a una red amplia de instituciones que contribuyen con registros y a un trabajo sostenido de curación de los datos <biblioref linkend="bib-abes2024"/>. La lección se suma a la del ARK: la persistencia no la da el formato del identificador, sino la institución y la comunidad que cuidan el registro.
   </para>
 </section>
 <section xml:id="cap-77.luxemburgo-persist.lu">

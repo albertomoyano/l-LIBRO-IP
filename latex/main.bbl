@@ -257,7 +257,47 @@
       \verb 10.1016/j.acalib.2006.04.004
       \endverb
     \endentry
+    \entry{5246-MAURICE1979}{book}{}
+      \name{editor}{2}{}{%
+        {{un=1,uniquepart=given,hash=d7e5662df2049d3c5c8acebb8ada7c52}{%
+           family={Line},
+           familyi={L\bibinitperiod},
+           given={Maurice},
+           giveni={M\bibinitperiod},
+           givenun=1}}%
+        {{un=1,uniquepart=given,hash=fd349ce4205221528a29263718941ef6}{%
+           family={Line},
+           familyi={L\bibinitperiod},
+           given={Joyce},
+           giveni={J\bibinitperiod},
+           givenun=1}}%
+      }
+      \list{location}{1}{%
+        {Londres}%
+      }
+      \list{publisher}{1}{%
+        {Aslib}%
+      }
+      \strng{namehash}{acb6a563dfaa6410b0a15e9700cf31ff}
+      \strng{fullhash}{acb6a563dfaa6410b0a15e9700cf31ff}
+      \strng{bibnamehash}{acb6a563dfaa6410b0a15e9700cf31ff}
+      \strng{editorbibnamehash}{acb6a563dfaa6410b0a15e9700cf31ff}
+      \strng{editornamehash}{acb6a563dfaa6410b0a15e9700cf31ff}
+      \strng{editorfullhash}{acb6a563dfaa6410b0a15e9700cf31ff}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{langid}{english}
+      \field{title}{National libraries}
+      \field{year}{1979}
+      \field{dateera}{ce}
+    \endentry
   \enddatalist
+  \missing{abes2024}
+  \missing{abes2025}
   \missing{aflia2025}
   \missing{africapidalliance2025}
   \missing{ardc2024}
@@ -270,10 +310,12 @@
   \missing{bengaluru2026}
   \missing{bermes2006}
   \missing{bernerslee2005}
+  \missing{biesenbender2026}
   \missing{bilder2020}
   \missing{bnf2025}
   \missing{bnl2020}
   \missing{bnmm2020}
+  \missing{both2026}
   \missing{c2pa2025}
   \missing{candolle1867}
   \missing{cenl2023}
@@ -313,20 +355,25 @@
   \missing{iso26324}
   \missing{iso3297}
   \missing{iso3297b}
+  \missing{iso3297c}
+  \missing{issn2026}
   \missing{juty2020}
   \missing{kahn1995}
+  \missing{kfid2026}
   \missing{klein2020}
   \missing{klein2022}
   \missing{knowledgeexchange2015}
+  \missing{krahl2022}
+  \missing{krahl2026}
   \missing{kunze2003}
   \missing{kunze2026}
   \missing{laakso2021}
   \missing{levine2012}
   \missing{libsense2023}
-  \missing{line1979}
   \missing{linneo1753}
   \missing{loc2026}
   \missing{lockss2026}
+  \missing{lyrasis2025}
   \missing{mallery1998}
   \missing{marques2025}
   \missing{matas2024}
@@ -334,7 +381,9 @@
   \missing{mitchell2019}
   \missing{mlcommons2023}
   \missing{mosterd2021}
+  \missing{moyano2026}
   \missing{ndl2025}
+  \missing{nievescastro2026}
   \missing{niso1996}
   \missing{niso2022}
   \missing{nla2025}

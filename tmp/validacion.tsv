@@ -1,6 +1,6 @@
 jats/c-libro-LIBRO-IP.xml	bien_formado	ok	bien formado
 jats/c-libro-LIBRO-IP.xml	vigencia	ok	vigente respecto de sus archivos fuente (18 archivo(s) fuente sin cambios)
 jats/c-libro-LIBRO-IP.xml	recursos	tenue	sin imágenes
-jats/c-libro-LIBRO-IP.xml	docbook	aviso	144 error(es) contra el RNG:
+jats/c-libro-LIBRO-IP.xml	docbook	aviso	155 error(es) contra el RNG:
 jats/c-libro-LIBRO-IP.xml	docbook	ok	cumple las reglas Schematron de DocBook
 jats/c-libro-LIBRO-IP.xml	proyecto	ok	cumple las reglas de gbpublisher
