@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="front-matter/fm-10-INTRODUCCION.md" sha256="f04811592a0f103edf7c6f01c2dc8220cd4e97f306182233066c1c2440a29826"?><?gb-fuente archivo="articulos/a-01-CAP01.md" sha256="6db38c6eeb6c43025a19318a73bde898ffcffa9e48f648fd16902f853dcb4a94"?><?gb-fuente archivo="articulos/a-02-CAP02.md" sha256="5fc2a481550b105175f4b0c3c20d3a3d05765b460cb6c9ac2fcd0850a42578c2"?><?gb-fuente archivo="articulos/a-03-CAP03.md" sha256="a77ff474697119395ecf4a4c112b834b432beb3e87ee4dd1ff4969ac8ea00814"?><?gb-fuente archivo="articulos/a-04-CAP04.md" sha256="0a4c43a0c87586f084f6f007d0413cfe795de0677dee3a97b34a8ae4f3d5e787"?><?gb-fuente archivo="articulos/a-05-CAP05.md" sha256="07bc22d056642add1f8daa6a7f4bac94ce8363583b2a222b433b07ddc44a6946"?><?gb-fuente archivo="articulos/a-06-CAP06.md" sha256="9dfa8471ba7bc8d2a7fdc79370850797dc0b0c7897c3ec3af1bdbad78468a36f"?><?gb-fuente archivo="articulos/a-07-CAP07.md" sha256="a9c1ea2bcd22876e6b4a18f9c737b56f4be4e2a95803bbd7bc4c05f5afb61ad9"?><?gb-fuente archivo="articulos/a-08-CAP08.md" sha256="b22134b590a9a46045b9ad9921eae970ec0507c1295234548a29f53b16e86080"?><?gb-fuente archivo="articulos/a-09-CAP09.md" sha256="738abf1df54fa8bdb328a904702d476ce3fcd78faee0bf58b141598ba5a07353"?><?gb-fuente archivo="articulos/a-10-CAP10.md" sha256="768a26f0db8517d29852935a705849e3fcee979376a4457a5ff08cadc42b4e7b"?><?gb-fuente archivo="back-matter/bm-10-EPILOGO.md" sha256="b9ea0737afed61342357eca8500f6c82a79b918fededbfbc5b7edbc70c83bebf"?><?gb-fuente archivo="back-matter/bm-15-POSDATA.md" sha256="ddf1d6c2716bfb25409981ded6d9389289fcdfc81db0ea81235542746ae8a453"?><?gb-fuente archivo="back-matter/bm-20-CATALOGO-DE-PID.md" sha256="b732ff7dd2f652f52bb556fb8dd11a41c335b120a0e30a51bb99e1cf9bea2433"?><?gb-fuente archivo="back-matter/bm-30-GUIA-FLUJO-EDITORIAL.md" sha256="7e690c83640728fd0c55ee03bc548844c717faa68adb24c658bd3b9d09b314b4"?><?gb-fuente archivo="back-matter/bm-31-GUIA-LIBROS.md" sha256="986aad6feb6560654528c09139b2198eb6816496e91af3690ea8feb9ecc03f36"?><?gb-fuente archivo="back-matter/bm-32-GUIA-REVISTAS.md" sha256="eecb0b337f1e42a6437a0d52ec11546dcac2a60958258409a63a63bd83151fcc"?><?gb-fuente archivo="back-matter/bm-40-GLOSARIO.md" sha256="2794774715a309953ef55816cc1981d47c187c1d60b3790aaba588446e9659de"?><book xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="front-matter/fm-10-INTRODUCCION.md" sha256="f04811592a0f103edf7c6f01c2dc8220cd4e97f306182233066c1c2440a29826"?><?gb-fuente archivo="articulos/a-01-CAP01.md" sha256="6db38c6eeb6c43025a19318a73bde898ffcffa9e48f648fd16902f853dcb4a94"?><?gb-fuente archivo="articulos/a-02-CAP02.md" sha256="5fc2a481550b105175f4b0c3c20d3a3d05765b460cb6c9ac2fcd0850a42578c2"?><?gb-fuente archivo="articulos/a-03-CAP03.md" sha256="a77ff474697119395ecf4a4c112b834b432beb3e87ee4dd1ff4969ac8ea00814"?><?gb-fuente archivo="articulos/a-04-CAP04.md" sha256="0a4c43a0c87586f084f6f007d0413cfe795de0677dee3a97b34a8ae4f3d5e787"?><?gb-fuente archivo="articulos/a-05-CAP05.md" sha256="07bc22d056642add1f8daa6a7f4bac94ce8363583b2a222b433b07ddc44a6946"?><?gb-fuente archivo="articulos/a-06-CAP06.md" sha256="9dfa8471ba7bc8d2a7fdc79370850797dc0b0c7897c3ec3af1bdbad78468a36f"?><?gb-fuente archivo="articulos/a-07-CAP07.md" sha256="2d79e49c514b42b665f868d8638bc42a70fdab1799199cbd436e4af3ef313175"?><?gb-fuente archivo="articulos/a-08-CAP08.md" sha256="b22134b590a9a46045b9ad9921eae970ec0507c1295234548a29f53b16e86080"?><?gb-fuente archivo="articulos/a-09-CAP09.md" sha256="1fffaf8971f545ce14d40069556ced7fbf1e579f63cd023f6b72f808fdcb7d7e"?><?gb-fuente archivo="articulos/a-10-CAP10.md" sha256="768a26f0db8517d29852935a705849e3fcee979376a4457a5ff08cadc42b4e7b"?><?gb-fuente archivo="back-matter/bm-10-EPILOGO.md" sha256="b9ea0737afed61342357eca8500f6c82a79b918fededbfbc5b7edbc70c83bebf"?><?gb-fuente archivo="back-matter/bm-15-POSDATA.md" sha256="cf54c955809f5558173902b52f464fd7985654841d81ad17178176fd0c3590dc"?><?gb-fuente archivo="back-matter/bm-20-CATALOGO-DE-PID.md" sha256="1bc1e9c5ea76662c6c214db94592c73b1bd289b32b65fe54591e761540b17c05"?><?gb-fuente archivo="back-matter/bm-30-GUIA-FLUJO-EDITORIAL.md" sha256="1888f1bf13c0ecff5d3146cf9a2452dc50892252ee6d04090fe4e624b3ad2cd3"?><?gb-fuente archivo="back-matter/bm-31-GUIA-LIBROS.md" sha256="986aad6feb6560654528c09139b2198eb6816496e91af3690ea8feb9ecc03f36"?><?gb-fuente archivo="back-matter/bm-32-GUIA-REVISTAS.md" sha256="eecb0b337f1e42a6437a0d52ec11546dcac2a60958258409a63a63bd83151fcc"?><?gb-fuente archivo="back-matter/bm-40-GLOSARIO.md" sha256="c11d6cb298628675ab0577877ab6d045874e4c141666c42b6f41520b9193ddfb"?><book xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es"><info>
   <title>El libro blanco de los identificadores persistentes</title>
   <author>
     <personname>
@@ -38,7 +38,7 @@
       <email>contacto@estudio2a.ar</email>
     </address>
   </publisher>
-  <bibliomisc role="numero-paginas">106</bibliomisc>
+  <bibliomisc role="numero-paginas">112</bibliomisc>
   <bibliomisc role="tipo-libro">monografia</bibliomisc>
   <bibliomisc role="estado-publicacion">en_preparacion</bibliomisc>
   <bibliomisc role="tipo-acceso">abierto</bibliomisc>
@@ -902,6 +902,9 @@
   <para>
     El contraste se ve en las decisiones nacionales. En enero de 2025, la Biblioteca y Archivos Nacionales de los Emiratos Árabes Unidos se incorporó a DataCite y creó un consorcio nacional de DOI <biblioref linkend="bib-nla2025"/>. Es una vía legítima, la de la adopción del estándar dominante, y muestra que la alternativa entre sistema propio e integración al ecosistema global es una decisión política, no solo técnica.
   </para>
+  <para>
+    Francia muestra que esa decisión también se discute en el Norte. En septiembre de 2025, el Collège des données de la recherche publicó unas recomendaciones para la adopción de identificadores persistentes en la educación superior y la investigación francesas, elaboradas por Véronique Stoll y Frédéric de Lamotte <biblioref linkend="bib-stoll2025"/>. Recomiendan los identificadores de uso internacional: DOI para publicaciones y datos, ORCID para las personas, ROR para las estructuras de investigación, SWHID para el software y RAiD para los proyectos. Entre sus cinco prioridades figura una que el lector de este capítulo reconocerá: garantizar la soberanía, la perennidad y la independencia de las infraestructuras de identificadores. Esa soberanía no se plantea como ruptura, sino como capacidad de gobierno dentro del ecosistema, en coherencia con la EOSC, las recomendaciones de la UNESCO sobre ciencia abierta y el pacto del G7 para la investigación. Un dato muestra hasta dónde llega esa integración: el proyecto nacional para asignar DOI a las tesis doctorales, que la Abes lleva adelante por encargo del ministerio y con fondos del plan nacional de ciencia abierta, eligió como agencia de registro a Crossref <biblioref linkend="bib-ccsd2026"/>. El país cuya biblioteca nacional eligió el ARK por independencia (capítulo 4) negocia su soberanía en el mismo ecosistema que las iniciativas de este capítulo, aunque desde una posición muy distinta.
+  </para>
 </section>
 <section xml:id="cap-80.lo-que-deja-esta-etapa">
   <title>Lo que deja esta etapa</title>
@@ -1123,8 +1126,8 @@
   
   
   
-  <bibliomisc role="paginas">53-58</bibliomisc>
-  <bibliomisc role="numero-paginas">6</bibliomisc>
+  <bibliomisc role="paginas">53-61</bibliomisc>
+  <bibliomisc role="numero-paginas">9</bibliomisc>
 <bibliomisc role="seccion-libro">a</bibliomisc><bibliomisc role="orden-seccion">09</bibliomisc><bibliomisc role="tipo-capitulo">capitulo</bibliomisc></info>
 <para>
   La historia contada hasta aquí podría leerse como una historia de progreso: cada etapa resolvió un problema de la anterior y el ecosistema se volvió cada vez más completo. Este capítulo corrige esa lectura. Reúne los límites técnicos de los identificadores persistentes, los riesgos a los que está expuesta su infraestructura y los fracasos que ya registra su historia. El objetivo no es desacreditar la identificación persistente, sino mostrar por qué la persistencia debe entenderse como una responsabilidad sostenida y no como una propiedad que se adquiere al registrar un código.
@@ -1168,6 +1171,30 @@
   </itemizedlist>
   <para>
     Cada una de esas condiciones depende de un trabajo distinto y, muchas veces, de instituciones distintas. Las críticas al DOI que reunió el capítulo 3 apuntaban justamente a esa cadena: el identificador es tan confiable como el eslabón más débil del mantenimiento <biblioref linkend="bib-touch2011"/>, <biblioref linkend="bib-klein2020"/>.
+  </para>
+</section>
+<section xml:id="cap-117.disponible-pero-alterado-la-integridad-del-registro">
+  <title>Disponible pero alterado: la integridad del registro</title>
+  <para>
+    La lista anterior mezcla dos tipos de riesgo que conviene distinguir: que el servicio deje de responder y que responda con datos equivocados. Los dos se hicieron visibles en Crossref en los últimos años.
+  </para>
+  <para>
+    El primero es la disponibilidad. El 17 de marzo de 2026, un pico de tráfico desestabilizó varios servidores del Handle System, que gobierna la DOI Foundation y opera CNRI; durante unas tres horas los DOI no resolvieron y los depósitos quedaron detenidos <biblioref linkend="bib-crossref2026b"/>. Es el mecanismo en niveles del capítulo 2 visto desde la falla: un problema en la capa de resolución arrastra a todo lo que se apoya en ella. A eso se suma una presión nueva, la de los robots que recorren la web para alimentar sistemas de inteligencia artificial. La API pública de Crossref recibe alrededor de mil millones de consultas por mes, el triple que cinco años atrás, y la organización tuvo que revisar sus límites de uso <biblioref linkend="bib-rittman2025"/>. El 17 de abril de 2026, el tráfico de robots, distribuido desde múltiples direcciones, dejó fuera de servicio su sitio web durante una hora <biblioref linkend="bib-crossref2026c"/>. Infraestructuras abiertas más pequeñas, como la OAPEN Library y el DOAJ, informaron caídas y lentitud por la misma causa <biblioref linkend="bib-oapen2025"/>, <biblioref linkend="bib-doaj2026"/>. No son ataques dirigidos, pero el efecto se les parece.
+  </para>
+  <para>
+    El segundo riesgo es más grave porque no se ve. Lonni Besançon, Guillaume Cabanac, Cyril Labbé y Alexander Magazinov llamaron <emphasis>sneaked references</emphasis>, referencias coladas, a las citas que se registran en los metadatos de un artículo al depositarlo y que no figuran en el artículo <biblioref linkend="bib-besancon2024"/>. En un estudio posterior, en el que participaron dos integrantes de Crossref, revisaron los <phrase role="cantidad" remap="num 4077">4077</phrase> DOI de una sola revista y encontraron más de <phrase role="cantidad" remap="num 80000">80 000</phrase> referencias de ese tipo en unos <phrase role="cantidad" remap="num 2780">2780</phrase> registros. Algunas llegaron a los recuentos de citas de plataformas como Dimensions y OpenAlex, y Crossref inició el proceso para revocar la membresía de la editorial <biblioref linkend="bib-besancon2025"/>. El servicio funcionaba con normalidad; lo alterado era el registro.
+  </para>
+  <para>
+    La preocupación ya circula en la industria. En un seminario de febrero de 2026 sobre las amenazas futuras a la integridad de la investigación, la consultora editorial Jayne Marks señaló como su mayor inquietud un ataque de las fábricas de artículos a la infraestructura compartida: <quote>What happens if paper mill companies hack into some of our core infrastructure?</quote><footnote><para>
+      <quote>¿Qué pasa si las fábricas de artículos logran entrar en parte
+      de nuestra infraestructura central?</quote>.
+    </para></footnote> Según la reseña del seminario, nombró expresamente a Crossref <biblioref linkend="bib-prophy2026"/>. En el mismo encuentro, Graham Kendall describió el ciclo que la inteligencia artificial puede cerrar: artículos generados a escala que se publican, se registran y después sirven para entrenar nuevos modelos.
+  </para>
+  <para>
+    Para quien edita, la consecuencia es directa: el depósito de metadatos es parte de la publicación, y las referencias que se depositan tienen que coincidir con las del texto. El flujo de producción más extendido no lo facilita. En la autoedición convencional, las correcciones se hacen sobre la maqueta, que pasa a ser el original de hecho, y todo lo demás se obtiene después: el EPUB y el HTML a partir de la maqueta o del PDF, y los metadatos y las referencias cargados otra vez a mano en el formulario de la agencia o en el sistema de gestión de la revista. Los ajustes hechos en los archivos de impresión no llegan a las otras versiones <biblioref linkend="bib-chicago2024"/>, y tener los mismos datos en dos lugares vuelve el flujo vulnerable a las inconsistencias <biblioref linkend="bib-bos2023"/>. Es un árbol que nace torcido: ningún control posterior lo endereza del todo.
+  </para>
+  <para>
+    La alternativa es invertir el orden. En un modelo de fuente única (<emphasis>single source publishing</emphasis>), la estructura se marca primero y cada salida se genera desde esa misma fuente: el PDF, el EPUB, el HTML, el XML en JATS o BITS y el depósito en la agencia de registro <biblioref linkend="bib-rech2012"/>. Las correcciones se hacen en la fuente y se propagan a todo lo demás. Las referencias del depósito no se cotejan con las del artículo: salen de los mismos datos, de modo que no pueden apartarse de ellas por accidente, y cualquier diferencia deliberada aparece al comparar el depósito con lo que la fuente produce. La fuente única no impide que una editorial deshonesta deposite otra cosa, pero hace que la integridad del registro empiece en la mesa de edición, por construcción y no por control.
   </para>
 </section>
 <section xml:id="cap-117.identificar-no-es-preservar">
@@ -1244,6 +1271,44 @@
     Un metarresolutor puede ocultar la fragmentación del ecosistema, pero no la resuelve. Tampoco garantiza que el objeto identificado siga existiendo ni que sus metadatos sean correctos.
   </para>
 </section>
+<section xml:id="cap-117.descentralizar-la-resolucion-una-propuesta-en-curso">
+  <title>Descentralizar la resolución: una propuesta en curso</title>
+  <para>
+    La pregunta de la sección sobre la verificación, si la resolución debe poder reproducirse o quedar en manos del operador, tiene una respuesta en desarrollo en la que participan autores de este libro. Conviene presentarla como lo que es: una propuesta en etapa conceptual y de prototipo, no un servicio disponible.
+  </para>
+  <para>
+    En PIDfest 2026, en Leiden, Sergio Santamarina y Jonas Söderberg presentaron el concepto de un identificador persistente descentralizado (DPID) que no depende de una autoridad central ni de una <emphasis>blockchain</emphasis> <biblioref linkend="bib-santamarina2026"/>. Retoma la línea de trabajo de Andrey Vukolov citada más arriba <biblioref linkend="bib-vukolov2021"/>, <biblioref linkend="bib-vukolov2024"/>. Combina cuatro piezas. Primero, una tabla de hash distribuida (DHT, por su sigla en inglés), en la que los participantes de la red se reparten el registro de qué identificador corresponde a qué datos. Segundo, firmas criptográficas, para que cualquiera pueda comprobar quién hizo cada registro y que no fue alterado. Tercero, un almacenamiento versionado con árboles de hash, como el que usa Git. Y cuarto, protocolos de mensajes entre los nodos. Varios proveedores guardan copias independientes, de modo que un identificador sigue resolviendo aunque uno de ellos desaparezca.
+  </para>
+  <para>
+    No hay que confundirla con otra propuesta de nombre casi idéntico. Los dPID que impulsa la comunidad de la llamada ciencia descentralizada se apoyan en IPFS, una red que localiza los archivos por la huella de su contenido, y anclan sus registros en una <emphasis>blockchain</emphasis> <biblioref linkend="bib-hill2024"/>, <biblioref linkend="bib-vukolov2024b"/>. La DPID presentada en PIDfest prescinde de la <emphasis>blockchain</emphasis>. Así se aparta también de dARK (capítulo 7), que descentraliza el registro precisamente con una <emphasis>blockchain</emphasis>.
+  </para>
+  <para>
+    La idea más novedosa de la propuesta son los <emphasis>realms</emphasis>: espacios de nombres que una entidad define y gobierna, con reglas propias sobre quién registra y cómo. Un mismo objeto puede pertenecer a varios <emphasis>realms</emphasis> a la vez, de modo que un identificador puede resolverse desde perspectivas distintas, por ejemplo la de una biblioteca, la de una editorial y la de una universidad, sin que ninguna sea el registro único y autoritativo. La confianza no la asigna una autoridad global: cada participante decide qué <emphasis>realms</emphasis> reconoce. La propuesta lo llama un modelo de confianza sin rangos.
+  </para>
+  <para>
+    En los términos del capítulo 8, la propuesta no suprime el gobierno de los registros: lo reparte. Y deja abiertas tres tensiones que este libro no puede dejar de señalar:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Verificar la entidad no es verificar el contenido.</emphasis> Un <emphasis>realm</emphasis> puede certificar quién registró un identificador y que lo hizo según sus reglas. No certifica que los metadatos sean exactos. Las referencias coladas de la sección anterior también las había depositado quien tenía derecho a hacerlo.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">La legitimidad de los propios <emphasis>realms</emphasis>.</emphasis> Si cada participante decide cuáles reconoce, alguien tendrá que decidir cuáles son aceptables para evaluar la investigación, acreditar instituciones o asignar financiamiento. Esa decisión es política, no técnica.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">El registro malicioso no desaparece.</emphasis> Exigir que una entidad pase por un <emphasis>realm</emphasis> encarece el registro fraudulento, pero no lo impide. La defensa sigue siendo institucional: auditoría, revocación y rendición de cuentas de quienes gobiernan cada <emphasis>realm</emphasis>.
+      </para>
+    </listitem>
+  </itemizedlist>
+  <para>
+    La descentralización puede reducir la dependencia de un solo operador y de una sola jurisdicción. No reemplaza a las instituciones: las multiplica, y con ellas la pregunta de quién responde por cada registro.
+  </para>
+</section>
 <section xml:id="cap-117.fracasos-rescates-y-migraciones">
   <title>Fracasos, rescates y migraciones</title>
   <para>
@@ -1291,7 +1356,7 @@
   
   
   
-  <bibliomisc role="paginas">59-64</bibliomisc>
+  <bibliomisc role="paginas">63-68</bibliomisc>
   <bibliomisc role="numero-paginas">6</bibliomisc>
 <bibliomisc role="seccion-libro">a</bibliomisc><bibliomisc role="orden-seccion">10</bibliomisc><bibliomisc role="tipo-capitulo">capitulo</bibliomisc></info>
 <para>
@@ -1449,7 +1514,7 @@
   
   
   
-  <bibliomisc role="paginas">65-68</bibliomisc>
+  <bibliomisc role="paginas">69-72</bibliomisc>
   <bibliomisc role="numero-paginas">4</bibliomisc>
 <bibliomisc role="seccion-libro">bm</bibliomisc><bibliomisc role="orden-seccion">10</bibliomisc><bibliomisc role="tipo-capitulo">epilogo</bibliomisc></info>
 <para>
@@ -1516,7 +1581,7 @@
   
   
   
-  <bibliomisc role="paginas">69-70</bibliomisc>
+  <bibliomisc role="paginas">73-74</bibliomisc>
   <bibliomisc role="numero-paginas">2</bibliomisc>
 <bibliomisc role="seccion-libro">bm</bibliomisc><bibliomisc role="orden-seccion">15</bibliomisc><bibliomisc role="tipo-capitulo">posfacio</bibliomisc></info>
 <para>
@@ -1525,10 +1590,10 @@
 <section xml:id="cap-119.tres-dimensiones-de-una-misma-publicacion">
   <title>Tres dimensiones de una misma publicación</title>
   <para>
-    El libro tradicional podía entenderse, fundamentalmente, como un objeto editorial: un texto elegido, corregido, diseñado, producido y puesto en circulación. La publicación digital, y en particular la académica, necesita entenderse también como un <emphasis role="strong">objeto bibliográfico</emphasis>, que debe ser descrito, identificado y registrado para que otros puedan encontrarlo y citarlo, y como un <emphasis role="strong">objeto informático</emphasis>, que circula por sistemas que lo leen, lo procesan, lo enlazan y lo resuelven.
+    El libro tradicional podía entenderse, fundamentalmente, como un objeto editorial: un texto elegido, corregido, diseñado, producido y puesto en circulación. La publicación digital, y en particular la académica, necesita entenderse también como un objeto bibliográfico, que debe ser descrito, identificado y registrado para que otros puedan encontrarlo y citarlo, y como un objeto informático, que circula por sistemas que lo leen, lo procesan, lo enlazan y lo resuelven.
   </para>
   <para>
-    Estas tres dimensiones no son sucesivas: no se edita primero, se cataloga después y se publica en línea al final. Se condicionan mutuamente. Los capítulos de este libro lo mostraron una y otra vez. Un identificador es a la vez una decisión editorial, un registro bibliográfico y una pieza de software. Un metadato mal cargado en la producción se convierte en un error de catalogación y en un enlace que no lleva a ninguna parte.
+    Estas tres dimensiones no son sucesivas: no se edita primero, se cataloga después y se publica en línea al final. Se condicionan mutuamente. Los capítulos de este libro lo mostraron una y otra vez. Un identificador es a la vez una decisión editorial, un registro bibliográfico y una pieza de software. Un metadato mal cargado en la producción se convierte en un error de catalogación y en un enlace que no lleva a ninguna parte. Por eso importa cada vez más producir desde una sola fuente, de la que salgan a la vez el texto que se lee, el registro que lo describe y el archivo que circula por los sistemas, en lugar de reconstruir los dos últimos a partir del primero.
   </para>
   <para>
     De ahí tres desencuentros posibles. Un editor que no comprende la dimensión bibliotecológica puede producir metadatos insuficientes o inconsistentes. Un bibliotecario que desconoce los procesos editoriales puede recibir información que ya perdió parte de su contexto de producción. Un informático que desconoce ambas disciplinas puede construir sistemas técnicamente correctos, pero conceptualmente inadecuados.
@@ -1546,7 +1611,7 @@
     Y queda una pregunta, que estas páginas no pretenden cerrar: ¿no será que la formación tradicional del editor quedó demasiado ligada a la producción del libro y todavía no terminó de integrar en ella la gestión de la publicación como unidad de información?
   </para>
   <para>
-    Uno de los autores, Alberto Moyano, desarrolla esta reflexión en un artículo aparte <biblioref linkend="bib-moyano2026"/>.
+    Uno de los autores, Alberto Moyano, desarrolla esta reflexión en un artículo aparte <biblioref linkend="bib-5247-MOYANO2026"/>.
   </para>
 </section>
 </preface><appendix xml:lang="es" xml:id="cap-83"><info>
@@ -1556,11 +1621,11 @@
   
   
   
-  <bibliomisc role="paginas">71-81</bibliomisc>
+  <bibliomisc role="paginas">75-85</bibliomisc>
   <bibliomisc role="numero-paginas">11</bibliomisc>
 <bibliomisc role="seccion-libro">bm</bibliomisc><bibliomisc role="orden-seccion">20</bibliomisc><bibliomisc role="tipo-capitulo">apendice</bibliomisc></info>
 <para>
-  Este anexo reúne en fichas breves los identificadores que aparecen en el libro, para consultarlos después de la lectura. Están agrupados por lo que identifican. Cada ficha indica qué identifica, qué forma tiene, quién lo administra, si tiene costo, en qué capítulo se trata y su <emphasis role="strong">estado</emphasis>:
+  Este anexo reúne en fichas breves los identificadores que aparecen en el libro, para consultarlos después de la lectura. Están agrupados por lo que identifican. Cada ficha indica qué identifica, qué forma tiene, quién lo administra, si tiene costo, en qué capítulo se trata y su estado:
 </para>
 <itemizedlist spacing="compact">
   <listitem>
@@ -2530,6 +2595,36 @@
       </listitem>
     </itemizedlist>
   </section>
+  <section xml:id="cap-83.dpid-identificador-persistente-descentralizado">
+    <title>DPID (identificador persistente descentralizado)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> objetos digitales, registrados en una tabla de hash distribuida (DHT) y firmados criptográficamente, sin autoridad central ni <emphasis>blockchain</emphasis>.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Rasgo distintivo:</emphasis> los <emphasis>realms</emphasis>, espacios de nombres con reglas propias desde los que un mismo identificador puede resolverse; cada participante decide en cuáles confía.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> no tiene administrador central. La propuesta la presentaron Sergio Santamarina y Jonas Söderberg en PIDfest 2026.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> emergente; en etapa conceptual y de prototipo.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 9.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
   <section xml:id="cap-83.pidslink">
     <title>PIDsLink</title>
     <itemizedlist spacing="compact">
@@ -2681,7 +2776,7 @@
   
   
   
-  <bibliomisc role="paginas">83-86</bibliomisc>
+  <bibliomisc role="paginas">87-90</bibliomisc>
   <bibliomisc role="numero-paginas">4</bibliomisc>
 <bibliomisc role="seccion-libro">bm</bibliomisc><bibliomisc role="orden-seccion">30</bibliomisc><bibliomisc role="tipo-capitulo">apendice</bibliomisc></info>
 <para>
@@ -2818,6 +2913,9 @@
   <para>
     Marcar los identificadores en sus elementos, y no solo como texto, permite que los sistemas de indexación los lean y que el PID Graph conecte la publicación con sus autores, sus instituciones y sus referencias. Los elementos propios de cada tipo de publicación se indican en las guías siguientes.
   </para>
+  <para>
+    El marcado rinde más cuando no es el último paso, sino el primero. Si el XML se obtiene al final, a partir de la maqueta o del PDF, hereda los errores de cada copia intermedia, y los metadatos del depósito terminan cargándose a mano por otra vía. Si, en cambio, el texto marcado es la fuente de la que salen el PDF, el EPUB, el HTML y el XML que se deposita, los identificadores, las afiliaciones y las referencias se escriben una sola vez y coinciden en todas las salidas. Las correcciones se hacen en esa fuente, nunca solo en la maqueta. Cuando el flujo no lo permite, hay que cotejar el depósito con el texto publicado, sobre todo las referencias (capítulo 9).
+  </para>
 </section>
 <section xml:id="cap-84.despues-de-publicar-mantener">
   <title>Después de publicar: mantener</title>
@@ -2874,6 +2972,16 @@
     </listitem>
     <listitem>
       <para>
+        El depósito de metadatos, con sus referencias, se genera desde la misma fuente que el texto publicado o se cotejó con él.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Las correcciones de pruebas se aplicaron en la fuente, no solo en la maqueta.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
         Los metadatos coinciden en todos los registros.
       </para>
     </listitem>
@@ -2896,7 +3004,7 @@
   
   
   
-  <bibliomisc role="paginas">87-88</bibliomisc>
+  <bibliomisc role="paginas">91-92</bibliomisc>
   <bibliomisc role="numero-paginas">2</bibliomisc>
 <bibliomisc role="seccion-libro">bm</bibliomisc><bibliomisc role="orden-seccion">31</bibliomisc><bibliomisc role="tipo-capitulo">apendice</bibliomisc></info>
 <para>
@@ -3039,7 +3147,7 @@
   
   
   
-  <bibliomisc role="paginas">89-90</bibliomisc>
+  <bibliomisc role="paginas">93-94</bibliomisc>
   <bibliomisc role="numero-paginas">2</bibliomisc>
 <bibliomisc role="seccion-libro">bm</bibliomisc><bibliomisc role="orden-seccion">32</bibliomisc><bibliomisc role="tipo-capitulo">apendice</bibliomisc></info>
 <para>
@@ -3177,8 +3285,8 @@
   
   
   
-  <bibliomisc role="paginas">91-94</bibliomisc>
-  <bibliomisc role="numero-paginas">4</bibliomisc>
+  <bibliomisc role="paginas">95-99</bibliomisc>
+  <bibliomisc role="numero-paginas">5</bibliomisc>
 <bibliomisc role="seccion-libro">bm</bibliomisc><bibliomisc role="orden-seccion">40</bibliomisc><bibliomisc role="tipo-capitulo">glosario</bibliomisc></info>
 <para>
   Términos y siglas que se usan en el libro. Los identificadores particulares tienen su ficha en el anexo 1.
@@ -3268,6 +3376,12 @@
   Dirección a la que lleva un identificador persistente en un momento dado. Se registra y se actualiza por separado de los metadatos.
 </para></glossdef>
 </glossentry>
+<glossentry xml:id="cap-85.gl-dht-tabla-de-hash-distribuida">
+<glossterm>DHT (tabla de hash distribuida)</glossterm>
+<glossdef><para>
+  Estructura de datos repartida entre los nodos de una red, en la que cada nodo guarda una parte de los registros y cualquiera puede encontrar un registro a partir de su clave, sin un servidor central.
+</para></glossdef>
+</glossentry>
 <glossentry xml:id="cap-85.gl-dona-foundation">
 <glossterm>DONA Foundation</glossterm>
 <glossdef><para>
@@ -3286,6 +3400,14 @@
 <glossterm>EOSC (European Open Science Cloud)</glossterm>
 <glossdef><para>
   Iniciativa europea para conectar infraestructuras de investigación abiertas.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>F</title>
+<glossentry xml:id="cap-85.gl-fuente-unica-single-source-publishing">
+<glossterm>Fuente única (<emphasis>single source publishing</emphasis>)</glossterm>
+<glossdef><para>
+  Modelo de producción en el que un solo archivo estructurado es el origen de todas las salidas de una publicación (impresa, digital, XML y metadatos para las agencias de registro). Las correcciones se hacen en la fuente y las salidas se vuelven a generar. Se opone al flujo en el que la maqueta pasa a ser el original y las demás versiones se derivan de ella.
 </para></glossdef>
 </glossentry>
 </glossdiv>
@@ -3378,6 +3500,12 @@
 <glossterm>RDA (Research Data Alliance)</glossterm>
 <glossdef><para>
   Organización internacional que reúne a la comunidad de los datos de investigación en grupos de trabajo; sus resultados se publican como recomendaciones.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="cap-85.gl-realm">
+<glossterm><emphasis>Realm</emphasis></glossterm>
+<glossdef><para>
+  En la propuesta DPID, espacio de nombres que una entidad define y gobierna con reglas propias. Un mismo objeto puede pertenecer a varios <emphasis>realms</emphasis>, y cada participante decide cuáles reconoce.
 </para></glossdef>
 </glossentry>
 <glossentry xml:id="cap-85.gl-registro-de-autoridad">
@@ -3661,4 +3789,35 @@
       <biblioid class="doi">10.1016/j.procs.2024.11.073</biblioid>
     </biblioentry>
   <!-- ADVERTENCIA: citekey 'bengaluru2026' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'crossref2026b' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'rittman2025' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'crossref2026c' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'oapen2025' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'doaj2026' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'besancon2024' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'besancon2025' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'prophy2026' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'chicago2024' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'bos2023' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'rech2012' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'lockss2026' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'laakso2021' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'santamarina2026' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'hill2024' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'vukolov2024b' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'asist2021' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'ror2023' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'ror2025b' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'datacite2026' no encontrado en el .bib -->
+    <biblioentry xml:id="bib-5247-MOYANO2026" pubwork="webpage">
+      <author>
+        <personname>
+          <surname>Moyano</surname>
+          <firstname>Alberto</firstname>
+        </personname>
+      </author>
+      <citetitle pubwork="webpage">La publicación como objeto de conocimiento: editar entre la edición, la bibliotecología y la informática</citetitle>
+      <pubdate>2026</pubdate>
+      <bibliosource><link xlink:href="https://estudio2a.ar/apuntes/44-formacion-editores-objeto-de-conocimiento/">https://estudio2a.ar/apuntes/44-formacion-editores-objeto-de-conocimiento/</link></bibliosource>
+    </biblioentry>
 </bibliography></book>

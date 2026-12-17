@@ -1,12 +1,12 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="back-matter/bm-40-GLOSARIO.md" sha256="2794774715a309953ef55816cc1981d47c187c1d60b3790aaba588446e9659de"?><glossary xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-85"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="back-matter/bm-40-GLOSARIO.md" sha256="c11d6cb298628675ab0577877ab6d045874e4c141666c42b6f41520b9193ddfb"?><glossary xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-85"><info>
   <title>Glosario</title>
   <bibliomisc role="idioma-capitulo">es</bibliomisc>
   <bibliomisc role="seccion-libro">bm</bibliomisc>
   <bibliomisc role="orden-seccion">40</bibliomisc>
   <bibliomisc role="tipo-capitulo">glosario</bibliomisc>
   <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
-  <bibliomisc role="paginas">91-94</bibliomisc>
-  <bibliomisc role="numero-paginas">4</bibliomisc>
+  <bibliomisc role="paginas">95-99</bibliomisc>
+  <bibliomisc role="numero-paginas">5</bibliomisc>
 </info>
 <para>
   Términos y siglas que se usan en el libro. Los identificadores particulares tienen su ficha en el anexo 1.
@@ -96,6 +96,12 @@
   Dirección a la que lleva un identificador persistente en un momento dado. Se registra y se actualiza por separado de los metadatos.
 </para></glossdef>
 </glossentry>
+<glossentry xml:id="cap-85.gl-dht-tabla-de-hash-distribuida">
+<glossterm>DHT (tabla de hash distribuida)</glossterm>
+<glossdef><para>
+  Estructura de datos repartida entre los nodos de una red, en la que cada nodo guarda una parte de los registros y cualquiera puede encontrar un registro a partir de su clave, sin un servidor central.
+</para></glossdef>
+</glossentry>
 <glossentry xml:id="cap-85.gl-dona-foundation">
 <glossterm>DONA Foundation</glossterm>
 <glossdef><para>
@@ -114,6 +120,14 @@
 <glossterm>EOSC (European Open Science Cloud)</glossterm>
 <glossdef><para>
   Iniciativa europea para conectar infraestructuras de investigación abiertas.
+</para></glossdef>
+</glossentry>
+</glossdiv>
+<glossdiv><title>F</title>
+<glossentry xml:id="cap-85.gl-fuente-unica-single-source-publishing">
+<glossterm>Fuente única (<emphasis>single source publishing</emphasis>)</glossterm>
+<glossdef><para>
+  Modelo de producción en el que un solo archivo estructurado es el origen de todas las salidas de una publicación (impresa, digital, XML y metadatos para las agencias de registro). Las correcciones se hacen en la fuente y las salidas se vuelven a generar. Se opone al flujo en el que la maqueta pasa a ser el original y las demás versiones se derivan de ella.
 </para></glossdef>
 </glossentry>
 </glossdiv>
@@ -206,6 +220,12 @@
 <glossterm>RDA (Research Data Alliance)</glossterm>
 <glossdef><para>
   Organización internacional que reúne a la comunidad de los datos de investigación en grupos de trabajo; sus resultados se publican como recomendaciones.
+</para></glossdef>
+</glossentry>
+<glossentry xml:id="cap-85.gl-realm">
+<glossterm><emphasis>Realm</emphasis></glossterm>
+<glossdef><para>
+  En la propuesta DPID, espacio de nombres que una entidad define y gobierna con reglas propias. Un mismo objeto puede pertenecer a varios <emphasis>realms</emphasis>, y cada participante decide cuáles reconoce.
 </para></glossdef>
 </glossentry>
 <glossentry xml:id="cap-85.gl-registro-de-autoridad">

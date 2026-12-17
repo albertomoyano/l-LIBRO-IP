@@ -43,6 +43,30 @@
     Cada una de esas condiciones depende de un trabajo distinto y, muchas veces, de instituciones distintas. Las críticas al DOI que reunió el capítulo 3 apuntaban justamente a esa cadena: el identificador es tan confiable como el eslabón más débil del mantenimiento <biblioref linkend="bib-touch2011"/>, <biblioref linkend="bib-klein2020"/>.
   </para>
 </section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="disponible-pero-alterado-la-integridad-del-registro">
+  <title>Disponible pero alterado: la integridad del registro</title>
+  <para>
+    La lista anterior mezcla dos tipos de riesgo que conviene distinguir: que el servicio deje de responder y que responda con datos equivocados. Los dos se hicieron visibles en Crossref en los últimos años.
+  </para>
+  <para>
+    El primero es la disponibilidad. El 17 de marzo de 2026, un pico de tráfico desestabilizó varios servidores del Handle System, que gobierna la DOI Foundation y opera CNRI; durante unas tres horas los DOI no resolvieron y los depósitos quedaron detenidos <biblioref linkend="bib-crossref2026b"/>. Es el mecanismo en niveles del capítulo 2 visto desde la falla: un problema en la capa de resolución arrastra a todo lo que se apoya en ella. A eso se suma una presión nueva, la de los robots que recorren la web para alimentar sistemas de inteligencia artificial. La API pública de Crossref recibe alrededor de mil millones de consultas por mes, el triple que cinco años atrás, y la organización tuvo que revisar sus límites de uso <biblioref linkend="bib-rittman2025"/>. El 17 de abril de 2026, el tráfico de robots, distribuido desde múltiples direcciones, dejó fuera de servicio su sitio web durante una hora <biblioref linkend="bib-crossref2026c"/>. Infraestructuras abiertas más pequeñas, como la OAPEN Library y el DOAJ, informaron caídas y lentitud por la misma causa <biblioref linkend="bib-oapen2025"/>, <biblioref linkend="bib-doaj2026"/>. No son ataques dirigidos, pero el efecto se les parece.
+  </para>
+  <para>
+    El segundo riesgo es más grave porque no se ve. Lonni Besançon, Guillaume Cabanac, Cyril Labbé y Alexander Magazinov llamaron <emphasis>sneaked references</emphasis>, referencias coladas, a las citas que se registran en los metadatos de un artículo al depositarlo y que no figuran en el artículo <biblioref linkend="bib-besancon2024"/>. En un estudio posterior, en el que participaron dos integrantes de Crossref, revisaron los <phrase role="cantidad" remap="num 4077">4077</phrase> DOI de una sola revista y encontraron más de <phrase role="cantidad" remap="num 80000">80 000</phrase> referencias de ese tipo en unos <phrase role="cantidad" remap="num 2780">2780</phrase> registros. Algunas llegaron a los recuentos de citas de plataformas como Dimensions y OpenAlex, y Crossref inició el proceso para revocar la membresía de la editorial <biblioref linkend="bib-besancon2025"/>. El servicio funcionaba con normalidad; lo alterado era el registro.
+  </para>
+  <para>
+    La preocupación ya circula en la industria. En un seminario de febrero de 2026 sobre las amenazas futuras a la integridad de la investigación, la consultora editorial Jayne Marks señaló como su mayor inquietud un ataque de las fábricas de artículos a la infraestructura compartida: <quote>What happens if paper mill companies hack into some of our core infrastructure?</quote><footnote><para>
+      <quote>¿Qué pasa si las fábricas de artículos logran entrar en parte
+      de nuestra infraestructura central?</quote>.
+    </para></footnote> Según la reseña del seminario, nombró expresamente a Crossref <biblioref linkend="bib-prophy2026"/>. En el mismo encuentro, Graham Kendall describió el ciclo que la inteligencia artificial puede cerrar: artículos generados a escala que se publican, se registran y después sirven para entrenar nuevos modelos.
+  </para>
+  <para>
+    Para quien edita, la consecuencia es directa: el depósito de metadatos es parte de la publicación, y las referencias que se depositan tienen que coincidir con las del texto. El flujo de producción más extendido no lo facilita. En la autoedición convencional, las correcciones se hacen sobre la maqueta, que pasa a ser el original de hecho, y todo lo demás se obtiene después: el EPUB y el HTML a partir de la maqueta o del PDF, y los metadatos y las referencias cargados otra vez a mano en el formulario de la agencia o en el sistema de gestión de la revista. Los ajustes hechos en los archivos de impresión no llegan a las otras versiones <biblioref linkend="bib-chicago2024"/>, y tener los mismos datos en dos lugares vuelve el flujo vulnerable a las inconsistencias <biblioref linkend="bib-bos2023"/>. Es un árbol que nace torcido: ningún control posterior lo endereza del todo.
+  </para>
+  <para>
+    La alternativa es invertir el orden. En un modelo de fuente única (<emphasis>single source publishing</emphasis>), la estructura se marca primero y cada salida se genera desde esa misma fuente: el PDF, el EPUB, el HTML, el XML en JATS o BITS y el depósito en la agencia de registro <biblioref linkend="bib-rech2012"/>. Las correcciones se hacen en la fuente y se propagan a todo lo demás. Las referencias del depósito no se cotejan con las del artículo: salen de los mismos datos, de modo que no pueden apartarse de ellas por accidente, y cualquier diferencia deliberada aparece al comparar el depósito con lo que la fuente produce. La fuente única no impide que una editorial deshonesta deposite otra cosa, pero hace que la integridad del registro empiece en la mesa de edición, por construcción y no por control.
+  </para>
+</section>
 <section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="identificar-no-es-preservar">
   <title>Identificar no es preservar</title>
   <para>
@@ -115,6 +139,44 @@
   </itemizedlist>
   <para>
     Un metarresolutor puede ocultar la fragmentación del ecosistema, pero no la resuelve. Tampoco garantiza que el objeto identificado siga existiendo ni que sus metadatos sean correctos.
+  </para>
+</section>
+<section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="descentralizar-la-resolución-una-propuesta-en-curso">
+  <title>Descentralizar la resolución: una propuesta en curso</title>
+  <para>
+    La pregunta de la sección sobre la verificación, si la resolución debe poder reproducirse o quedar en manos del operador, tiene una respuesta en desarrollo en la que participan autores de este libro. Conviene presentarla como lo que es: una propuesta en etapa conceptual y de prototipo, no un servicio disponible.
+  </para>
+  <para>
+    En PIDfest 2026, en Leiden, Sergio Santamarina y Jonas Söderberg presentaron el concepto de un identificador persistente descentralizado (DPID) que no depende de una autoridad central ni de una <emphasis>blockchain</emphasis> <biblioref linkend="bib-santamarina2026"/>. Retoma la línea de trabajo de Andrey Vukolov citada más arriba <biblioref linkend="bib-vukolov2021"/>, <biblioref linkend="bib-vukolov2024"/>. Combina cuatro piezas. Primero, una tabla de hash distribuida (DHT, por su sigla en inglés), en la que los participantes de la red se reparten el registro de qué identificador corresponde a qué datos. Segundo, firmas criptográficas, para que cualquiera pueda comprobar quién hizo cada registro y que no fue alterado. Tercero, un almacenamiento versionado con árboles de hash, como el que usa Git. Y cuarto, protocolos de mensajes entre los nodos. Varios proveedores guardan copias independientes, de modo que un identificador sigue resolviendo aunque uno de ellos desaparezca.
+  </para>
+  <para>
+    No hay que confundirla con otra propuesta de nombre casi idéntico. Los dPID que impulsa la comunidad de la llamada ciencia descentralizada se apoyan en IPFS, una red que localiza los archivos por la huella de su contenido, y anclan sus registros en una <emphasis>blockchain</emphasis> <biblioref linkend="bib-hill2024"/>, <biblioref linkend="bib-vukolov2024b"/>. La DPID presentada en PIDfest prescinde de la <emphasis>blockchain</emphasis>. Así se aparta también de dARK (capítulo 7), que descentraliza el registro precisamente con una <emphasis>blockchain</emphasis>.
+  </para>
+  <para>
+    La idea más novedosa de la propuesta son los <emphasis>realms</emphasis>: espacios de nombres que una entidad define y gobierna, con reglas propias sobre quién registra y cómo. Un mismo objeto puede pertenecer a varios <emphasis>realms</emphasis> a la vez, de modo que un identificador puede resolverse desde perspectivas distintas, por ejemplo la de una biblioteca, la de una editorial y la de una universidad, sin que ninguna sea el registro único y autoritativo. La confianza no la asigna una autoridad global: cada participante decide qué <emphasis>realms</emphasis> reconoce. La propuesta lo llama un modelo de confianza sin rangos.
+  </para>
+  <para>
+    En los términos del capítulo 8, la propuesta no suprime el gobierno de los registros: lo reparte. Y deja abiertas tres tensiones que este libro no puede dejar de señalar:
+  </para>
+  <itemizedlist spacing="compact">
+    <listitem>
+      <para>
+        <emphasis role="strong">Verificar la entidad no es verificar el contenido.</emphasis> Un <emphasis>realm</emphasis> puede certificar quién registró un identificador y que lo hizo según sus reglas. No certifica que los metadatos sean exactos. Las referencias coladas de la sección anterior también las había depositado quien tenía derecho a hacerlo.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">La legitimidad de los propios <emphasis>realms</emphasis>.</emphasis> Si cada participante decide cuáles reconoce, alguien tendrá que decidir cuáles son aceptables para evaluar la investigación, acreditar instituciones o asignar financiamiento. Esa decisión es política, no técnica.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        <emphasis role="strong">El registro malicioso no desaparece.</emphasis> Exigir que una entidad pase por un <emphasis>realm</emphasis> encarece el registro fraudulento, pero no lo impide. La defensa sigue siendo institucional: auditoría, revocación y rendición de cuentas de quienes gobiernan cada <emphasis>realm</emphasis>.
+      </para>
+    </listitem>
+  </itemizedlist>
+  <para>
+    La descentralización puede reducir la dependencia de un solo operador y de una sola jurisdicción. No reemplaza a las instituciones: las multiplica, y con ellas la pregunta de quién responde por cada registro.
   </para>
 </section>
 <section xmlns="http://docbook.org/ns/docbook" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="fracasos-rescates-y-migraciones">

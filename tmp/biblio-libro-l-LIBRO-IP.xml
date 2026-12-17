@@ -232,4 +232,35 @@
       <biblioid class="doi">10.1016/j.procs.2024.11.073</biblioid>
     </biblioentry>
   <!-- ADVERTENCIA: citekey 'bengaluru2026' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'crossref2026b' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'rittman2025' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'crossref2026c' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'oapen2025' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'doaj2026' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'besancon2024' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'besancon2025' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'prophy2026' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'chicago2024' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'bos2023' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'rech2012' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'lockss2026' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'laakso2021' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'santamarina2026' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'hill2024' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'vukolov2024b' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'asist2021' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'ror2023' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'ror2025b' no encontrado en el .bib -->
+  <!-- ADVERTENCIA: citekey 'datacite2026' no encontrado en el .bib -->
+    <biblioentry xml:id="bib-5247-MOYANO2026" pubwork="webpage">
+      <author>
+        <personname>
+          <surname>Moyano</surname>
+          <firstname>Alberto</firstname>
+        </personname>
+      </author>
+      <citetitle pubwork="webpage">La publicación como objeto de conocimiento: editar entre la edición, la bibliotecología y la informática</citetitle>
+      <pubdate>2026</pubdate>
+      <bibliosource><link xlink:href="https://estudio2a.ar/apuntes/44-formacion-editores-objeto-de-conocimiento/">https://estudio2a.ar/apuntes/44-formacion-editores-objeto-de-conocimiento/</link></bibliosource>
+    </biblioentry>
 </bibliography>

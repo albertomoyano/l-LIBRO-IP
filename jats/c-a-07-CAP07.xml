@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-07-CAP07.md" sha256="a9c1ea2bcd22876e6b4a18f9c737b56f4be4e2a95803bbd7bc4c05f5afb61ad9"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-80"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="articulos/a-07-CAP07.md" sha256="2d79e49c514b42b665f868d8638bc42a70fdab1799199cbd436e4af3ef313175"?><chapter xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-80"><info>
   <title>Gobernanza y geopolítica</title>
   <bibliomisc role="idioma-capitulo">es</bibliomisc>
   <bibliomisc role="seccion-libro">a</bibliomisc>
@@ -84,6 +84,9 @@
   </para>
   <para>
     El contraste se ve en las decisiones nacionales. En enero de 2025, la Biblioteca y Archivos Nacionales de los Emiratos Árabes Unidos se incorporó a DataCite y creó un consorcio nacional de DOI <biblioref linkend="bib-nla2025"/>. Es una vía legítima, la de la adopción del estándar dominante, y muestra que la alternativa entre sistema propio e integración al ecosistema global es una decisión política, no solo técnica.
+  </para>
+  <para>
+    Francia muestra que esa decisión también se discute en el Norte. En septiembre de 2025, el Collège des données de la recherche publicó unas recomendaciones para la adopción de identificadores persistentes en la educación superior y la investigación francesas, elaboradas por Véronique Stoll y Frédéric de Lamotte <biblioref linkend="bib-stoll2025"/>. Recomiendan los identificadores de uso internacional: DOI para publicaciones y datos, ORCID para las personas, ROR para las estructuras de investigación, SWHID para el software y RAiD para los proyectos. Entre sus cinco prioridades figura una que el lector de este capítulo reconocerá: garantizar la soberanía, la perennidad y la independencia de las infraestructuras de identificadores. Esa soberanía no se plantea como ruptura, sino como capacidad de gobierno dentro del ecosistema, en coherencia con la EOSC, las recomendaciones de la UNESCO sobre ciencia abierta y el pacto del G7 para la investigación. Un dato muestra hasta dónde llega esa integración: el proyecto nacional para asignar DOI a las tesis doctorales, que la Abes lleva adelante por encargo del ministerio y con fondos del plan nacional de ciencia abierta, eligió como agencia de registro a Crossref <biblioref linkend="bib-ccsd2026"/>. El país cuya biblioteca nacional eligió el ARK por independencia (capítulo 4) negocia su soberanía en el mismo ecosistema que las iniciativas de este capítulo, aunque desde una posición muy distinta.
   </para>
 </section>
 <section xml:id="cap-80.lo-que-deja-esta-etapa">

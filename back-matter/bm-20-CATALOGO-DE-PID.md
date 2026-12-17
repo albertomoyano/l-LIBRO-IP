@@ -1,4 +1,4 @@
-Este anexo reúne en fichas breves los identificadores que aparecen en el libro, para consultarlos después de la lectura. Están agrupados por lo que identifican. Cada ficha indica qué identifica, qué forma tiene, quién lo administra, si tiene costo, en qué capítulo se trata y su **estado**:
+Este anexo reúne en fichas breves los identificadores que aparecen en el libro, para consultarlos después de la lectura. Están agrupados por lo que identifican. Cada ficha indica qué identifica, qué forma tiene, quién lo administra, si tiene costo, en qué capítulo se trata y su estado:
 
 - **Consolidado**: tiene norma publicada o servicio en producción estable.
 - **En transición**: está cambiando de administración, de infraestructura o de función.
@@ -266,6 +266,14 @@ Los datos corresponden a la fecha de corte del libro, el 16 de noviembre de 2026
 - **Administra:** IBICT (Brasil), con apoyo de LA Referencia.
 - **Estado:** emergente; en producción desde 2024.
 - **Capítulo:** 7.
+
+### DPID (identificador persistente descentralizado)
+
+- **Identifica:** objetos digitales, registrados en una tabla de hash distribuida (DHT) y firmados criptográficamente, sin autoridad central ni *blockchain*.
+- **Rasgo distintivo:** los *realms*, espacios de nombres con reglas propias desde los que un mismo identificador puede resolverse; cada participante decide en cuáles confía.
+- **Administra:** no tiene administrador central. La propuesta la presentaron Sergio Santamarina y Jonas Söderberg en PIDfest 2026.
+- **Estado:** emergente; en etapa conceptual y de prototipo.
+- **Capítulo:** 9.
 
 ### PIDsLink
 

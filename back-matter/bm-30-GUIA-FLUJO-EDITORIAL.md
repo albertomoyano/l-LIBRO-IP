@@ -40,6 +40,8 @@ Si la producción pasa por XML, los identificadores tienen elementos propios. La
 
 Marcar los identificadores en sus elementos, y no solo como texto, permite que los sistemas de indexación los lean y que el PID Graph conecte la publicación con sus autores, sus instituciones y sus referencias. Los elementos propios de cada tipo de publicación se indican en las guías siguientes.
 
+El marcado rinde más cuando no es el último paso, sino el primero. Si el XML se obtiene al final, a partir de la maqueta o del PDF, hereda los errores de cada copia intermedia, y los metadatos del depósito terminan cargándose a mano por otra vía. Si, en cambio, el texto marcado es la fuente de la que salen el PDF, el EPUB, el HTML y el XML que se deposita, los identificadores, las afiliaciones y las referencias se escriben una sola vez y coinciden en todas las salidas. Las correcciones se hacen en esa fuente, nunca solo en la maqueta. Cuando el flujo no lo permite, hay que cotejar el depósito con el texto publicado, sobre todo las referencias (capítulo 9).
+
 ## Después de publicar: mantener
 
 - **Cada mudanza obliga a actualizar.** Un cambio de plataforma, de dominio o de sistema de gestión exige actualizar el destino de todos los identificadores asignados. Conviene planificarlo como parte de la migración.
@@ -54,6 +56,8 @@ Marcar los identificadores en sus elementos, y no solo como texto, permite que l
 - Las afiliaciones y los financiadores llevan su ROR.
 - Todos los identificadores de las referencias resuelven, llevan a la obra citada y no corresponden a obras retractadas.
 - Los identificadores están marcados en sus elementos en el XML.
+- El depósito de metadatos, con sus referencias, se genera desde la misma fuente que el texto publicado o se cotejó con él.
+- Las correcciones de pruebas se aplicaron en la fuente, no solo en la maqueta.
 - Los metadatos coinciden en todos los registros.
 - Hay un plan para actualizar los registros si cambia la plataforma.
 - Hay un acuerdo de preservación.

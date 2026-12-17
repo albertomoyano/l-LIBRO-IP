@@ -40,6 +40,9 @@ Depósito legal
 Destino
 :   Dirección a la que lleva un identificador persistente en un momento dado. Se registra y se actualiza por separado de los metadatos.
 
+DHT (tabla de hash distribuida)
+:   Estructura de datos repartida entre los nodos de una red, en la que cada nodo guarda una parte de los registros y cualquiera puede encontrar un registro a partir de su clave, sin un servidor central.
+
 DONA Foundation
 :   Fundación con sede en Ginebra que administra el registro global del Handle System.
 
@@ -48,6 +51,9 @@ Enlace roto
 
 EOSC (European Open Science Cloud)
 :   Iniciativa europea para conectar infraestructuras de investigación abiertas.
+
+Fuente única (*single source publishing*)
+:   Modelo de producción en el que un solo archivo estructurado es el origen de todas las salidas de una publicación (impresa, digital, XML y metadatos para las agencias de registro). Las correcciones se hacen en la fuente y las salidas se vuelven a generar. Se opone al flujo en el que la maqueta pasa a ser el original y las demás versiones se derivan de ella.
 
 Identificador persistente (PID)
 :   Cadena de caracteres que nombra de manera única y duradera un objeto, una persona o una organización, y permite encontrarlo a lo largo del tiempo aunque cambie su ubicación. La sigla, del inglés *persistent identifier*, es invariable en plural: «los PID».
@@ -87,6 +93,9 @@ Preservación digital
 
 RDA (Research Data Alliance)
 :   Organización internacional que reúne a la comunidad de los datos de investigación en grupos de trabajo; sus resultados se publican como recomendaciones.
+
+*Realm*
+:   En la propuesta DPID, espacio de nombres que una entidad define y gobierna con reglas propias. Un mismo objeto puede pertenecer a varios *realms*, y cada participante decide cuáles reconoce.
 
 Registro de autoridad
 :   Registro de un catálogo que fija la forma normalizada del nombre de una persona, una institución, una materia o un título, y reúne sus variantes. El conjunto de esos registros es el archivo de autoridades.

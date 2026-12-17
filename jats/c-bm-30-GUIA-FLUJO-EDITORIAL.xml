@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="back-matter/bm-30-GUIA-FLUJO-EDITORIAL.md" sha256="7e690c83640728fd0c55ee03bc548844c717faa68adb24c658bd3b9d09b314b4"?><appendix xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-84"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="back-matter/bm-30-GUIA-FLUJO-EDITORIAL.md" sha256="1888f1bf13c0ecff5d3146cf9a2452dc50892252ee6d04090fe4e624b3ad2cd3"?><appendix xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-84"><info>
   <title>Guía práctica para el flujo editorial</title>
   <bibliomisc role="idioma-capitulo">es</bibliomisc>
   <bibliomisc role="seccion-libro">bm</bibliomisc>
   <bibliomisc role="orden-seccion">30</bibliomisc>
   <bibliomisc role="tipo-capitulo">apendice</bibliomisc>
   <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
-  <bibliomisc role="paginas">83-86</bibliomisc>
+  <bibliomisc role="paginas">87-90</bibliomisc>
   <bibliomisc role="numero-paginas">4</bibliomisc>
 </info>
 <para>
@@ -142,6 +142,9 @@
   <para>
     Marcar los identificadores en sus elementos, y no solo como texto, permite que los sistemas de indexación los lean y que el PID Graph conecte la publicación con sus autores, sus instituciones y sus referencias. Los elementos propios de cada tipo de publicación se indican en las guías siguientes.
   </para>
+  <para>
+    El marcado rinde más cuando no es el último paso, sino el primero. Si el XML se obtiene al final, a partir de la maqueta o del PDF, hereda los errores de cada copia intermedia, y los metadatos del depósito terminan cargándose a mano por otra vía. Si, en cambio, el texto marcado es la fuente de la que salen el PDF, el EPUB, el HTML y el XML que se deposita, los identificadores, las afiliaciones y las referencias se escriben una sola vez y coinciden en todas las salidas. Las correcciones se hacen en esa fuente, nunca solo en la maqueta. Cuando el flujo no lo permite, hay que cotejar el depósito con el texto publicado, sobre todo las referencias (capítulo 9).
+  </para>
 </section>
 <section xml:id="cap-84.despues-de-publicar-mantener">
   <title>Después de publicar: mantener</title>
@@ -194,6 +197,16 @@
     <listitem>
       <para>
         Los identificadores están marcados en sus elementos en el XML.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        El depósito de metadatos, con sus referencias, se genera desde la misma fuente que el texto publicado o se cotejó con él.
+      </para>
+    </listitem>
+    <listitem>
+      <para>
+        Las correcciones de pruebas se aplicaron en la fuente, no solo en la maqueta.
       </para>
     </listitem>
     <listitem>

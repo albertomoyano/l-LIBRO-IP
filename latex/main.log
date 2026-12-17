@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.1.29)  15 DEC 2026 15:03
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.1.29)  17 DEC 2026 19:49
  restricted system commands enabled.
 **latex/main.tex
 (/home/alberto/00_Produccion/Authier/latex/main.tex
@@ -2247,6 +2247,20 @@ Package biblatex Warning: The following entry could not be found
 
 Package biblatex Warning: The following entry could not be found
 (biblatex)                in the database:
+(biblatex)                besancon2024
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
+(biblatex)                besancon2025
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
 (biblatex)                biesenbender2026
 (biblatex)                Please verify the spelling and rerun
 (biblatex)                LaTeX afterwards.
@@ -2282,6 +2296,13 @@ Package biblatex Warning: The following entry could not be found
 
 Package biblatex Warning: The following entry could not be found
 (biblatex)                in the database:
+(biblatex)                bos2023
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
 (biblatex)                both2026
 (biblatex)                Please verify the spelling and rerun
 (biblatex)                LaTeX afterwards.
@@ -2303,7 +2324,21 @@ Package biblatex Warning: The following entry could not be found
 
 Package biblatex Warning: The following entry could not be found
 (biblatex)                in the database:
+(biblatex)                ccsd2026
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
 (biblatex)                cenl2023
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
+(biblatex)                chicago2024
 (biblatex)                Please verify the spelling and rerun
 (biblatex)                LaTeX afterwards.
 
@@ -2325,6 +2360,20 @@ Package biblatex Warning: The following entry could not be found
 Package biblatex Warning: The following entry could not be found
 (biblatex)                in the database:
 (biblatex)                crossref2026a
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
+(biblatex)                crossref2026b
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
+(biblatex)                crossref2026c
 (biblatex)                Please verify the spelling and rerun
 (biblatex)                LaTeX afterwards.
 
@@ -2353,6 +2402,13 @@ Package biblatex Warning: The following entry could not be found
 Package biblatex Warning: The following entry could not be found
 (biblatex)                in the database:
 (biblatex)                doab2026
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
+(biblatex)                doaj2026
 (biblatex)                Please verify the spelling and rerun
 (biblatex)                LaTeX afterwards.
 
@@ -2430,6 +2486,13 @@ Package biblatex Warning: The following entry could not be found
 Package biblatex Warning: The following entry could not be found
 (biblatex)                in the database:
 (biblatex)                hakala2018
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
+(biblatex)                hill2024
 (biblatex)                Please verify the spelling and rerun
 (biblatex)                LaTeX afterwards.
 
@@ -2744,13 +2807,6 @@ Package biblatex Warning: The following entry could not be found
 
 Package biblatex Warning: The following entry could not be found
 (biblatex)                in the database:
-(biblatex)                moyano2026
-(biblatex)                Please verify the spelling and rerun
-(biblatex)                LaTeX afterwards.
-
-
-Package biblatex Warning: The following entry could not be found
-(biblatex)                in the database:
 (biblatex)                ndl2025
 (biblatex)                Please verify the spelling and rerun
 (biblatex)                LaTeX afterwards.
@@ -2807,6 +2863,13 @@ Package biblatex Warning: The following entry could not be found
 
 Package biblatex Warning: The following entry could not be found
 (biblatex)                in the database:
+(biblatex)                oapen2025
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
 (biblatex)                okune2023
 (biblatex)                Please verify the spelling and rerun
 (biblatex)                LaTeX afterwards.
@@ -2850,6 +2913,27 @@ Package biblatex Warning: The following entry could not be found
 Package biblatex Warning: The following entry could not be found
 (biblatex)                in the database:
 (biblatex)                pidinst2025
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
+(biblatex)                prophy2026
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
+(biblatex)                rech2012
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
+(biblatex)                rittman2025
 (biblatex)                Please verify the spelling and rerun
 (biblatex)                LaTeX afterwards.
 
@@ -2905,6 +2989,13 @@ Package biblatex Warning: The following entry could not be found
 
 Package biblatex Warning: The following entry could not be found
 (biblatex)                in the database:
+(biblatex)                santamarina2026
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
 (biblatex)                sayao2007
 (biblatex)                Please verify the spelling and rerun
 (biblatex)                LaTeX afterwards.
@@ -2941,6 +3032,13 @@ Package biblatex Warning: The following entry could not be found
 Package biblatex Warning: The following entry could not be found
 (biblatex)                in the database:
 (biblatex)                soriano2004
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
+(biblatex)                stoll2025
 (biblatex)                Please verify the spelling and rerun
 (biblatex)                LaTeX afterwards.
 
@@ -2990,6 +3088,13 @@ Package biblatex Warning: The following entry could not be found
 Package biblatex Warning: The following entry could not be found
 (biblatex)                in the database:
 (biblatex)                vukolov2024
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
+(biblatex)                vukolov2024b
 (biblatex)                Please verify the spelling and rerun
 (biblatex)                LaTeX afterwards.
 
@@ -3793,20 +3898,24 @@ LaTeX Warning: Citation 'datacite2025' on page 42 undefined on input line 58.
 
 LaTeX Warning: Citation 'nla2025' on page 42 undefined on input line 62.
 
-)
-LaTeX Info: Redefining \. on input line 113.
-LaTeX Info: Redefining \% on input line 113.
-LaTeX Info: Redefining \. on input line 113.
-LaTeX Info: Redefining \% on input line 113.
- [42]
+
+LaTeX Warning: Citation 'stoll2025' on page 42 undefined on input line 64.
+
+
+LaTeX Warning: Citation 'ccsd2026' on page 42 undefined on input line 64.
+
+LaTeX Info: Redefining \. on input line 65.
+LaTeX Info: Redefining \% on input line 65.
+LaTeX Info: Redefining \. on input line 65.
+LaTeX Info: Redefining \% on input line 65.
+[42])
 LaTeX Info: Redefining \. on input line 113.
 LaTeX Info: Redefining \% on input line 113.
 LaTeX Info: Redefining \. on input line 113.
 LaTeX Info: Redefining \% on input line 113.
  [43]
 \openout2 = c-a-08-CAP08.aux
- (/home/alberto/00_Produccion/Authier/latex/c-a-08-CAP08.tex
-[44
+ (/home/alberto/00_Produccion/Authier/latex/c-a-08-CAP08.tex [44
 
 
 
@@ -3904,148 +4013,226 @@ LaTeX Info: Redefining \. on input line 28.
 LaTeX Info: Redefining \% on input line 28.
 [53]
 
-LaTeX Warning: Citation 'lockss2026' on page 54 undefined on input line 29.
+LaTeX Warning: Citation 'crossref2026b' on page 54 undefined on input line 29.
 
 
-LaTeX Warning: Citation 'laakso2021' on page 54 undefined on input line 29.
+LaTeX Warning: Citation 'rittman2025' on page 54 undefined on input line 29.
 
 
-LaTeX Warning: Citation 'vukolov2021' on page 54 undefined on input line 36.
+LaTeX Warning: Citation 'crossref2026c' on page 54 undefined on input line 29.
 
 
-LaTeX Warning: Citation 'vukolov2024' on page 54 undefined on input line 38.
+LaTeX Warning: Citation 'oapen2025' on page 54 undefined on input line 29.
 
-LaTeX Info: Redefining \. on input line 41.
-LaTeX Info: Redefining \% on input line 41.
-LaTeX Info: Redefining \. on input line 41.
-LaTeX Info: Redefining \% on input line 41.
+
+LaTeX Warning: Citation 'doaj2026' on page 54 undefined on input line 29.
+
+
+LaTeX Warning: Citation 'besancon2024' on page 54 undefined on input line 31.
+
+
+LaTeX Warning: Citation 'besancon2025' on page 54 undefined on input line 31.
+
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `LibertinusMath' (encoding: TU).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/m/n' will be
+(Font)              scaled to size 9.43994pt on input line 33.
+LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/m/n' will be
+(Font)              scaled to size 8.25995pt on input line 33.
+LaTeX Font Info:    Font shape `TU/IBMPlexSansCondensed(0)/m/n' will be
+(Font)              scaled to size 6.86723pt on input line 33.
+
+LaTeX Warning: Citation 'prophy2026' on page 54 undefined on input line 34.
+
+LaTeX Info: Redefining \. on input line 35.
+LaTeX Info: Redefining \% on input line 35.
+LaTeX Info: Redefining \. on input line 35.
+LaTeX Info: Redefining \% on input line 35.
 [54]
-LaTeX Info: Redefining \. on input line 58.
-LaTeX Info: Redefining \% on input line 58.
-LaTeX Info: Redefining \. on input line 58.
-LaTeX Info: Redefining \% on input line 58.
- [55]
 
-LaTeX Warning: Citation 'juty2020' on page 56 undefined on input line 59.
+LaTeX Warning: Citation 'chicago2024' on page 55 undefined on input line 36.
 
 
-LaTeX Warning: Citation 'juty2020' on page 56 undefined on input line 61.
+LaTeX Warning: Citation 'bos2023' on page 55 undefined on input line 36.
 
-LaTeX Info: Redefining \. on input line 75.
-LaTeX Info: Redefining \% on input line 75.
-LaTeX Info: Redefining \. on input line 75.
-LaTeX Info: Redefining \% on input line 75.
+
+LaTeX Warning: Citation 'rech2012' on page 55 undefined on input line 38.
+
+
+LaTeX Warning: Citation 'lockss2026' on page 55 undefined on input line 45.
+
+
+LaTeX Warning: Citation 'laakso2021' on page 55 undefined on input line 45.
+
+LaTeX Info: Redefining \. on input line 46.
+LaTeX Info: Redefining \% on input line 46.
+LaTeX Info: Redefining \. on input line 46.
+LaTeX Info: Redefining \% on input line 46.
+[55]
+
+LaTeX Warning: Citation 'vukolov2021' on page 56 undefined on input line 52.
+
+
+LaTeX Warning: Citation 'vukolov2024' on page 56 undefined on input line 54.
+
+LaTeX Info: Redefining \. on input line 60.
+LaTeX Info: Redefining \% on input line 60.
+LaTeX Info: Redefining \. on input line 60.
+LaTeX Info: Redefining \% on input line 60.
 [56]
+LaTeX Info: Redefining \. on input line 74.
+LaTeX Info: Redefining \% on input line 74.
+LaTeX Info: Redefining \. on input line 74.
+LaTeX Info: Redefining \% on input line 74.
+ [57]
 
-LaTeX Warning: Citation 'asist2021' on page 57 undefined on input line 82.
-
-
-LaTeX Warning: Citation 'internetarchive2016' on page 57 undefined on input lin
-e 83.
-
-
-LaTeX Warning: Citation 'knowledgeexchange2015' on page 57 undefined on input l
-ine 84.
+LaTeX Warning: Citation 'juty2020' on page 58 undefined on input line 75.
 
 
-LaTeX Warning: Citation 'ror2023' on page 57 undefined on input line 87.
+LaTeX Warning: Citation 'juty2020' on page 58 undefined on input line 77.
+
+LaTeX Info: Redefining \. on input line 91.
+LaTeX Info: Redefining \% on input line 91.
+LaTeX Info: Redefining \. on input line 91.
+LaTeX Info: Redefining \% on input line 91.
+[58]
+
+LaTeX Warning: Citation 'santamarina2026' on page 59 undefined on input line 95
+.
 
 
-LaTeX Warning: Citation 'ror2025b' on page 57 undefined on input line 87.
+LaTeX Warning: Citation 'vukolov2021' on page 59 undefined on input line 95.
 
 
-LaTeX Warning: Citation 'datacite2026' on page 57 undefined on input line 87.
+LaTeX Warning: Citation 'vukolov2024' on page 59 undefined on input line 95.
 
-LaTeX Info: Redefining \. on input line 93.
-LaTeX Info: Redefining \% on input line 93.
-LaTeX Info: Redefining \. on input line 93.
-LaTeX Info: Redefining \% on input line 93.
-[57])
+
+LaTeX Warning: Citation 'hill2024' on page 59 undefined on input line 97.
+
+
+LaTeX Warning: Citation 'vukolov2024b' on page 59 undefined on input line 97.
+
+LaTeX Info: Redefining \. on input line 100.
+LaTeX Info: Redefining \% on input line 100.
+LaTeX Info: Redefining \. on input line 100.
+LaTeX Info: Redefining \% on input line 100.
+[59]
+LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/b/it' will be
+(Font)              scaled to size 11.79993pt on input line 106.
+
+
+LaTeX Warning: Citation 'asist2021' on page 60 undefined on input line 120.
+
 LaTeX Info: Redefining \. on input line 121.
 LaTeX Info: Redefining \% on input line 121.
 LaTeX Info: Redefining \. on input line 121.
 LaTeX Info: Redefining \% on input line 121.
- [58]
+[60]
+
+LaTeX Warning: Citation 'internetarchive2016' on page 61 undefined on input lin
+e 121.
+
+
+LaTeX Warning: Citation 'knowledgeexchange2015' on page 61 undefined on input l
+ine 122.
+
+
+LaTeX Warning: Citation 'ror2023' on page 61 undefined on input line 125.
+
+
+LaTeX Warning: Citation 'ror2025b' on page 61 undefined on input line 125.
+
+
+LaTeX Warning: Citation 'datacite2026' on page 61 undefined on input line 125.
+
+)
+LaTeX Info: Redefining \. on input line 121.
+LaTeX Info: Redefining \% on input line 121.
+LaTeX Info: Redefining \. on input line 121.
+LaTeX Info: Redefining \% on input line 121.
+ [61]
 \openout2 = c-a-10-CAP10.aux
- (/home/alberto/00_Produccion/Authier/latex/c-a-10-CAP10.tex
-Capítulo 10.
-Package biblatex Info: Resetting trackers on input line 2.
-
-LaTeX Warning: Citation 'soriano2004' on page 59 undefined on input line 12.
-
-
-LaTeX Warning: Citation 'fuentesromero2017' on page 59 undefined on input line 
-17.
-
-
-LaTeX Warning: Citation 'ifla1998' on page 59 undefined on input line 17.
-
-LaTeX Info: Redefining \. on input line 18.
-LaTeX Info: Redefining \% on input line 18.
-LaTeX Info: Redefining \. on input line 18.
-LaTeX Info: Redefining \% on input line 18.
-[59
+ (/home/alberto/00_Produccion/Authier/latex/c-a-10-CAP10.tex [62
 
 
 
 
 ]
+Capítulo 10.
+Package biblatex Info: Resetting trackers on input line 2.
 
-LaTeX Warning: Citation 'bnmm2020' on page 60 undefined on input line 26.
+LaTeX Warning: Citation 'soriano2004' on page 63 undefined on input line 12.
 
 
-LaTeX Warning: Citation 'bnmm2020' on page 60 undefined on input line 28.
+LaTeX Warning: Citation 'fuentesromero2017' on page 63 undefined on input line 
+17.
 
 
-LaTeX Warning: Citation 'authier2018' on page 60 undefined on input line 33.
+LaTeX Warning: Citation 'ifla1998' on page 63 undefined on input line 17.
+
+LaTeX Info: Redefining \. on input line 18.
+LaTeX Info: Redefining \% on input line 18.
+LaTeX Info: Redefining \. on input line 18.
+LaTeX Info: Redefining \% on input line 18.
+[63]
+
+LaTeX Warning: Citation 'bnmm2020' on page 64 undefined on input line 26.
+
+
+LaTeX Warning: Citation 'bnmm2020' on page 64 undefined on input line 28.
+
+
+LaTeX Warning: Citation 'authier2018' on page 64 undefined on input line 33.
 
 LaTeX Info: Redefining \. on input line 34.
 LaTeX Info: Redefining \% on input line 34.
 LaTeX Info: Redefining \. on input line 34.
 LaTeX Info: Redefining \% on input line 34.
-[60]
+[64]
 
-LaTeX Warning: Citation 'sabor1957' on page 61 undefined on input line 38.
-
-
-LaTeX Warning: Citation 'sabor1991' on page 61 undefined on input line 38.
+LaTeX Warning: Citation 'sabor1957' on page 65 undefined on input line 38.
 
 
-LaTeX Warning: Citation 'romanosdetiratel2004' on page 61 undefined on input li
+LaTeX Warning: Citation 'sabor1991' on page 65 undefined on input line 38.
+
+
+LaTeX Warning: Citation 'romanosdetiratel2004' on page 65 undefined on input li
 ne 38.
 
 
-LaTeX Warning: Citation 'ifla2021' on page 61 undefined on input line 43.
+LaTeX Warning: Citation 'ifla2021' on page 65 undefined on input line 43.
 
 LaTeX Info: Redefining \. on input line 48.
 LaTeX Info: Redefining \% on input line 48.
 LaTeX Info: Redefining \. on input line 48.
 LaTeX Info: Redefining \% on input line 48.
-[61]
+[65]
 
-LaTeX Warning: Citation 'ardc2024' on page 62 undefined on input line 54.
-
-
-LaTeX Warning: Citation 'hakala2018' on page 62 undefined on input line 65.
+LaTeX Warning: Citation 'ardc2024' on page 66 undefined on input line 54.
 
 
-LaTeX Warning: Citation 'czidlo2025' on page 62 undefined on input line 69.
+LaTeX Warning: Citation 'hakala2018' on page 66 undefined on input line 65.
+
+
+LaTeX Warning: Citation 'czidlo2025' on page 66 undefined on input line 69.
 
 LaTeX Info: Redefining \. on input line 75.
 LaTeX Info: Redefining \% on input line 75.
 LaTeX Info: Redefining \. on input line 75.
 LaTeX Info: Redefining \% on input line 75.
-[62]
+[66]
 LaTeX Info: Redefining \. on input line 94.
 LaTeX Info: Redefining \% on input line 94.
 LaTeX Info: Redefining \. on input line 94.
 LaTeX Info: Redefining \% on input line 94.
- [63])
+ [67])
 LaTeX Info: Redefining \. on input line 125.
 LaTeX Info: Redefining \% on input line 125.
 LaTeX Info: Redefining \. on input line 125.
 LaTeX Info: Redefining \% on input line 125.
- [64]
+ [68]
 \openout2 = c-bm-10-EPILOGO.aux
  (/home/alberto/00_Produccion/Authier/latex/c-bm-10-EPILOGO.tex
 Package biblatex Info: Resetting trackers on input line 2.
@@ -4054,50 +4241,6 @@ LaTeX Info: Redefining \% on input line 18.
 LaTeX Info: Redefining \. on input line 18.
 LaTeX Info: Redefining \% on input line 18.
 
-[65
-
-
-
-
-]
-
-LaTeX Warning: Citation 'bengaluru2026' on page 66 undefined on input line 21.
-
-LaTeX Info: Redefining \. on input line 31.
-LaTeX Info: Redefining \% on input line 31.
-LaTeX Info: Redefining \. on input line 31.
-LaTeX Info: Redefining \% on input line 31.
-[66]
-
-LaTeX Warning: Citation 'vidal2026' on page 67 undefined on input line 35.
-
-
-LaTeX Warning: Citation 'c2pa2025' on page 67 undefined on input line 35.
-
-
-LaTeX Warning: Citation 'bengaluru2026' on page 67 undefined on input line 35.
-
-LaTeX Info: Redefining \. on input line 44.
-LaTeX Info: Redefining \% on input line 44.
-LaTeX Info: Redefining \. on input line 44.
-LaTeX Info: Redefining \% on input line 44.
-[67])
-LaTeX Info: Redefining \. on input line 130.
-LaTeX Info: Redefining \% on input line 130.
-LaTeX Info: Redefining \. on input line 130.
-LaTeX Info: Redefining \% on input line 130.
- [68]
-\openout2 = c-bm-15-POSDATA.aux
- (/home/alberto/00_Produccion/Authier/latex/c-bm-15-POSDATA.tex
-Package biblatex Info: Resetting trackers on input line 2.
-
-
-LaTeX Warning: Citation 'otlet1934' on page 69 undefined on input line 19.
-
-LaTeX Info: Redefining \. on input line 20.
-LaTeX Info: Redefining \% on input line 20.
-LaTeX Info: Redefining \. on input line 20.
-LaTeX Info: Redefining \% on input line 20.
 [69
 
 
@@ -4105,23 +4248,64 @@ LaTeX Info: Redefining \% on input line 20.
 
 ]
 
-LaTeX Warning: Citation 'moyano2026' on page 70 undefined on input line 25.
+LaTeX Warning: Citation 'bengaluru2026' on page 70 undefined on input line 21.
 
-)
+LaTeX Info: Redefining \. on input line 31.
+LaTeX Info: Redefining \% on input line 31.
+LaTeX Info: Redefining \. on input line 31.
+LaTeX Info: Redefining \% on input line 31.
+[70]
+
+LaTeX Warning: Citation 'vidal2026' on page 71 undefined on input line 35.
+
+
+LaTeX Warning: Citation 'c2pa2025' on page 71 undefined on input line 35.
+
+
+LaTeX Warning: Citation 'bengaluru2026' on page 71 undefined on input line 35.
+
+LaTeX Info: Redefining \. on input line 44.
+LaTeX Info: Redefining \% on input line 44.
+LaTeX Info: Redefining \. on input line 44.
+LaTeX Info: Redefining \% on input line 44.
+[71])
+LaTeX Info: Redefining \. on input line 130.
+LaTeX Info: Redefining \% on input line 130.
+LaTeX Info: Redefining \. on input line 130.
+LaTeX Info: Redefining \% on input line 130.
+ [72]
+\openout2 = c-bm-15-POSDATA.aux
+ (/home/alberto/00_Produccion/Authier/latex/c-bm-15-POSDATA.tex
+Package biblatex Info: Resetting trackers on input line 2.
+
+
+LaTeX Warning: Citation 'otlet1934' on page 73 undefined on input line 19.
+
+LaTeX Info: Redefining \. on input line 20.
+LaTeX Info: Redefining \% on input line 20.
+LaTeX Info: Redefining \. on input line 20.
+LaTeX Info: Redefining \% on input line 20.
+[73
+
+
+
+
+])
 LaTeX Info: Redefining \. on input line 135.
 LaTeX Info: Redefining \% on input line 135.
 LaTeX Info: Redefining \. on input line 135.
 LaTeX Info: Redefining \% on input line 135.
- [70]
+ [74]
 \openout2 = c-bm-20-CATALOGO-DE-PID.aux
- (/home/alberto/00_Produccion/Authier/latex/c-bm-20-CATALOGO-DE-PID.tex
+
+(/home/alberto/00_Produccion/Authier/latex/c-bm-20-CATALOGO-DE-PID.tex
 Apéndice A.
 Package biblatex Info: Resetting trackers on input line 2.
 LaTeX Info: Redefining \. on input line 39.
 LaTeX Info: Redefining \% on input line 39.
 LaTeX Info: Redefining \. on input line 39.
 LaTeX Info: Redefining \% on input line 39.
-[71
+[75
 
 
 
@@ -4131,56 +4315,56 @@ LaTeX Info: Redefining \. on input line 79.
 LaTeX Info: Redefining \% on input line 79.
 LaTeX Info: Redefining \. on input line 79.
 LaTeX Info: Redefining \% on input line 79.
- [72]
-LaTeX Info: Redefining \. on input line 129.
-LaTeX Info: Redefining \% on input line 129.
-LaTeX Info: Redefining \. on input line 129.
-LaTeX Info: Redefining \% on input line 129.
- [73]
-LaTeX Info: Redefining \. on input line 169.
-LaTeX Info: Redefining \% on input line 169.
-LaTeX Info: Redefining \. on input line 169.
-LaTeX Info: Redefining \% on input line 169.
- [74]
-LaTeX Info: Redefining \. on input line 218.
-LaTeX Info: Redefining \% on input line 218.
-LaTeX Info: Redefining \. on input line 218.
-LaTeX Info: Redefining \% on input line 218.
- [75]
-LaTeX Info: Redefining \. on input line 271.
-LaTeX Info: Redefining \% on input line 271.
-LaTeX Info: Redefining \. on input line 271.
-LaTeX Info: Redefining \% on input line 271.
  [76]
-LaTeX Info: Redefining \. on input line 311.
-LaTeX Info: Redefining \% on input line 311.
-LaTeX Info: Redefining \. on input line 311.
-LaTeX Info: Redefining \% on input line 311.
+LaTeX Info: Redefining \. on input line 129.
+LaTeX Info: Redefining \% on input line 129.
+LaTeX Info: Redefining \. on input line 129.
+LaTeX Info: Redefining \% on input line 129.
  [77]
-LaTeX Info: Redefining \. on input line 361.
-LaTeX Info: Redefining \% on input line 361.
-LaTeX Info: Redefining \. on input line 361.
-LaTeX Info: Redefining \% on input line 361.
+LaTeX Info: Redefining \. on input line 169.
+LaTeX Info: Redefining \% on input line 169.
+LaTeX Info: Redefining \. on input line 169.
+LaTeX Info: Redefining \% on input line 169.
  [78]
-LaTeX Info: Redefining \. on input line 411.
-LaTeX Info: Redefining \% on input line 411.
-LaTeX Info: Redefining \. on input line 411.
-LaTeX Info: Redefining \% on input line 411.
+LaTeX Info: Redefining \. on input line 218.
+LaTeX Info: Redefining \% on input line 218.
+LaTeX Info: Redefining \. on input line 218.
+LaTeX Info: Redefining \% on input line 218.
  [79]
-LaTeX Info: Redefining \. on input line 459.
-LaTeX Info: Redefining \% on input line 459.
-LaTeX Info: Redefining \. on input line 459.
-LaTeX Info: Redefining \% on input line 459.
- [80])
-LaTeX Info: Redefining \. on input line 144.
-LaTeX Info: Redefining \% on input line 144.
-LaTeX Info: Redefining \. on input line 144.
-LaTeX Info: Redefining \% on input line 144.
+LaTeX Info: Redefining \. on input line 271.
+LaTeX Info: Redefining \% on input line 271.
+LaTeX Info: Redefining \. on input line 271.
+LaTeX Info: Redefining \% on input line 271.
+ [80]
+LaTeX Info: Redefining \. on input line 311.
+LaTeX Info: Redefining \% on input line 311.
+LaTeX Info: Redefining \. on input line 311.
+LaTeX Info: Redefining \% on input line 311.
  [81]
+LaTeX Info: Redefining \. on input line 361.
+LaTeX Info: Redefining \% on input line 361.
+LaTeX Info: Redefining \. on input line 361.
+LaTeX Info: Redefining \% on input line 361.
+ [82]
+LaTeX Info: Redefining \. on input line 411.
+LaTeX Info: Redefining \% on input line 411.
+LaTeX Info: Redefining \. on input line 411.
+LaTeX Info: Redefining \% on input line 411.
+ [83]
+LaTeX Info: Redefining \. on input line 456.
+LaTeX Info: Redefining \% on input line 456.
+LaTeX Info: Redefining \. on input line 456.
+LaTeX Info: Redefining \% on input line 456.
+ [84])
+LaTeX Info: Redefining \. on input line 144.
+LaTeX Info: Redefining \% on input line 144.
+LaTeX Info: Redefining \. on input line 144.
+LaTeX Info: Redefining \% on input line 144.
+ [85]
 \openout2 = c-bm-30-GUIA-FLUJO-EDITORIAL.aux
 
 (/home/alberto/00_Produccion/Authier/latex/c-bm-30-GUIA-FLUJO-EDITORIAL.tex
-[82
+[86
 
 
 
@@ -4192,22 +4376,22 @@ LaTeX Info: Redefining \. on input line 28.
 LaTeX Info: Redefining \% on input line 28.
 LaTeX Info: Redefining \. on input line 28.
 LaTeX Info: Redefining \% on input line 28.
-[83]
+[87]
 LaTeX Info: Redefining \. on input line 53.
 LaTeX Info: Redefining \% on input line 53.
 LaTeX Info: Redefining \. on input line 53.
 LaTeX Info: Redefining \% on input line 53.
- [84]
-LaTeX Info: Redefining \. on input line 84.
-LaTeX Info: Redefining \% on input line 84.
-LaTeX Info: Redefining \. on input line 84.
-LaTeX Info: Redefining \% on input line 84.
- [85])
+ [88]
+LaTeX Info: Redefining \. on input line 74.
+LaTeX Info: Redefining \% on input line 74.
+LaTeX Info: Redefining \. on input line 74.
+LaTeX Info: Redefining \% on input line 74.
+ [89])
 LaTeX Info: Redefining \. on input line 148.
 LaTeX Info: Redefining \% on input line 148.
 LaTeX Info: Redefining \. on input line 148.
 LaTeX Info: Redefining \% on input line 148.
- [86]
+ [90]
 \openout2 = c-bm-31-GUIA-LIBROS.aux
 
 (/home/alberto/00_Produccion/Authier/latex/c-bm-31-GUIA-LIBROS.tex
@@ -4217,7 +4401,7 @@ LaTeX Info: Redefining \. on input line 34.
 LaTeX Info: Redefining \% on input line 34.
 LaTeX Info: Redefining \. on input line 34.
 LaTeX Info: Redefining \% on input line 34.
-[87
+[91
 
 
 
@@ -4227,7 +4411,7 @@ LaTeX Info: Redefining \. on input line 152.
 LaTeX Info: Redefining \% on input line 152.
 LaTeX Info: Redefining \. on input line 152.
 LaTeX Info: Redefining \% on input line 152.
- [88]
+ [92]
 \openout2 = c-bm-32-GUIA-REVISTAS.aux
  (/home/alberto/00_Produccion/Authier/latex/c-bm-32-GUIA-REVISTAS.tex
 Apéndice D.
@@ -4236,7 +4420,7 @@ LaTeX Info: Redefining \. on input line 34.
 LaTeX Info: Redefining \% on input line 34.
 LaTeX Info: Redefining \. on input line 34.
 LaTeX Info: Redefining \% on input line 34.
-[89
+[93
 
 
 
@@ -4246,7 +4430,7 @@ LaTeX Info: Redefining \. on input line 156.
 LaTeX Info: Redefining \% on input line 156.
 LaTeX Info: Redefining \. on input line 156.
 LaTeX Info: Redefining \% on input line 156.
- [90]
+ [94]
 \openout2 = c-bm-40-GLOSARIO.aux
  (/home/alberto/00_Produccion/Authier/latex/c-bm-40-GLOSARIO.tex
 Package biblatex Info: Resetting trackers on input line 2.
@@ -4259,28 +4443,37 @@ LaTeX Info: Redefining \% on input line 34.
 LaTeX Info: Redefining \. on input line 34.
 LaTeX Info: Redefining \% on input line 34.
 
-[91
+[95
 
 
 
 
 
 ]
-LaTeX Info: Redefining \. on input line 70.
-LaTeX Info: Redefining \% on input line 70.
-LaTeX Info: Redefining \. on input line 70.
-LaTeX Info: Redefining \% on input line 70.
- [92]
+LaTeX Info: Redefining \. on input line 66.
+LaTeX Info: Redefining \% on input line 66.
+LaTeX Info: Redefining \. on input line 66.
+LaTeX Info: Redefining \% on input line 66.
+ [96]
 LaTeX Info: Redefining \. on input line 106.
 LaTeX Info: Redefining \% on input line 106.
 LaTeX Info: Redefining \. on input line 106.
 LaTeX Info: Redefining \% on input line 106.
- [93])
+ [97]
+LaTeX Info: Redefining \. on input line 134.
+LaTeX Info: Redefining \% on input line 134.
+LaTeX Info: Redefining \. on input line 134.
+LaTeX Info: Redefining \% on input line 134.
+ [98])
 LaTeX Info: Redefining \. on input line 168.
 LaTeX Info: Redefining \% on input line 168.
 LaTeX Info: Redefining \. on input line 168.
 LaTeX Info: Redefining \% on input line 168.
- [94]
+ [99] [100
+
+
+
+]
 Package biblatex Info: Resetting trackers on input line 169.
 LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/m/sc' will be
 (Font)              scaled to size 10.61993pt on input line 170.
@@ -4288,10 +4481,6 @@ LaTeX Font Info:    Font shape `TU/LibertinusSerif(0)/m/it' will be
 (Font)              scaled to size 10.61993pt on input line 170.
 LaTeX Font Info:    Font shape `TU/LibertinusMath(1)/m/n' will be
 (Font)              scaled to size 10.61993pt on input line 170.
-Package microtype Info: Loading generic protrusion settings for font family
-(microtype)             `LibertinusMath' (encoding: TU).
-(microtype)             For optimal results, create family-specific settings.
-(microtype)             See the microtype manual for details.
 LaTeX Font Info:    Font shape `TU/LibertinusMath(1)/m/n' will be
 (Font)              scaled to size 5.89996pt on input line 170.
 LaTeX Font Info:    Font shape `TU/LibertinusMath(2)/m/n' will be
@@ -4308,11 +4497,7 @@ LaTeX Info: Redefining \. on input line 171.
 LaTeX Info: Redefining \% on input line 171.
 LaTeX Info: Redefining \. on input line 171.
 LaTeX Info: Redefining \% on input line 171.
- [95
-
-
-
-] [96
+ [101] [102
 
 ]
 Package biblatex Info: Resetting trackers on input line 171.
@@ -4326,13 +4511,13 @@ LaTeX Info: Redefining \. on input line 173.
 LaTeX Info: Redefining \% on input line 173.
 LaTeX Info: Redefining \. on input line 173.
 LaTeX Info: Redefining \% on input line 173.
- [97]
+ [103]
 (/usr/share/texlive/texmf-dist/tex/generic/stringenc/se-pdfdoc.def
 File: se-pdfdoc.def 2019/11/29 v1.12 stringenc: PDFDocEncoding
 )
 (/usr/share/texlive/texmf-dist/tex/generic/stringenc/se-utf32be.def
 File: se-utf32be.def 2019/11/29 v1.12 stringenc: UTF-32BE
-) [98
+) [104
 
 ]
 
@@ -4367,35 +4552,38 @@ LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: FCA80835FF3DB2E8B50953CBA87E8E10;5645.
+(rerunfilecheck)             Checksum: E2372B1DA4C48E96566B00765D339112;5645.
 Package logreq Info: Writing requests to 'main.run.xml'.
 
 \openout1 = main.run.xml
 )
 
 Here is how much of LuaTeX's memory you used:
- 56727 strings out of 476553
- 2846378,2848258 words of node,token memory allocated
- 2265459 words of node memory still in use:
-   4812 hlist, 4 vlist, 2763 rule, 31595 disc, 1804 local_par, 22 math, 36824 gl
-ue, 15539 kern, 4012 penalty, 728 margin_kern, 200311 glyph, 16360 attribute, 45
-39 glue_spec, 8218 attribute_list, 68 write, 112 pdf_literal, 192 pdf_start_link
-, 196 pdf_end_link, 106 pdf_action, 2682 pdf_colorstack nodes
-   avail lists: 1:6,2:73,3:459,4:156,5:76,6:80,7:1749,8:115,9:232,10:25,11:116
- 76906 multiletter control sequences out of 65536+600000
- 85 fonts using 25467619 bytes
- 113i,7n,125p,1206b,2780s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/texlive/texmf-dist/fonts/opentype/ibm/plex/IBMPlexMono-Regular.otf><
-/usr/share/texlive/texmf-dist/fonts/opentype/public/libertinus-fonts/LibertinusS
-erif-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/libertinus-
-fonts/LibertinusSerif-Bold.otf></usr/share/texlive/texmf-dist/fonts/opentype/ibm
-/plex/IBMPlexSansCondensed-SemiBold.otf></usr/share/texlive/texmf-dist/fonts/ope
-ntype/public/libertinus-fonts/LibertinusSerif-Regular.otf></usr/share/texlive/te
-xmf-dist/fonts/opentype/ibm/plex/IBMPlexSansCondensed-Regular.otf>
-Output written on main.pdf (106 pages, 339954 bytes).
+ 56772 strings out of 476553
+ 2846585,2848258 words of node,token memory allocated
+ 2415636 words of node memory still in use:
+   4987 hlist, 4 vlist, 2816 rule, 1 ins, 33749 disc, 1864 local_par, 26 math, 3
+9299 glue, 16511 kern, 4216 penalty, 755 margin_kern, 214229 glyph, 17138 attrib
+ute, 4701 glue_spec, 8607 attribute_list, 78 write, 112 pdf_literal, 204 pdf_sta
+rt_link, 208 pdf_end_link, 2 pdf_dest, 113 pdf_action, 2764 pdf_colorstack nodes
 
-PDF statistics: 995 PDF objects out of 1000 (max. 8388607)
- 728 compressed objects within 8 object streams
- 338 named destinations out of 1000 (max. 131072)
+   avail lists: 1:2,2:73,3:621,4:206,5:103,6:98,7:2448,8:115,9:293,10:25,11:150
+ 76937 multiletter control sequences out of 65536+600000
+ 89 fonts using 26728151 bytes
+ 113i,7n,125p,1556b,2780s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texlive/texmf-dist/fonts/opentype/public/libertinus-fonts/Libertinus
+Serif-BoldItalic.otf></usr/share/texlive/texmf-dist/fonts/opentype/ibm/plex/IBMP
+lexMono-Regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/liberti
+nus-fonts/LibertinusSerif-Italic.otf></usr/share/texlive/texmf-dist/fonts/openty
+pe/public/libertinus-fonts/LibertinusSerif-Bold.otf></usr/share/texlive/texmf-di
+st/fonts/opentype/ibm/plex/IBMPlexSansCondensed-SemiBold.otf></usr/share/texlive
+/texmf-dist/fonts/opentype/public/libertinus-fonts/LibertinusSerif-Regular.otf><
+/usr/share/texlive/texmf-dist/fonts/opentype/ibm/plex/IBMPlexSansCondensed-Regul
+ar.otf>
+Output written on main.pdf (112 pages, 364204 bytes).
+
+PDF statistics: 1045 PDF objects out of 1200 (max. 8388607)
+ 764 compressed objects within 8 object streams
+ 352 named destinations out of 1000 (max. 131072)
  445 words of extra memory for PDF output out of 10000 (max. 100000000)
 

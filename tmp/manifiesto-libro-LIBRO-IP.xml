@@ -17,51 +17,61 @@
       path="jats/c-a-01-CAP01.xml"
       nombre_archivo="a-01-CAP01"
       id_capitulo="74"
+      id_parte="11"
       tipo_capitulo="capitulo"/>
     <capitulo
       path="jats/c-a-02-CAP02.xml"
       nombre_archivo="a-02-CAP02"
       id_capitulo="75"
+      id_parte="11"
       tipo_capitulo="capitulo"/>
     <capitulo
       path="jats/c-a-03-CAP03.xml"
       nombre_archivo="a-03-CAP03"
       id_capitulo="76"
+      id_parte="11"
       tipo_capitulo="capitulo"/>
     <capitulo
       path="jats/c-a-04-CAP04.xml"
       nombre_archivo="a-04-CAP04"
       id_capitulo="77"
+      id_parte="12"
       tipo_capitulo="capitulo"/>
     <capitulo
       path="jats/c-a-05-CAP05.xml"
       nombre_archivo="a-05-CAP05"
       id_capitulo="78"
+      id_parte="12"
       tipo_capitulo="capitulo"/>
     <capitulo
       path="jats/c-a-06-CAP06.xml"
       nombre_archivo="a-06-CAP06"
       id_capitulo="79"
+      id_parte="13"
       tipo_capitulo="capitulo"/>
     <capitulo
       path="jats/c-a-07-CAP07.xml"
       nombre_archivo="a-07-CAP07"
       id_capitulo="80"
+      id_parte="13"
       tipo_capitulo="capitulo"/>
     <capitulo
       path="jats/c-a-08-CAP08.xml"
       nombre_archivo="a-08-CAP08"
       id_capitulo="81"
+      id_parte="13"
       tipo_capitulo="capitulo"/>
     <capitulo
       path="jats/c-a-09-CAP09.xml"
       nombre_archivo="a-09-CAP09"
       id_capitulo="117"
+      id_parte="13"
       tipo_capitulo="capitulo"/>
     <capitulo
       path="jats/c-a-10-CAP10.xml"
       nombre_archivo="a-10-CAP10"
       id_capitulo="118"
+      id_parte="13"
       tipo_capitulo="capitulo"/>
     <capitulo
       path="jats/c-bm-10-EPILOGO.xml"
@@ -99,4 +109,21 @@
       id_capitulo="85"
       tipo_capitulo="glosario"/>
   </capitulos>
+  <partes>
+    <parte
+      id_parte="11"
+      orden="1"
+      titulo="Orígenes"
+      subtitulo=""/>
+    <parte
+      id_parte="12"
+      orden="2"
+      titulo="Expansión y alternativas"
+      subtitulo=""/>
+    <parte
+      id_parte="13"
+      orden="3"
+      titulo="Disputas del presente"
+      subtitulo=""/>
+  </partes>
 </manifiesto-libro>

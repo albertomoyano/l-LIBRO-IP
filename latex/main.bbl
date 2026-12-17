@@ -295,6 +295,38 @@
       \field{year}{1979}
       \field{dateera}{ce}
     \endentry
+    \entry{5247-MOYANO2026}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1a2b316bb16cc9cef166762453ac334c}{%
+           family={Moyano},
+           familyi={M\bibinitperiod},
+           given={Alberto},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1a2b316bb16cc9cef166762453ac334c}
+      \strng{fullhash}{1a2b316bb16cc9cef166762453ac334c}
+      \strng{bibnamehash}{1a2b316bb16cc9cef166762453ac334c}
+      \strng{authorbibnamehash}{1a2b316bb16cc9cef166762453ac334c}
+      \strng{authornamehash}{1a2b316bb16cc9cef166762453ac334c}
+      \strng{authorfullhash}{1a2b316bb16cc9cef166762453ac334c}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{spanish}
+      \field{title}{La publicación como objeto de conocimiento: editar entre la edición, la bibliotecología y la informática}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://estudio2a.ar/apuntes/44-formacion-editores-objeto-de-conocimiento/
+      \endverb
+      \verb{url}
+      \verb https://estudio2a.ar/apuntes/44-formacion-editores-objeto-de-conocimiento/
+      \endverb
+    \endentry
   \enddatalist
   \missing{abes2024}
   \missing{abes2025}
@@ -310,22 +342,30 @@
   \missing{bengaluru2026}
   \missing{bermes2006}
   \missing{bernerslee2005}
+  \missing{besancon2024}
+  \missing{besancon2025}
   \missing{biesenbender2026}
   \missing{bilder2020}
   \missing{bnf2025}
   \missing{bnl2020}
   \missing{bnmm2020}
+  \missing{bos2023}
   \missing{both2026}
   \missing{c2pa2025}
   \missing{candolle1867}
+  \missing{ccsd2026}
   \missing{cenl2023}
+  \missing{chicago2024}
   \missing{crossref2023}
   \missing{crossref2025}
   \missing{crossref2026a}
+  \missing{crossref2026b}
+  \missing{crossref2026c}
   \missing{czidlo2025}
   \missing{datacite2025}
   \missing{datacite2026}
   \missing{doab2026}
+  \missing{doaj2026}
   \missing{doifoundation2026a}
   \missing{doifoundation2026b}
   \missing{dona2025}
@@ -337,6 +377,7 @@
   \missing{gleif2025}
   \missing{gonzalez2011}
   \missing{hakala2018}
+  \missing{hill2024}
   \missing{hugo2025}
   \missing{idf2000}
   \missing{ifla1979}
@@ -381,7 +422,6 @@
   \missing{mitchell2019}
   \missing{mlcommons2023}
   \missing{mosterd2021}
-  \missing{moyano2026}
   \missing{ndl2025}
   \missing{nievescastro2026}
   \missing{niso1996}
@@ -390,6 +430,7 @@
   \missing{nlc2025}
   \missing{nlk2025}
   \missing{nlm2026}
+  \missing{oapen2025}
   \missing{okune2023}
   \missing{orcid2024}
   \missing{orcid2026}
@@ -397,6 +438,9 @@
   \missing{otlet1934}
   \missing{pew2024}
   \missing{pidinst2025}
+  \missing{prophy2026}
+  \missing{rech2012}
+  \missing{rittman2025}
   \missing{romanosdetiratel2004}
   \missing{ror2020}
   \missing{ror2023}
@@ -404,12 +448,14 @@
   \missing{ror2025b}
   \missing{sabor1957}
   \missing{sabor1991}
+  \missing{santamarina2026}
   \missing{sayao2007}
   \missing{scicrunch2025}
   \missing{segundo2022}
   \missing{shafer1996}
   \missing{softwareheritage2025}
   \missing{soriano2004}
+  \missing{stoll2025}
   \missing{suber2025}
   \missing{sun2003}
   \missing{touch2011}
@@ -417,6 +463,7 @@
   \missing{vihervalli2024}
   \missing{vukolov2021}
   \missing{vukolov2024}
+  \missing{vukolov2024b}
   \missing{w3c2022}
   \missing{w3c2026}
   \missing{wacren2025}

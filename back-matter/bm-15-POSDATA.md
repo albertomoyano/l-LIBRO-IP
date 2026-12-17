@@ -2,9 +2,9 @@ Este libro trató los identificadores persistentes como infraestructura. Al term
 
 ## Tres dimensiones de una misma publicación
 
-El libro tradicional podía entenderse, fundamentalmente, como un objeto editorial: un texto elegido, corregido, diseñado, producido y puesto en circulación. La publicación digital, y en particular la académica, necesita entenderse también como un **objeto bibliográfico**, que debe ser descrito, identificado y registrado para que otros puedan encontrarlo y citarlo, y como un **objeto informático**, que circula por sistemas que lo leen, lo procesan, lo enlazan y lo resuelven.
+El libro tradicional podía entenderse, fundamentalmente, como un objeto editorial: un texto elegido, corregido, diseñado, producido y puesto en circulación. La publicación digital, y en particular la académica, necesita entenderse también como un objeto bibliográfico, que debe ser descrito, identificado y registrado para que otros puedan encontrarlo y citarlo, y como un objeto informático, que circula por sistemas que lo leen, lo procesan, lo enlazan y lo resuelven.
 
-Estas tres dimensiones no son sucesivas: no se edita primero, se cataloga después y se publica en línea al final. Se condicionan mutuamente. Los capítulos de este libro lo mostraron una y otra vez. Un identificador es a la vez una decisión editorial, un registro bibliográfico y una pieza de software. Un metadato mal cargado en la producción se convierte en un error de catalogación y en un enlace que no lleva a ninguna parte.
+Estas tres dimensiones no son sucesivas: no se edita primero, se cataloga después y se publica en línea al final. Se condicionan mutuamente. Los capítulos de este libro lo mostraron una y otra vez. Un identificador es a la vez una decisión editorial, un registro bibliográfico y una pieza de software. Un metadato mal cargado en la producción se convierte en un error de catalogación y en un enlace que no lleva a ninguna parte. Por eso importa cada vez más producir desde una sola fuente, de la que salgan a la vez el texto que se lee, el registro que lo describe y el archivo que circula por los sistemas, en lugar de reconstruir los dos últimos a partir del primero.
 
 De ahí tres desencuentros posibles. Un editor que no comprende la dimensión bibliotecológica puede producir metadatos insuficientes o inconsistentes. Un bibliotecario que desconoce los procesos editoriales puede recibir información que ya perdió parte de su contexto de producción. Un informático que desconoce ambas disciplinas puede construir sistemas técnicamente correctos, pero conceptualmente inadecuados.
 
@@ -16,4 +16,4 @@ Una consecuencia se desprende con naturalidad: los contenidos de bibliotecologí
 
 Y queda una pregunta, que estas páginas no pretenden cerrar: ¿no será que la formación tradicional del editor quedó demasiado ligada a la producción del libro y todavía no terminó de integrar en ella la gestión de la publicación como unidad de información?
 
-Uno de los autores, Alberto Moyano, desarrolla esta reflexión en un artículo aparte [@moyano2026].
+Uno de los autores, Alberto Moyano, desarrolla esta reflexión en un artículo aparte [@5247-MOYANO2026].

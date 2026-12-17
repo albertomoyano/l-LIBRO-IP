@@ -289,7 +289,7 @@ Claves que cambiaron: touch2000 → touch2011, levine2005 → levine2012, sisac1
 
 ### vukolov2021
 
-- **Usada en:** a-07
+- **Usada en:** a-09
 - **Tipo:** Presentación (depósito en Zenodo)
 - **Autores:** Andrey Vukolov
 - **Título:** Openly reproducible Persistent Identifiers (PIDs) as a factor of FAIRness in data sharing practices
@@ -552,7 +552,7 @@ Claves que cambiaron: touch2000 → touch2011, levine2005 → levine2012, sisac1
 
 ### vukolov2024
 
-- **Usada en:** a-07
+- **Usada en:** a-09
 - **Datos del original:** Vukolov, Andrey, et al. «dPIDs: the emerging persistent identification technology for FAIR and the digital era». 9th International Conference on Advances in Computation, Communications and Services.
 - **Verificación:** Sin año, coautores ni páginas. El autor puede completarlo.
 

@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="back-matter/bm-20-CATALOGO-DE-PID.md" sha256="b732ff7dd2f652f52bb556fb8dd11a41c335b120a0e30a51bb99e1cf9bea2433"?><appendix xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-83"><info>
+<?xml version="1.0" encoding="UTF-8"?><?gb-fuente archivo="back-matter/bm-20-CATALOGO-DE-PID.md" sha256="1bc1e9c5ea76662c6c214db94592c73b1bd289b32b65fe54591e761540b17c05"?><appendix xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" version="5.2" xml:lang="es" xml:id="cap-83"><info>
   <title>Catálogo de tipos de PID</title>
   <bibliomisc role="idioma-capitulo">es</bibliomisc>
   <bibliomisc role="seccion-libro">bm</bibliomisc>
   <bibliomisc role="orden-seccion">20</bibliomisc>
   <bibliomisc role="tipo-capitulo">apendice</bibliomisc>
   <bibliomisc role="estilo-cita">verona-modern</bibliomisc>
-  <bibliomisc role="paginas">71-81</bibliomisc>
+  <bibliomisc role="paginas">75-85</bibliomisc>
   <bibliomisc role="numero-paginas">11</bibliomisc>
 </info>
 <para>
-  Este anexo reúne en fichas breves los identificadores que aparecen en el libro, para consultarlos después de la lectura. Están agrupados por lo que identifican. Cada ficha indica qué identifica, qué forma tiene, quién lo administra, si tiene costo, en qué capítulo se trata y su <emphasis role="strong">estado</emphasis>:
+  Este anexo reúne en fichas breves los identificadores que aparecen en el libro, para consultarlos después de la lectura. Están agrupados por lo que identifican. Cada ficha indica qué identifica, qué forma tiene, quién lo administra, si tiene costo, en qué capítulo se trata y su estado:
 </para>
 <itemizedlist spacing="compact">
   <listitem>
@@ -975,6 +975,36 @@
       <listitem>
         <para>
           <emphasis role="strong">Capítulo:</emphasis> 7.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="cap-83.dpid-identificador-persistente-descentralizado">
+    <title>DPID (identificador persistente descentralizado)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> objetos digitales, registrados en una tabla de hash distribuida (DHT) y firmados criptográficamente, sin autoridad central ni <emphasis>blockchain</emphasis>.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Rasgo distintivo:</emphasis> los <emphasis>realms</emphasis>, espacios de nombres con reglas propias desde los que un mismo identificador puede resolverse; cada participante decide en cuáles confía.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> no tiene administrador central. La propuesta la presentaron Sergio Santamarina y Jonas Söderberg en PIDfest 2026.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> emergente; en etapa conceptual y de prototipo.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 9.
         </para>
       </listitem>
     </itemizedlist>

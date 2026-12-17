@@ -1,6 +1,6 @@
 <section xmlns="http://docbook.org/ns/docbook" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink">
 <para>
-  Este anexo reúne en fichas breves los identificadores que aparecen en el libro, para consultarlos después de la lectura. Están agrupados por lo que identifican. Cada ficha indica qué identifica, qué forma tiene, quién lo administra, si tiene costo, en qué capítulo se trata y su <emphasis role="strong">estado</emphasis>:
+  Este anexo reúne en fichas breves los identificadores que aparecen en el libro, para consultarlos después de la lectura. Están agrupados por lo que identifican. Cada ficha indica qué identifica, qué forma tiene, quién lo administra, si tiene costo, en qué capítulo se trata y su estado:
 </para>
 <itemizedlist spacing="compact">
   <listitem>
@@ -966,6 +966,36 @@
       <listitem>
         <para>
           <emphasis role="strong">Capítulo:</emphasis> 7.
+        </para>
+      </listitem>
+    </itemizedlist>
+  </section>
+  <section xml:id="dpid-identificador-persistente-descentralizado">
+    <title>DPID (identificador persistente descentralizado)</title>
+    <itemizedlist spacing="compact">
+      <listitem>
+        <para>
+          <emphasis role="strong">Identifica:</emphasis> objetos digitales, registrados en una tabla de hash distribuida (DHT) y firmados criptográficamente, sin autoridad central ni <emphasis>blockchain</emphasis>.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Rasgo distintivo:</emphasis> los <emphasis>realms</emphasis>, espacios de nombres con reglas propias desde los que un mismo identificador puede resolverse; cada participante decide en cuáles confía.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Administra:</emphasis> no tiene administrador central. La propuesta la presentaron Sergio Santamarina y Jonas Söderberg en PIDfest 2026.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Estado:</emphasis> emergente; en etapa conceptual y de prototipo.
+        </para>
+      </listitem>
+      <listitem>
+        <para>
+          <emphasis role="strong">Capítulo:</emphasis> 9.
         </para>
       </listitem>
     </itemizedlist>
